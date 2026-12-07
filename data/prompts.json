@@ -44,7 +44,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Travel reels, culinary hooks, multi-shot hard cuts",
       "prompt": "Shot 1: wide shot of a tiny noodle stall in a rainy night market, thick white steam rising from boiling pots under a glowing red neon sign, wet asphalt reflecting red and amber light. Hard cut to Shot 2: tight close-up of the cook tossing noodles in a flaming iron wok, bright sparks lifting into the steam. Audio: steady rain drumming on plastic awning, loud wok sizzle, lively night-market chatter, no background music. Constraints: no on-screen text, no watermarks, consistent wet neon reflections across both shots.",
-      "notes": "Explicitly repeats wet neon lighting cues so color temperature does not jump across the hard cut."
+      "notes": "Explicitly repeats wet neon lighting cues so color temperature does not jump across the hard cut.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "multi-shot-subway-commute",
@@ -55,7 +56,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Urban drama intros, moody narrative pacing",
       "prompt": "Shot 1: locked wide shot of an empty fluorescent-lit subway platform at midnight as a silver commuter train rushes in from the right, wind lifting stray paper along the yellow safety line. Hard cut to Shot 2: medium close-up inside the train doors sliding open, a tired architect in a dark trench coat stepping aboard under the same cool overhead light. Audio: approaching metallic rail rumble, pneumatic brake hiss, soft chime as doors slide open, hollow station reverb, no background music.",
-      "notes": "Pairs an exterior kinetic arrival with a calm interior beat anchored by shared cool fluorescent lighting."
+      "notes": "Pairs an exterior kinetic arrival with a calm interior beat anchored by shared cool fluorescent lighting.",
+      "use_case": "short-film"
     },
     {
       "id": "multi-shot-barista-morning",
@@ -66,7 +68,8 @@
       "aspect_ratio": "9:16",
       "best_for": "Vertical cafe reels, lifestyle B-roll",
       "prompt": "Shot 1: close-up of dark espresso extracting smoothly into a preheated ceramic cup on a brushed steel machine, warm morning sunlight streaming through a corner window. Hard cut to Shot 2: slow overhead medium close-up of velvety steamed milk poured in a steady rosette pattern onto the crema. Audio: rich espresso machine hum, bright milk steam hiss fading to quiet liquid pour, gentle morning cafe murmur, no background music.",
-      "notes": "Works cleanly in 9:16 vertical framing without cropping the pour."
+      "notes": "Works cleanly in 9:16 vertical framing without cropping the pour.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "multi-shot-blacksmith-forge",
@@ -77,7 +80,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Craftsmanship documentaries, high-contrast lighting",
       "prompt": "Shot 1 (0-4s): medium shot inside a dimly lit blacksmith workshop, orange embers glowing as a heavy hammer strikes white-hot steel on an anvil, sending a sharp arc of sparks across the frame. Hard cut to Shot 2 (4-9s): close-up plunging the glowing blade into an oil quench tank, billowing white vapor rising rapidly toward warm overhead beams. Audio: resonant metallic anvil ring, fierce hissing steam during the quench, crackling coal hearth, no background music.",
-      "notes": "Timestamped shot structure scales smoothly to 10-15s API or suite renders."
+      "notes": "Timestamped shot structure scales smoothly to 10-15s API or suite renders.",
+      "use_case": "short-film"
     },
     {
       "id": "multi-shot-bookstore-storm",
@@ -88,7 +92,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Cozy storytelling, atmospheric contrast",
       "prompt": "Shot 1: wide exterior shot of a narrow cobblestone street in heavy rain, warm golden light glowing from a wooden corner bookstore window. Hard cut to Shot 2: slow dolly push-in inside the quiet bookstore aisle lined with tall oak shelves as a brass desk lamp flickers softly beside an open notebook. Audio: heavy exterior downpour suddenly muffled indoors into gentle rain tapping on glass, faint distant thunder roll, quiet page rustle.",
-      "notes": "Tests MAGI 2's acoustic transition from loud exterior rain to muffled interior room tone."
+      "notes": "Tests MAGI 2's acoustic transition from loud exterior rain to muffled interior room tone.",
+      "use_case": "short-film"
     },
     {
       "id": "multi-shot-runner-dawn",
@@ -99,7 +104,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Sportswear specs, kinetic opening hooks",
       "prompt": "Shot 1: low-angle tracking shot of running shoes hitting damp coastal boardwalk planks at golden sunrise, ocean mist glowing pale amber. Hard cut to Shot 2: side-profile medium shot following the runner sprinting effortlessly along the cliffside path with wind lifting her jacket. Audio: rhythmic sneakers striking wooden planks, steady athletic breathing, soft ocean waves breaking below, crisp morning breeze, no background music.",
-      "notes": "Avoids rapid zoom changes; keeps lateral camera speed matched across both cuts."
+      "notes": "Avoids rapid zoom changes; keeps lateral camera speed matched across both cuts.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "audio-detective-car",
@@ -110,7 +116,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Lip-sync testing, dramatic talking-head teasers",
       "prompt": "Medium close-up of a tired detective sitting inside a parked sedan at night, warm amber streetlight refracting across rain-streaked glass. Subtle handheld camera steadiness. He glances sideways toward the lens and says calmly: \"We already know who took the key.\" Audio: clear low male voice, soft rain pattering on the car roof, faint distant city hum, no background music. Constraints: no subtitles, no on-screen text.",
-      "notes": "7 spoken words fit comfortably inside 5 seconds with crisp lip synchronization."
+      "notes": "7 spoken words fit comfortably inside 5 seconds with crisp lip synchronization.",
+      "use_case": "audio-dialogue"
     },
     {
       "id": "audio-podcast-studio",
@@ -121,7 +128,8 @@
       "aspect_ratio": "9:16",
       "best_for": "Social UGC hooks, clean studio voice clarity",
       "prompt": "Locked medium close-up of a friendly tech founder seated in a dark acoustically treated studio with soft lime rim light and a broadcast microphone just below frame. She leans forward slightly and says clearly: \"Three settings make your AI video audio ten times cleaner.\" Audio: crisp close-mic female studio voice, clean dry room tone, zero echo, no background music. Constraints: no captions, no on-screen graphics.",
-      "notes": "Locked tripod framing keeps facial landmarks rock-solid for mouth articulation."
+      "notes": "Locked tripod framing keeps facial landmarks rock-solid for mouth articulation.",
+      "use_case": "audio-dialogue"
     },
     {
       "id": "audio-ceramic-tea-asmr",
@@ -132,7 +140,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Tactile foley showcase, ambient sound design",
       "prompt": "Static macro close-up on a dark tatami table bathed in soft diffused daylight. A hand lifts a black cast-iron kettle and pours steaming green tea steadily into a handmade stoneware cup, then sets the kettle gently onto a woven coaster. Audio: crisp trickling liquid filling ceramic as pitch rises, soft metallic lid rattle, subtle bamboo rustle outside, no music.",
-      "notes": "Pure foley prompt; explicitly describing the rising pitch of liquid pouring guides MAGI 2's acoustic tokens."
+      "notes": "Pure foley prompt; explicitly describing the rising pitch of liquid pouring guides MAGI 2's acoustic tokens.",
+      "use_case": "audio-dialogue"
     },
     {
       "id": "audio-jazz-trumpet-alley",
@@ -143,7 +152,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Musical instrument gesture-to-sound alignment",
       "prompt": "Medium shot with a slow lateral dolly around a street saxophonist playing under a warm brick archway at dusk, golden tungsten streetlamp glowing behind brass reflections. His fingers move deliberately across the keys as he exhales a slow, smoky melodic phrase. Audio: warm resonant solo tenor saxophone echoing softly off brick walls, faint footsteps and distant evening traffic.",
-      "notes": "Anchoring a single solo instrument yields much cleaner timing than requesting a full orchestra."
+      "notes": "Anchoring a single solo instrument yields much cleaner timing than requesting a full orchestra.",
+      "use_case": "music-dance"
     },
     {
       "id": "audio-library-whisper",
@@ -154,7 +164,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Subtle vocal dynamics and room-tone realism",
       "prompt": "Medium close-up of a young researcher seated beside a green banker's lamp in a hushed historic library, gently turning a thick archival page before looking up and whispering: \"Look at the margin note on page twelve.\" Audio: soft intimate whispered female voice, crisp dry paper page turn, faint ticking wall clock in a large quiet hall, no background music.",
-      "notes": "Specifying vocal delivery ('soft intimate whispered') steers timbre accurately."
+      "notes": "Specifying vocal delivery ('soft intimate whispered') steers timbre accurately.",
+      "use_case": "audio-dialogue"
     },
     {
       "id": "commercial-watch-macro",
@@ -165,7 +176,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Luxury watch ads, hero website loops",
       "prompt": "Slow macro dolly shot gliding across a matte black mechanical watch resting on wet dark basalt stone as fine cool mist drifts over the sapphire crystal. Soft silver rim lighting reveals brushed titanium bevels and sweeping second hand. Audio: crisp rhythmic mechanical ticking, subtle studio room tone, no music. Constraints: no text overlays, no watermarks.",
-      "notes": "Slow linear dolly motion preserves fine dial indices at 1080p."
+      "notes": "Slow linear dolly motion preserves fine dial indices at 1080p.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "commercial-sparkling-citrus",
@@ -176,7 +188,8 @@
       "aspect_ratio": "9:16",
       "best_for": "Beverage commercials, refreshing summer social ads",
       "prompt": "High-speed macro studio shot of ice-cold sparkling citrus water pouring into a heavy crystal tumbler packed with clear ice cubes and a fresh yuzu peel under bright crisp studio backlighting. Condensation beads roll down the glass as bright micro-bubbles surge upward. Audio: bright glass ice clink, crisp effervescent fizz and lively pour, clean studio ambience, no music.",
-      "notes": "Avoids adding brand label text so letters do not warp during liquid splashes."
+      "notes": "Avoids adding brand label text so letters do not warp during liquid splashes.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "commercial-headphones-reveal",
@@ -187,7 +200,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Consumer electronics launch teasers",
       "prompt": "Smooth slow orbital studio shot around a pair of matte graphite over-ear wireless headphones suspended above a dark slate pedestal. A single sharp strip of cool white key light sweeps across the anodized aluminum hinges and soft leather earcups. Audio: sleek minimal low-frequency ambient swell, subtle soft metallic click, clean silence tail. Constraints: no logos, no floating text.",
-      "notes": "Single moving light strip creates luxury depth without jittery geometry."
+      "notes": "Single moving light strip creates luxury depth without jittery geometry.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "commercial-skincare-dropper",
@@ -198,7 +212,8 @@
       "aspect_ratio": "9:16",
       "best_for": "Beauty & skincare vertical ads",
       "prompt": "Locked macro studio close-up of a frosted amber glass dropper releasing one clear golden botanical serum drop onto a smooth travertine stone slab lit by warm dappled afternoon sunlight. The viscous droplet lands softly and spreads with luminous refractions. Audio: delicate single liquid drop plink, airy quiet spa room tone, soft wind chime resonance far in the distance.",
-      "notes": "Single clear physics event inside 5 seconds keeps refractions razor sharp."
+      "notes": "Single clear physics event inside 5 seconds keeps refractions razor sharp.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "commercial-mechanical-keyboard",
@@ -209,7 +224,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Hardware desk setups, tactile sound demos",
       "prompt": "Low-angle 45-degree macro tracking shot sliding gently across a matte aluminum 65% mechanical keyboard on a walnut desk bathed in warm sunset side light. Two fingers type a brief rhythmic burst across sculpted PBT keycaps. Audio: deep creamy thocky mechanical keystrokes, crisp spacebar return, quiet studio room tone, no background music.",
-      "notes": "Direct acoustic showcase for MAGI 2's sound-to-keystroke synchronization."
+      "notes": "Direct acoustic showcase for MAGI 2's sound-to-keystroke synchronization.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "i2v-portrait-breeze",
@@ -220,7 +236,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Animating character portraits without losing face likeness",
       "prompt": "Preserve the subject's exact face, outfit, and framing from the starting frame. Gentle 5-degree push-in camera. A soft evening breeze lifts stray strands of hair and the edge of her coat collar as she blinks naturally, turns subtly toward the lens, and gives a calm smile. Warm streetlamp bokeh drifts softly behind her. Audio: gentle evening wind, soft fabric rustle, faint distant city murmur, no music.",
-      "notes": "Spends zero tokens re-describing static clothing; focuses purely on micro-motion and sound."
+      "notes": "Spends zero tokens re-describing static clothing; focuses purely on micro-motion and sound.",
+      "use_case": "image-to-video"
     },
     {
       "id": "i2v-product-hero-animate",
@@ -231,7 +248,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Turning e-commerce PNG/JPG hero shots into motion banners",
       "prompt": "Keep the product silhouette, proportions, and centered placement locked to the reference frame. Ultra-slow 3-degree horizontal parallax glide to the right while a soft studio highlight sweeps across the metallic surface and fine atmospheric dust motes drift gently in the background light beam. Audio: clean minimal quiet studio room tone, subtle airy shimmer.",
-      "notes": "Micro-parallax avoids hallucinating unseen back faces of the product."
+      "notes": "Micro-parallax avoids hallucinating unseen back faces of the product.",
+      "use_case": "image-to-video"
     },
     {
       "id": "i2v-keyframe-day-to-night",
@@ -242,7 +260,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Architecture visualizations, real-estate start/end frame transitions",
       "prompt": "Locked tripod architectural wide shot transitioning smoothly from the golden sunset starting frame to the deep cobalt twilight ending frame. Soft clouds glide steadily overhead while warm interior apartment windows illuminate one by one and streetlamp trails brighten along the avenue below. Audio: gentle evening wind fading into calm night city hum and distant passing cars.",
-      "notes": "Use with matched start and end keyframes captured from the same camera angle."
+      "notes": "Use with matched start and end keyframes captured from the same camera angle.",
+      "use_case": "image-to-video"
     },
     {
       "id": "i2v-concept-art-parallax",
@@ -253,7 +272,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Game pitches, concept art reels, worldbuilding",
       "prompt": "Preserve the painterly brushwork and palette of the starting artwork. Slow forward aerial glide toward the cliffside citadel as waterfalls cascade in distant mist, banners ripple in high-altitude wind, and tiny birds wheel across the sunlit valley below. Audio: sweeping mountain wind, distant rushing waterfall roar, faint flapping cloth banners, subtle airy orchestral pad.",
-      "notes": "Explicitly locking 'painterly brushwork' stops the model from morphing concept art into live-action."
+      "notes": "Explicitly locking 'painterly brushwork' stops the model from morphing concept art into live-action.",
+      "use_case": "image-to-video"
     },
     {
       "id": "i2v-omni-character-dialogue",
@@ -264,7 +284,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Multi-asset Omni-Reference (character sheet + location + voice)",
       "prompt": "Using the provided character, jacket, and rainy alleyway reference images: medium tracking shot walking backward ahead of the character as he steps out under flickering neon awnings, pauses beside a metal doorway, and says steadily: \"Stay close — the roof exit is still open.\" Audio: footsteps splashing on wet concrete, steady rain, neon sign electrical buzz, clear calm male voice, no background music.",
-      "notes": "Start with 1-3 clean reference images (front face, side angle, location) rather than overloading all 20 slots."
+      "notes": "Start with 1-3 clean reference images (front face, side angle, location) rather than overloading all 20 slots.",
+      "use_case": "reference-driven"
     },
     {
       "id": "stylized-alpine-train",
@@ -275,7 +296,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Cinematic establishing shots, travel & cinema B-roll",
       "prompt": "Smooth aerial tracking shot following a red vintage passenger train crossing a tall stone arch viaduct in misty alpine mountains at golden dawn. Billowing white steam trails backward into the pine valley below. Audio: soft high-altitude mountain wind, rhythmic steel rail clatter, one distant train whistle echoing across the cliffs.",
-      "notes": "Single moving focal subject keeps aerial horizon geometry smooth."
+      "notes": "Single moving focal subject keeps aerial horizon geometry smooth.",
+      "use_case": "commercial-ugc"
     },
     {
       "id": "stylized-anime-coastal-courier",
@@ -286,7 +308,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Anime shorts, music visualizers, stylized teasers",
       "prompt": "Hand-drawn 2D cel-shaded anime wide tracking shot with crisp ink linework and warm painted sunset clouds: a young courier rides a turquoise bicycle downhill along a steep seaside town street overlooking the glittering orange ocean, wind whipping her canvas jacket and delivery satchel. Audio: crisp bicycle freewheel clicking, gulls crying in the distance, warm ocean breeze, gentle acoustic guitar strum. Constraints: pure 2D cel animation, no 3D CGI shading, no photorealistic lens blur.",
-      "notes": "Explicitly excludes photorealistic lens terms to keep pure 2D cel-shaded consistency."
+      "notes": "Explicitly excludes photorealistic lens terms to keep pure 2D cel-shaded consistency.",
+      "use_case": "anime-animation"
     },
     {
       "id": "stylized-brutalist-scifi",
@@ -297,7 +320,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Sci-fi trailers, architectural mood pieces",
       "prompt": "Slow crane-up wide shot revealing a colossal wet concrete brutalist observatory rising from black volcanic sand beneath low drifting fog. A lone astronaut in a matte white suit walks slowly across a shallow reflective pool toward the illuminated triangular entrance. Audio: deep resonant wind gusting across open stone, soft boots stepping through shallow water, subtle low sci-fi sub-bass drone.",
-      "notes": "Human scale figure establishes massive architectural depth."
+      "notes": "Human scale figure establishes massive architectural depth.",
+      "use_case": "fantasy-surreal"
     },
     {
       "id": "stylized-16mm-documentary",
@@ -308,7 +332,8 @@
       "aspect_ratio": "16:9",
       "best_for": "Documentary vignettes, organic film texture",
       "prompt": "Authentic 16mm Kodak film documentary medium shot with subtle organic grain and natural window daylight: an older wooden boatbuilder planes a curved cedar plank inside a sunlit coastal shed, long translucent wood shavings curling onto the sawdust floor. Gentle observational handheld movement. Audio: rhythmic crisp hand-plane slicing dry cedar wood, harbor gulls outside, lapping pier water, no background music.",
-      "notes": "Observational handheld motion + specific foley feels convincingly non-synthetic."
+      "notes": "Observational handheld motion + specific foley feels convincingly non-synthetic.",
+      "use_case": "short-film"
     },
     {
       "id": "stylized-stop-motion-bakery",
@@ -319,7 +344,8 @@
       "aspect_ratio": "1:1",
       "best_for": "Playful brand shorts, stylized social loops",
       "prompt": "Locked medium close-up of tactile handcrafted clay and wool-felt stop-motion animation at 12fps aesthetic, warm miniature studio lighting with shallow tilt-shift focus: a tiny felt baker pulls a tray of miniature golden croissants from a brick clay oven as soft cotton-ball steam puffs upward. Audio: playful wooden oven door creak, tiny cheerful bell ding, soft cozy kitchen crackle, light plucked ukulele note.",
-      "notes": "Calling out '12fps aesthetic' and physical materials ('clay and wool-felt') gives unmistakable miniature charm."
+      "notes": "Calling out '12fps aesthetic' and physical materials ('clay and wool-felt') gives unmistakable miniature charm.",
+      "use_case": "anime-animation"
     }
   ]
 }

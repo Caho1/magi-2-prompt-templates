@@ -17,21 +17,45 @@ Before opening a Pull Request, please verify your template passes these guidelin
 
 ## How to Add a Template
 
-1. Add the template entry to `data/prompts.json` using a unique kebab-case `id`.
-2. Add the matching Markdown documentation to the appropriate file inside `templates/`.
+1. Add the template entry to `data/prompts.json` using a unique kebab-case `id`. Set `category` to one of the five template files and `use_case` to one of the ten case categories in `data/cases.json` (for example `commercial-ugc`); the template is then listed at the bottom of that category page.
+2. Run `python3 scripts/build_prompt.py --render-markdown` to regenerate `templates/*.md`, then `python3 scripts/build_readme.py` to refresh the READMEs and category pages.
 3. Run `python3 scripts/build_prompt.py --validate-dataset` and verify zero errors.
 4. Open a PR describing what visual/audio behavior your prompt highlights.
 
 ## Add a Community Case
 
-`cases/` and `data/cases.json` hold prompts collected from public sources, as opposed to the author-written templates above.
+`cases/` and `data/cases.json` hold prompts collected from public sources, as opposed to the author-written templates above. **Everything under `cases/` and both READMEs are generated** from `data/cases.json` and `data/prompts.json` by `scripts/build_readme.py`; do not edit them by hand.
 
-1. Copy the prompt **verbatim** from a public page or post. Do not paraphrase or "improve" it; put your commentary in the `highlight` field.
-2. Fill `source_url` (a link that shows the prompt), `author`, `posted`, and the settings you know (`mode`, `duration_seconds`, `aspect_ratio`). Use `null` for what the source does not state; do not guess.
-3. Leave out prompts that name real brands, celebrities, or other companies' products, and anything that fails the safety rules above.
-4. Add the entry to `data/cases.json`, then run:
+1. Copy the prompt **verbatim** from a public page or post. Do not paraphrase or "improve" it; put your commentary in `highlight` (English) and `highlight_zh` (Chinese).
+2. Fill `source_url` (a link that shows the prompt), `author`, `posted`, `title_en`, `title_zh`, and the settings you know (`mode`, `duration_seconds`, `aspect_ratio`). Use `null` for what the source does not state; do not guess. Pages show "来源未写 · not stated" for nulls.
+3. Pick one `category` (what the video is for). Source and generation mode are tags, not categories.
+4. Leave out prompts that name real brands, celebrities, or other companies' products, and anything that fails the safety rules above.
+5. Add the entry to `data/cases.json`, then run:
    ```bash
    python3 scripts/build_prompt.py --validate-cases
-   python3 scripts/build_prompt.py --render-cases   # regenerates cases/*.md
+   python3 scripts/build_readme.py          # writes README*.md, cases/README.md, cases/NN-*.md, cases/<id>.md
+   python3 scripts/build_readme.py --check  # what CI runs: stale pages, preview sizes, broken relative links
    ```
-5. Authors can ask for removal at any time; see [`cases/README.md`](./cases/README.md#rights-and-takedown).
+6. Authors can ask for removal at any time; see [`cases/README.md`](./cases/README.md#rights-and-takedown). Remove the entry and its `previews/<id>.*` files together.
+
+## Add a Preview
+
+Only cases with a preview can be featured on the README front page; cases without one still appear on their category page.
+
+1. Use a clip that the source publishes openly (the post's own video, or a video embedded in the guide page). Do not log in, use cookies, or work around access checks to get one. Keep the full video **out of git** and do not hotlink a CDN.
+2. Cut a 2–3 second silent animated WebP and a JPG poster frame, named after the case `id`:
+   ```bash
+   # longest side 480 px, 10 fps, no audio; aim for < 500 KB (hard cap 2 MB)
+   ffmpeg -ss 3 -t 3 -i clip.mp4 -an \
+     -vf "fps=10,scale='if(gt(iw,ih),480,-2)':'if(gt(iw,ih),-2,480)':flags=lanczos" \
+     -c:v libwebp -loop 0 -q:v 55 -compression_level 6 previews/<id>.webp
+   ffmpeg -ss 4 -i clip.mp4 -frames:v 1 -an \
+     -vf "scale='if(gt(iw,ih),640,-2)':'if(gt(iw,ih),-2,640)'" -q:v 6 previews/<id>.jpg
+   ```
+   If the WebP is over 500 KB, lower `-q:v` (e.g. 40) or the frame rate (8).
+3. Add to the case in `data/cases.json`:
+   ```json
+   "preview": {"animated": "previews/<id>.webp", "poster": "previews/<id>.jpg", "width": 640, "height": 360, "clip_from": "<public URL of the clip or post>"}
+   ```
+   `width`/`height` are the poster's pixel size (`ffprobe -v error -show_entries stream=width,height -of csv=p=0 previews/<id>.jpg`); portrait clips are scaled down in card grids. Use `"preview": null` when no public clip exists. To feature a case on the front page, set `"featured": <rank>` (1 = first); featured cases must have a preview.
+4. Run `python3 scripts/build_readme.py` and commit the generated files together with the preview. The whole `previews/` folder should stay under 30 MB.
