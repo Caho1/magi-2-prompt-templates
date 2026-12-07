@@ -13,8 +13,8 @@ Myth, magic realism, impossible transitions and reference-driven set pieces.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2129055603310125203.md"><img src="../previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="../cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125795267643589086.md"><img src="../previews/x-2125795267643589086.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="../cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2129055603310125203.md"><img src="../previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="../cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2128634073547473099.md"><img src="../previews/x-2128634073547473099.webp" width="260" alt="银色飞船俯冲进苏醒的外星机器"></a><br><a href="../cases/x-2128634073547473099.md"><b>银色飞船俯冲进苏醒的外星机器</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
@@ -35,7 +35,47 @@ Myth, magic realism, impossible transitions and reference-driven set pieces.
 
 ## 案例 · Cases
 
-### 1. [神乐祭里的剑士对战黑面舞者（25 个切镜） · A shrine-festival swordswoman against a masked dancer in 25 cuts](./x-2129055603310125203.md)
+### 1. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./x-2125795267643589086.md)
+
+`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @AwajiAqua · 46 赞 · 4 收藏 · 2,136 浏览（2026-12-07 查看）
+
+开头写明设置（16:9 / 1080p / 15 秒 / 开音频 / 关提示词增强）。@Image1-3 各有分工，其中 @Image3 是按时间顺序排列的 3x3 深度图网格，用来控制镜头构图。
+
+<sub>Header states settings (16:9 / 1080p / 15 s / audio on / prompt enhance off). @Image1-3 each get a job; @Image3 is a 3x3 grid of depth maps in time order used to control camera framing.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,931 字符）</summary>
+
+```text
+Settings: 16:9 / 1080p / 15s / audio on / prompt enhance off
+
+@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.
+
+@Image3 is a 3x3 grid of linear depth maps of this exact shot (white = near, black = far), in time order from top-left to bottom-right. Use it only for depth, layout, occlusion, the Cerberus's four-legged body and its path down the steps, camera positions and the relative scale. Do not show any grayscale image, panel borders or the grid.
+
+A 15-second high-fantasy action shot in four cuts at a sunlit ancient ruin: a giant three-headed Cerberus, a four-legged wolf beast, roars, breathes violet-black flame, gallops down the stone steps on all four legs and is knocked back by the golden light wall of Leon's shield.
+
+Style lock: the exact look of @Image1, a painting: dreamlike, ultra-detailed, semi-photoreal high fantasy, ancient ivory-and-gold ruins with two giant robed stone statues holding staffs on either side of wide stone steps, waterfalls behind, soft golden morning haze, sun shafts and glittering mist. Keep this painterly-photoreal finish, its color grade and its fine detail in every frame.
+
+The Cerberus from @Image1: one giant three-headed wolf beast with long flowing white-silver fur, a crown of spiked golden horns on each head, glowing amber eyes, dark black-iron armor plates with gold trim on its back, shoulders and legs, and a faint pale-blue crystal glow in its chest. Its body is horizontal like a wolf's, carried on four thick legs. Scale: 5 meters at the shoulder and 10 meters long. Leon's head reaches only the height of its elbow, and one of its paws is as wide as Leon's shoulders.
+
+Leon from @Image2: a young knight with short brown hair, silver plate armor with sapphire-blue panels and a gold sun emblem on the chest, a royal-blue cape, a large silver kite shield with a golden sunburst crest (no face) strapped to his LEFT forearm, and a longsword in his RIGHT hand. The shield stays on his left arm in every shot.
+
+The hounds: wolf-sized black iron-furred hounds with red eyes.
+
+[0s-4s | Roar] Wide low three-quarter shot from the front right of the steps, so the whole length of the Cerberus's body and all four legs are visible: it stands on all four paws planted at the top of the stone steps between the two statues, lowers its shoulders like a wolf about to pounce, stretches its three necks forward and roars with all three jaws wide open; the black hounds at the foot of the steps scatter to the left and right; chunks of stone fall from the arch behind it. Camera: slow dolly in.
+[4s-7s | Flames] Low-angle medium shot of the three heads, the front legs and chest visible below them: the heads swing down, jaws open wide, and pour out three streams of violet-black flame that roll down the steps; the fur ripples in the heat wave. Camera: slow push in.
+[7s-11s | Charge] Over Leon's right shoulder: the Cerberus bounds down the steps in a low four-legged gallop like a giant wolf, front paws landing halfway down so the steps crack and burst, and charges straight at Leon, growing until its body fills the frame; dust and stone fragments fly toward the camera. Camera: locked behind Leon, with ground shake on each footfall.
+[11s-15s | Claw and shield] Low wide angle from behind and to the right of Leon, with Leon and the whole Cerberus in the same frame: the Cerberus skids to a stop on its four paws, lifts ONE front paw high and slams its claws down at Leon while the other three paws stay on the ground; Leon braces behind the kite shield on his left arm, the golden sunburst crest flares and spreads into a round wall of golden light; the claw hits the light wall with a shockwave of gold sparks; the Cerberus is knocked back, sliding backward on all four paws with its three heads recoiling; Leon slides back one step and holds. Camera: static, strong shake on the impact.
+Light and color: warm low morning sun from behind the ruins through the haze, bright rim light on the white fur; the violet-black flames throw flickering purple light on the fur and stone; the shield wall glows warm gold. Base color ivory stone and golden haze, secondary white-silver fur and black iron, accent violet-black flame and the shield's gold.
+Keep: the Cerberus is a quadruped in every shot: it always stands, runs and fights on four legs like a wolf, its body stays horizontal, and it never rises onto its hind legs or stands upright like a bear or a person; exactly one Cerberus with exactly three heads; exactly one Leon; the shield on Leon's left arm; the same location as @Image1; the camera stays on the same side of the action. Do not introduce: text, subtitles, logos, watermarks, panel borders or numbers, a grey untextured 3D look, extra characters, extra heads, blood, gore. Audio: roars, roaring flames, cracking stone, a heavy impact and a metallic shield clang only; no music, no speech.
+```
+
+</details>
+
+[单页 · Case page](./x-2125795267643589086.md) · [原帖 · Source](https://x.com/AwajiAqua/status/2125795267643589086)
+
+### 2. [神乐祭里的剑士对战黑面舞者（25 个切镜） · A shrine-festival swordswoman against a masked dancer in 25 cuts](./x-2129055603310125203.md)
 
 `30s · 1:1 · 参考驱动 · 日文提示词` · 社区 · X · @ai_lifehack55 · 126 赞 · 6 收藏 · 1,981 浏览（2026-12-07 查看）
 
@@ -267,46 +307,6 @@ BGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし�
 </details>
 
 [单页 · Case page](./x-2129055603310125203.md) · [原帖 · Source](https://x.com/ai_lifehack55/status/2129055603310125203)
-
-### 2. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./x-2125795267643589086.md)
-
-`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @AwajiAqua · 46 赞 · 4 收藏 · 2,136 浏览（2026-12-07 查看）
-
-开头写明设置（16:9 / 1080p / 15 秒 / 开音频 / 关提示词增强）。@Image1-3 各有分工，其中 @Image3 是按时间顺序排列的 3x3 深度图网格，用来控制镜头构图。
-
-<sub>Header states settings (16:9 / 1080p / 15 s / audio on / prompt enhance off). @Image1-3 each get a job; @Image3 is a 3x3 grid of depth maps in time order used to control camera framing.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（4,931 字符）</summary>
-
-```text
-Settings: 16:9 / 1080p / 15s / audio on / prompt enhance off
-
-@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.
-
-@Image3 is a 3x3 grid of linear depth maps of this exact shot (white = near, black = far), in time order from top-left to bottom-right. Use it only for depth, layout, occlusion, the Cerberus's four-legged body and its path down the steps, camera positions and the relative scale. Do not show any grayscale image, panel borders or the grid.
-
-A 15-second high-fantasy action shot in four cuts at a sunlit ancient ruin: a giant three-headed Cerberus, a four-legged wolf beast, roars, breathes violet-black flame, gallops down the stone steps on all four legs and is knocked back by the golden light wall of Leon's shield.
-
-Style lock: the exact look of @Image1, a painting: dreamlike, ultra-detailed, semi-photoreal high fantasy, ancient ivory-and-gold ruins with two giant robed stone statues holding staffs on either side of wide stone steps, waterfalls behind, soft golden morning haze, sun shafts and glittering mist. Keep this painterly-photoreal finish, its color grade and its fine detail in every frame.
-
-The Cerberus from @Image1: one giant three-headed wolf beast with long flowing white-silver fur, a crown of spiked golden horns on each head, glowing amber eyes, dark black-iron armor plates with gold trim on its back, shoulders and legs, and a faint pale-blue crystal glow in its chest. Its body is horizontal like a wolf's, carried on four thick legs. Scale: 5 meters at the shoulder and 10 meters long. Leon's head reaches only the height of its elbow, and one of its paws is as wide as Leon's shoulders.
-
-Leon from @Image2: a young knight with short brown hair, silver plate armor with sapphire-blue panels and a gold sun emblem on the chest, a royal-blue cape, a large silver kite shield with a golden sunburst crest (no face) strapped to his LEFT forearm, and a longsword in his RIGHT hand. The shield stays on his left arm in every shot.
-
-The hounds: wolf-sized black iron-furred hounds with red eyes.
-
-[0s-4s | Roar] Wide low three-quarter shot from the front right of the steps, so the whole length of the Cerberus's body and all four legs are visible: it stands on all four paws planted at the top of the stone steps between the two statues, lowers its shoulders like a wolf about to pounce, stretches its three necks forward and roars with all three jaws wide open; the black hounds at the foot of the steps scatter to the left and right; chunks of stone fall from the arch behind it. Camera: slow dolly in.
-[4s-7s | Flames] Low-angle medium shot of the three heads, the front legs and chest visible below them: the heads swing down, jaws open wide, and pour out three streams of violet-black flame that roll down the steps; the fur ripples in the heat wave. Camera: slow push in.
-[7s-11s | Charge] Over Leon's right shoulder: the Cerberus bounds down the steps in a low four-legged gallop like a giant wolf, front paws landing halfway down so the steps crack and burst, and charges straight at Leon, growing until its body fills the frame; dust and stone fragments fly toward the camera. Camera: locked behind Leon, with ground shake on each footfall.
-[11s-15s | Claw and shield] Low wide angle from behind and to the right of Leon, with Leon and the whole Cerberus in the same frame: the Cerberus skids to a stop on its four paws, lifts ONE front paw high and slams its claws down at Leon while the other three paws stay on the ground; Leon braces behind the kite shield on his left arm, the golden sunburst crest flares and spreads into a round wall of golden light; the claw hits the light wall with a shockwave of gold sparks; the Cerberus is knocked back, sliding backward on all four paws with its three heads recoiling; Leon slides back one step and holds. Camera: static, strong shake on the impact.
-Light and color: warm low morning sun from behind the ruins through the haze, bright rim light on the white fur; the violet-black flames throw flickering purple light on the fur and stone; the shield wall glows warm gold. Base color ivory stone and golden haze, secondary white-silver fur and black iron, accent violet-black flame and the shield's gold.
-Keep: the Cerberus is a quadruped in every shot: it always stands, runs and fights on four legs like a wolf, its body stays horizontal, and it never rises onto its hind legs or stands upright like a bear or a person; exactly one Cerberus with exactly three heads; exactly one Leon; the shield on Leon's left arm; the same location as @Image1; the camera stays on the same side of the action. Do not introduce: text, subtitles, logos, watermarks, panel borders or numbers, a grey untextured 3D look, extra characters, extra heads, blood, gore. Audio: roars, roaring flames, cracking stone, a heavy impact and a metallic shield clang only; no music, no speech.
-```
-
-</details>
-
-[单页 · Case page](./x-2125795267643589086.md) · [原帖 · Source](https://x.com/AwajiAqua/status/2125795267643589086)
 
 ### 3. [银色飞船俯冲进苏醒的外星机器 · A silver spacecraft dives into an awakening alien machine](./x-2128634073547473099.md)
 

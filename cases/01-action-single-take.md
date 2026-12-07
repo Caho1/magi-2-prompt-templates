@@ -14,7 +14,7 @@ One-take FPV chases, racing and creature action with hard physical constraints.
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125373412910747712.md"><img src="../previews/x-2125373412910747712.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="../cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125950604694667400.md"><img src="../previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="../cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125950604694667400.md"><img src="../previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="../cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125537498659225849.md"><img src="../previews/x-2125537498659225849.webp" width="260" alt="草原上的猎豹追逐"></a><br><a href="../cases/x-2125537498659225849.md"><b>草原上的猎豹追逐</b></a><br><sub>20s · 21:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@ Global style lock: cinematic photoreal FPV documentary footage, consistent creat
 
 ### 2. [70 年代港式武侠打斗 · An old-school Hong Kong kung fu sequence](./x-2125950604694667400.md)
 
-`时长未写 · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 115 赞 · 43 收藏 · 15,062 浏览（2026-12-07 查看）
+`30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 115 赞 · 43 收藏 · 15,062 浏览（2026-12-07 查看）
 
 先写全局画质块（宽银幕 2.35:1、褪色 Eastmancolor、胶片颗粒、雨夜与灯笼光），再给 11 个带时间戳的动作段。
 

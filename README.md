@@ -18,9 +18,9 @@
 <td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/higgsfield-guide-01.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>duration n/a · 16:9 · text-to-video · Chinese prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="260" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="260" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/x-2125795267643589086.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
 </tr>
 </table>
 
@@ -112,7 +112,7 @@ One-take FPV chases, racing and creature action with hard physical constraints. 
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/x-2125373412910747712.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>duration n/a · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
 </tr>
 </table>
 
@@ -137,8 +137,8 @@ Myth, magic realism, impossible transitions and reference-driven set pieces. **1
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/x-2125795267643589086.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
 </tr>
 </table>
 
@@ -150,7 +150,7 @@ Physical comedy, sketches and multi-location gag sequences. **13** cases (11 wit
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="A cat on a vintage Lisbon tram"></a><br><a href="./cases/x-2126304231179309362.md"><b>A cat on a vintage Lisbon tram</b></a><br><sub>duration n/a · aspect n/a · reference-driven · English prompt</sub></td>
 </tr>
 </table>
