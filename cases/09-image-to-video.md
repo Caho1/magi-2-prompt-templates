@@ -82,7 +82,7 @@ Open on the first frame and end exactly on the last frame. Two hands, the only h
 
 ## 5. A silver-haired runner in hand-drawn animation (`x-2126084218660827582`)
 
-- **Mode:** `references(omni)` &middot; **Duration:** `26s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `zh`
+- **Mode:** `references(omni)` &middot; **Duration:** `26s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `en+zh (mixed)`
 - **Source:** [https://x.com/yachimat_manga/status/2126084218660827582](https://x.com/yachimat_manga/status/2126084218660827582) &middot; **Author:** @yachimat_manga &middot; **Posted:** 2026-11-27
 - **Engagement (checked 2026-12-07):** 38 likes, 12 bookmarks, 5,191 impressions
 
