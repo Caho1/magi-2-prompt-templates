@@ -2,7 +2,7 @@
 
 Physical comedy, sketches and multi-location gag sequences.
 
-> Cases in this section: **6** &middot; Prompts are quoted verbatim from the linked sources; copyright stays with the original authors (see [cases/README.md](./README.md)).
+> Cases in this section: **7** &middot; Prompts are quoted verbatim from the linked sources; copyright stays with the original authors (see [cases/README.md](./README.md)).
 
 ---
 
@@ -222,7 +222,29 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 
 **Why it works:** About 960 characters for a 30-second British comedy: one rule (a chain of accidents follows the woman through London), seamless continuity inside each location, hard cuts between locations, and an explicit 'No dialogue, narration, subtitles or background music'.
 
-## 3. In a hurry from bedroom to taxi (`x-2125863211102802157`)
+## 3. A cat on a vintage Lisbon tram (`x-2126304231179309362`)
+
+- **Mode:** `references(omni)` &middot; **Duration:** `not stated` &middot; **Aspect Ratio:** `not stated` &middot; **Language:** `en`
+- **Source:** [https://x.com/doctorwasif/status/2126304231179309362](https://x.com/doctorwasif/status/2126304231179309362) &middot; **Author:** @doctorwasif &middot; **Posted:** 2026-11-27
+- **Engagement (checked 2026-12-07):** 274 likes, 15 bookmarks, 71,357 impressions
+
+```text
+**고양이 × 리스본 트램**
+
+A young woman (Image 1 = her face and hair) is already settling into a varnished wooden window seat of a vintage yellow Lisbon tram waiting at a hillside stop, steep cobbled street, pastel tiled facades and warm afternoon light outside the open window, brass handrails and polished wood panelling around her, cradling a small fluffy cream-and-grey cat and nuzzling it; once seated she lifts it up to the camera, melting with adoration, and says: "우리 애기에요." A beat later, hard cut to the exact same locked framing: she lowers the cat onto the wooden seat beside her, clips a small harness leash to the armrest, and the tram bell clangs twice as the carriage jolts and starts to creak forward, the cat's ears flick; she turns to it, mouth toward the camera, and coos: "준비됐어?", and the cat answers with a soft meow. Hard cut, same locked framing, now climbing a steep cobbled street: the window is fully open, terracotta rooftops, laundry lines and tiled walls slide past in motion blur, warm wind rushes in whipping her hair and ruffling the cat's fur; one hand on the window frame, the other clutching at her whipping hair, she scrunches her face and yelps half-laughing: "으아, 내 머리!" Hard cut, same locked framing: the tram rattles through a narrow alley, walls close on both sides and the light flickers between shade and sun, she fishes a cat treat from her bag and holds it up, the cat's eyes locking on it with an eager meow, and she says to it with a teasing smile: "간식 줄까?!" Hard cut, same locked framing: the tram slowing at a crest, wheels squealing softly and the carriage rocking at a lazy pace, she props an elbow on the window ledge, jaw on her hand in a loose pose, glances out at the open sky and river view then side-eyes the lens and sighs: "오늘 날씨가 진짜.." At the end, hard cut to arrival, same locked framing: the tram has pulled to a halt at a viewpoint stop, brakes hissing and the street outside stops moving past; she leans toward the camera, warm and playful with the cat on the seat beside her, reaches a hand toward the lens as if to switch off the cam, and says clearly: "도착! 다녀올게요." — her hand grazes the lens and the clip cuts out.
+
+Keep her face and hair exactly as the reference and never copy its background. The vintage yellow tram interior, its wooden seats, brass rails and open window stay identical, the small cream-and-grey cat stays the same in every cut, and the window stays fully open from the third cut on; the first two cuts sit at the hillside stop and the rest happen on the moving tram and at the viewpoint stop.
+
+The camera is one locked viewpoint low on the wooden seat between the woman and the cat, slightly wide-angle, seeing the woman at the window seat and the cat beside her; every cut returns to this exact position and focal length and the camera never moves, pans, tilts, zooms, dollies, drones or reframes — only the woman and the cat move, rhythm coming only from that and hard cuts; no camera, mount, tripod or filming rig is ever visible, no rig reflection or shadow.
+
+Shot like real self-filmed vlog footage in live-action photorealism: true skin texture with pores and fine hairs, film grain, natural light falloff, no beauty filter or skin smoothing, no 3D-render, CGI or AI-plastic gloss, staying razor-sharp through wind and motion. Never render a reference sheet or duplicate a subject. No subtitles, no on-screen text, no logo, no watermark.
+
+Diegetic sound only and absolutely no background music, not even at the end: tram bell clangs, wheels grinding on steel rails, creaking wood, rushing window wind, brake squeal and hiss, distant street murmur, the cat's soft meows and collar bell; her spoken lines are all live and frontal with the lips clearly visible and the mouth matching the words, in Korean, no voiceover.
+```
+
+**Why it works:** Korean-language dialogue with a face reference (Image 1): six quoted Korean lines, hard cuts back to 'the exact same locked framing', and an audio paragraph stating that the lines are live, frontal, lips visible, no voiceover.
+
+## 4. In a hurry from bedroom to taxi (`x-2125863211102802157`)
 
 - **Mode:** `text-to-video` &middot; **Duration:** `30s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `en`
 - **Source:** [https://x.com/AIwithSynthia/status/2125863211102802157](https://x.com/AIwithSynthia/status/2125863211102802157) &middot; **Author:** @AIwithSynthia &middot; **Posted:** 2026-11-26
@@ -272,7 +294,7 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 **Why it works:** Route-chain prompt: an ENVIRONMENT list of 16 locations and a MOOD ARC, so the model gets the whole journey as a progression.
 
-## 4. A routine stop through a body camera (`x-2125873134322733507`)
+## 5. A routine stop through a body camera (`x-2125873134322733507`)
 
 - **Mode:** `text-to-video` &middot; **Duration:** `12s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `en`
 - **Source:** [https://x.com/weiinberg/status/2125873134322733507](https://x.com/weiinberg/status/2125873134322733507) &middot; **Author:** @weiinberg &middot; **Posted:** 2026-11-26
@@ -284,7 +306,7 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 **Why it works:** Bodycam format specified first (camera type, aspect, length), then time ranges, then an Audio line. Under 900 characters.
 
-## 5. Convenience-store comedy (official guide, 15s) (`sandai-guide-convenience-store`)
+## 6. Convenience-store comedy (official guide, 15s) (`sandai-guide-convenience-store`)
 
 - **Mode:** `references(omni)` &middot; **Duration:** `15s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `en`
 - **Source:** [https://sand.ai/resource/magi-2-prompt-guide/](https://sand.ai/resource/magi-2-prompt-guide/) &middot; **Author:** Sand.ai (prompt guide)
@@ -345,7 +367,7 @@ with the action. No background music, dialogue, or subtitles.
 
 **Why it works:** The official Sand.ai guide's worked example: a 15-second convenience-store comedy written in the recommended Overview / Sequence of events / continuity structure.
 
-## 6. 修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） (`woshipm-xianxia-monkey-skit-15s`)
+## 7. 修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） (`woshipm-xianxia-monkey-skit-15s`)
 
 - **Mode:** `references(omni)` &middot; **Duration:** `15s` &middot; **Aspect Ratio:** `16:9` &middot; **Language:** `zh`
 - **Source:** [https://www.woshipm.com/ai/6500961.html](https://www.woshipm.com/ai/6500961.html) &middot; **Author:** 阿真Irene (人人都是产品经理) &middot; **Posted:** 2026-11-27

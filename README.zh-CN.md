@@ -12,7 +12,7 @@
   <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/在线体验-Try%20MAGI--2-a3e635?style=flat-square&logoColor=000" alt="在线体验 Try MAGI-2"></a>
   <img src="https://img.shields.io/badge/适配模型-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="MAGI 2 480B MoE">
   <img src="https://img.shields.io/badge/模板数量-26%20套实测模板-2563eb?style=flat-square" alt="26 套模板">
-  <img src="https://img.shields.io/badge/真实案例-57%20条带出处-f59e0b?style=flat-square" alt="57 条带出处案例">
+  <img src="https://img.shields.io/badge/真实案例-61%20条带出处-f59e0b?style=flat-square" alt="61 条带出处案例">
   <img src="https://img.shields.io/badge/工程配套-JSON%20%2B%20CLI-059669?style=flat-square" alt="JSON + CLI">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT 协议"></a>
 </p>
@@ -27,7 +27,7 @@ Sand.ai 发布的 **MAGI 2**（480B MoE，每 token 约 28B 激活参数）与�
 2. **单次生成原生同步音频**：画面、拟音（foley）、环境底噪、配乐与人物对口型对话一次生成。
 3. **Omni-Reference 多模态参考**：支持首尾帧锁定，以及最多 20 个参考素材（10 图 + 5 视频 + 5 音频）保持角色与风格一致。
 
-传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**57 条带出处的真实案例**（提示词原文 + 作者 + 链接）、**5 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
+传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**61 条带出处的真实案例**（提示词原文 + 作者 + 链接）、**5 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
 
 > **不想折腾本地显卡或绑定月付订阅，想立刻试跑这些模板？**
 > 可直接访问 **[trymagi2.com](https://trymagi2.com/)** 在线生成 5 秒 1080p 原生带声音视频（一次性积分包按量付费，无自动续费）。
@@ -48,7 +48,7 @@ magi-2-prompt-templates/
 │   ├── 03-commercial-product.md       # 商业广告、微距质感、腕表/饮品/数码（5 套）
 │   ├── 04-image-to-video-omni.md      # 首帧图生视频、首尾帧过渡、多图角色锁定（5 套）
 │   └── 05-cinematic-stylized.md       # 航拍跟拍、二次元动画、科幻与纪录片风格（5 套）
-├── cases/                             # 57 条真实案例（10 个分类），含出处与版权/下架说明
+├── cases/                             # 61 条真实案例（10 个分类），含出处与版权/下架说明
 │   └── README.md                      # 索引、来源、权利归属与下架方式
 ├── guides/                            # 工程实战与排错手册
 │   ├── official-prompt-guide-digest.md # 官方/合作方提示词写法要点（每条带出处）
@@ -58,7 +58,7 @@ magi-2-prompt-templates/
 │   └── local-hardware-comfyui.md      # 480B / 114B Preview / MAGI-1 显存与 ComfyUI 对照
 ├── data/
 │   ├── prompts.json                   # 机器可读 JSON 模板库（便于接 API、脚本或 ComfyUI 节点）
-│   └── cases.json                     # 57 条真实案例（含来源、作者与参数）
+│   └── cases.json                     # 61 条真实案例（含来源、作者与参数）
 └── scripts/
     └── build_prompt.py                # 零依赖 Python CLI：检索、导出、行前检查提示词
 ```
@@ -131,16 +131,16 @@ Constraints: no on-screen text, no watermarks, consistent wet neon reflections a
 
 ## 真实案例
 
-57 条提示词来自 Sand.ai 官方指南、Higgsfield 与 Runware 文档、中文社区文章和公开 X 帖子，均保留原文，并附作者、链接和已知参数。提示词版权归原作者所有，详见[权利归属与下架方式](./cases/README.md#rights-and-takedown)（英文）。
+61 条提示词来自 Sand.ai 官方指南、Higgsfield 与 Runware 文档、中文社区文章和公开 X 帖子，均保留原文，并附作者、链接和已知参数。提示词版权归原作者所有，详见[权利归属与下架方式](./cases/README.md#rights-and-takedown)（英文）。
 
 | 分类 | 数量 |
 |---|---|
 | [动作 / 追逐 / 一镜到底](./cases/01-action-single-take.md) | 4 |
 | [动画 / 二次元 / 风格化](./cases/02-anime-animation.md) | 6 |
 | [奇幻 / 超现实](./cases/03-fantasy-surreal.md) | 5 |
-| [喜剧 / 小品](./cases/04-comedy-skits.md) | 6 |
-| [短片 / 剧情 / 悬疑](./cases/05-short-film-drama.md) | 5 |
-| [广告 / UGC / 社媒](./cases/06-commercial-ugc.md) | 7 |
+| [喜剧 / 小品](./cases/04-comedy-skits.md) | 7 |
+| [短片 / 剧情 / 悬疑](./cases/05-short-film-drama.md) | 6 |
+| [广告 / UGC / 社媒](./cases/06-commercial-ugc.md) | 9 |
 | [音乐视频](./cases/07-music-video.md) | 2 |
 | [音频 / 对白 / 对口型](./cases/08-audio-dialogue.md) | 11 |
 | [图生视频 / 首尾帧](./cases/09-image-to-video.md) | 5 |

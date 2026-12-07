@@ -12,7 +12,7 @@
   <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/Playground-Try%20MAGI--2-a3e635?style=flat-square&logoColor=000" alt="Try MAGI-2 Playground"></a>
   <img src="https://img.shields.io/badge/Model-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="MAGI 2 480B MoE">
   <img src="https://img.shields.io/badge/Templates-26%20Curated-2563eb?style=flat-square" alt="26 Templates">
-  <img src="https://img.shields.io/badge/Real%20Cases-57%20Sourced-f59e0b?style=flat-square" alt="57 sourced cases">
+  <img src="https://img.shields.io/badge/Real%20Cases-61%20Sourced-f59e0b?style=flat-square" alt="61 sourced cases">
   <img src="https://img.shields.io/badge/Dataset-JSON%20%2B%20CLI-059669?style=flat-square" alt="JSON + CLI">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT License"></a>
 </p>
@@ -27,7 +27,7 @@ Sand.ai's **MAGI 2** (480B MoE, ~28B active parameters) differs sharply from sil
 2. **Native synchronized audio** (foley, room tone, score, and lip-synced speech generated in the same pass).
 3. **Omni-Reference conditioning** (start/end keyframes plus up to 20 multimodal references: 10 images, 5 videos, 5 audio clips).
 
-Short tag-soup prompts (*"cinematic 8k masterpiece"*) waste these strengths and frequently produce drifting camera motion or silent audio tracks. This repository packages **26 tested prompt templates**, **57 sourced real-world cases** (verbatim prompts with author and link), **5 practical engineering guides**, a **machine-readable JSON dataset**, and a **Python CLI prompt linter** so creators and developers can ship reliable 1080p renders faster.
+Short tag-soup prompts (*"cinematic 8k masterpiece"*) waste these strengths and frequently produce drifting camera motion or silent audio tracks. This repository packages **26 tested prompt templates**, **61 sourced real-world cases** (verbatim prompts with author and link), **5 practical engineering guides**, a **machine-readable JSON dataset**, and a **Python CLI prompt linter** so creators and developers can ship reliable 1080p renders faster.
 
 > **Want to test prompts immediately without setting up GPUs or monthly subscriptions?**
 > Try the hosted 5-second 1080p playground & specs hub at **[trymagi2.com](https://trymagi2.com/)** (pay-as-you-go credit packs, no subscription).
@@ -48,7 +48,7 @@ magi-2-prompt-templates/
 │   ├── 03-commercial-product.md       # Macro textures, beverage/watch/tech ads (5)
 │   ├── 04-image-to-video-omni.md      # Keyframes & 20-asset Omni-Reference prompts (5)
 │   └── 05-cinematic-stylized.md       # Aerial tracking, sci-fi, anime, documentary (5)
-├── cases/                             # 57 real-world prompts with provenance, across 10 categories
+├── cases/                             # 61 real-world prompts with provenance, across 10 categories
 │   └── README.md                      # Index, sources, rights & takedown policy
 ├── guides/                            # Engineering & troubleshooting playbooks
 │   ├── official-prompt-guide-digest.md # Source-linked tips from Sand.ai, Higgsfield & Runware
@@ -58,7 +58,7 @@ magi-2-prompt-templates/
 │   └── local-hardware-comfyui.md      # 480B vs 114B Preview vs MAGI-1 VRAM matrix
 ├── data/
 │   ├── prompts.json                   # Structured JSON dataset for apps, APIs, & nodes
-│   └── cases.json                     # The 57 real-world cases with source, author & settings
+│   └── cases.json                     # The 61 real-world cases with source, author & settings
 └── scripts/
     └── build_prompt.py                # Zero-dependency CLI browser, exporter & linter
 ```
@@ -82,7 +82,7 @@ python3 scripts/build_prompt.py --category audio-dialogue
 # Print a copy-ready prompt by ID
 python3 scripts/build_prompt.py --show multi-shot-night-market
 
-# Browse the 57 real-world cases and print one
+# Browse the 61 real-world cases and print one
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
 python3 scripts/build_prompt.py --show-case x-2125373412910747712
 
@@ -135,16 +135,16 @@ Constraints: no on-screen text, no watermarks, consistent wet neon reflections a
 
 ## Real-World Cases
 
-57 prompts from Sand.ai's guide, Higgsfield's and Runware's docs, a Chinese community write-up, and public X posts, each quoted verbatim with author, link and settings. Prompts remain the property of their authors; see the [rights and takedown policy](./cases/README.md#rights-and-takedown).
+61 prompts from Sand.ai's guide, Higgsfield's and Runware's docs, a Chinese community write-up, and public X posts, each quoted verbatim with author, link and settings. Prompts remain the property of their authors; see the [rights and takedown policy](./cases/README.md#rights-and-takedown).
 
 | Category | Cases |
 |---|---|
 | [Action, Chase & Single-Take](./cases/01-action-single-take.md) | 4 |
 | [Anime, 2D & Stylized Animation](./cases/02-anime-animation.md) | 6 |
 | [Fantasy & Surreal Worlds](./cases/03-fantasy-surreal.md) | 5 |
-| [Comedy & Skits](./cases/04-comedy-skits.md) | 6 |
-| [Short Film, Drama & Thriller](./cases/05-short-film-drama.md) | 5 |
-| [Commercial, UGC & Social Ads](./cases/06-commercial-ugc.md) | 7 |
+| [Comedy & Skits](./cases/04-comedy-skits.md) | 7 |
+| [Short Film, Drama & Thriller](./cases/05-short-film-drama.md) | 6 |
+| [Commercial, UGC & Social Ads](./cases/06-commercial-ugc.md) | 9 |
 | [Music Video & Performance](./cases/07-music-video.md) | 2 |
 | [Audio, Dialogue & Lip-Sync](./cases/08-audio-dialogue.md) | 11 |
 | [Image-to-Video & Keyframes](./cases/09-image-to-video.md) | 5 |
