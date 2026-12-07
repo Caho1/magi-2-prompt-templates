@@ -34,7 +34,7 @@ python3 scripts/build_prompt.py --show multi-shot-night-market
 
 # Browse the {{N_CASES}} real-world cases and print one
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
-python3 scripts/build_prompt.py --show-case x-2125373412910747712
+python3 scripts/build_prompt.py --show-case fpv-dinosaur-flight
 
 # Lint your own prompt before spending generation credits
 python3 scripts/build_prompt.py --lint "Medium close-up of a barista pouring latte art. Gentle push-in. Audio: steam hiss, ceramic clink, quiet cafe chatter, no background music."

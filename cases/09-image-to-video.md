@@ -13,19 +13,19 @@ Start-frame and start/end-frame animation, and style-locked continuation.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126392321587720222.md"><img src="../previews/x-2126392321587720222.webp" width="260" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="../cases/x-2126392321587720222.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126084218660827582.md"><img src="../previews/x-2126084218660827582.webp" width="260" alt="手绘动画里的银发跑者"></a><br><a href="../cases/x-2126084218660827582.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128631574497476751.md"><img src="../previews/x-2128631574497476751.webp" width="260" alt="用 Niji 静帧驱动的兽族少女"></a><br><a href="../cases/x-2128631574497476751.md"><b>用 Niji 静帧驱动的兽族少女</b></a><br><sub>15s · 16:9 · 图生视频 · 日文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/midjourney-frame-seamless-loop.md"><img src="../previews/midjourney-frame-seamless-loop.webp" width="260" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="../cases/midjourney-frame-seamless-loop.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/silver-haired-runner.md"><img src="../previews/silver-haired-runner.webp" width="260" alt="手绘动画里的银发跑者"></a><br><a href="../cases/silver-haired-runner.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/beast-girl-niji-still.md"><img src="../previews/beast-girl-niji-still.webp" width="260" alt="用 Niji 静帧驱动的兽族少女"></a><br><a href="../cases/beast-girl-niji-still.md"><b>用 Niji 静帧驱动的兽族少女</b></a><br><sub>15s · 16:9 · 图生视频 · 日文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-07.md"><img src="../previews/higgsfield-guide-07.webp" width="260" alt="两帧之间的无声过渡"></a><br><a href="../cases/higgsfield-guide-07.md"><b>两帧之间的无声过渡</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-first-06.md"><img src="../previews/runware-first-06.webp" width="260" alt="Runware 首尾帧主示例"></a><br><a href="../cases/runware-first-06.md"><b>Runware 首尾帧主示例</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/first-last-frame-hero.md"><img src="../previews/first-last-frame-hero.webp" width="260" alt="Runware 首尾帧主示例"></a><br><a href="../cases/first-last-frame-hero.md"><b>Runware 首尾帧主示例</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/silent-two-frame-transition.md"><img src="../previews/silent-two-frame-transition.webp" width="260" alt="两帧之间的无声过渡"></a><br><a href="../cases/silent-two-frame-transition.md"><b>两帧之间的无声过渡</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [从 Midjourney 画面起步的 30 秒无缝循环 · A 30-second seamless loop that opens on a Midjourney frame](./x-2126392321587720222.md)
+### 1. [从 Midjourney 画面起步的 30 秒无缝循环 · A 30-second seamless loop that opens on a Midjourney frame](./midjourney-frame-seamless-loop.md)
 
 `30s · 16:9 · 图生视频 · 英文提示词` · 社区 · X · @minuitIA · 40 赞 · 6 收藏 · 1,001 浏览（2026-12-07 查看）
 
@@ -54,9 +54,9 @@ No photorealism, no 3D rendering, no CGI look, no plastic textures, no static ho
 
 </details>
 
-[单页 · Case page](./x-2126392321587720222.md) · [原帖 · Source](https://x.com/minuitIA/status/2126392321587720222)
+[单页 · Case page](./midjourney-frame-seamless-loop.md) · [原帖 · Source](https://x.com/minuitIA/status/2126392321587720222)
 
-### 2. [手绘动画里的银发跑者 · A silver-haired runner in hand-drawn animation](./x-2126084218660827582.md)
+### 2. [手绘动画里的银发跑者 · A silver-haired runner in hand-drawn animation](./silver-haired-runner.md)
 
 `26s · 16:9 · 参考驱动 · 中英混合` · 社区 · X · @yachimat_manga · 38 赞 · 12 收藏 · 5,191 浏览（2026-12-07 查看）
 
@@ -104,9 +104,9 @@ HiggsFieldのMAGI-2でつくりました
 
 </details>
 
-[单页 · Case page](./x-2126084218660827582.md) · [原帖 · Source](https://x.com/yachimat_manga/status/2126084218660827582)
+[单页 · Case page](./silver-haired-runner.md) · [原帖 · Source](https://x.com/yachimat_manga/status/2126084218660827582)
 
-### 3. [用 Niji 静帧驱动的兽族少女 · A beast-girl animated from a Niji still](./x-2128631574497476751.md)
+### 3. [用 Niji 静帧驱动的兽族少女 · A beast-girl animated from a Niji still](./beast-girl-niji-still.md)
 
 `15s · 16:9 · 图生视频 · 日文提示词` · 社区 · X · @su_nagomi · 6 赞 · 0 收藏 · 285 浏览（2026-12-07 查看）
 
@@ -199,9 +199,28 @@ SE：
 
 </details>
 
-[单页 · Case page](./x-2128631574497476751.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128631574497476751)
+[单页 · Case page](./beast-girl-niji-still.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128631574497476751)
 
-### 4. [两帧之间的无声过渡 · Silent Transition Between Two Frames](./higgsfield-guide-07.md)
+### 4. [Runware 首尾帧主示例 · Runware first-and-last-frame hero example](./first-last-frame-hero.md)
+
+`8s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
+
+Runware 指南：首尾帧模式；提示词写“从首帧开始、精确结束在尾帧”，只描述两帧之间发生的变化。
+
+<sub>Runware guide: first- and last-frame mode; the prompt says 'open on the first frame and end exactly on the last frame' and only describes what changes between them.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（540 字符）</summary>
+
+```text
+Open on the first frame and end exactly on the last frame. Two hands, the only hands in the shot, build the poke bowl one topping at a time with the chopsticks: the salmon goes on first, then the avocado, the edamame, the cucumber and the carrot, and a pinch of sesame seeds and the nori strips land last. Locked-off top-down camera, single continuous shot, no cuts. Audio: the soft tap of the chopsticks on the dishes, each topping settling on the rice, quiet kitchen room tone, a light lo-fi beat underneath. No voices, no on-screen text.
+```
+
+</details>
+
+[单页 · Case page](./first-last-frame-hero.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/first-and-last-frame)
+
+### 5. [两帧之间的无声过渡 · Silent Transition Between Two Frames](./silent-two-frame-transition.md)
 
 `8s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -228,28 +247,9 @@ POSITIVE LOCKS: the same three students until they leave; each one walks out thr
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-07.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./silent-two-frame-transition.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 5. [Runware 首尾帧主示例 · Runware first-and-last-frame hero example](./runware-first-06.md)
-
-`8s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
-
-Runware 指南：首尾帧模式；提示词写“从首帧开始、精确结束在尾帧”，只描述两帧之间发生的变化。
-
-<sub>Runware guide: first- and last-frame mode; the prompt says 'open on the first frame and end exactly on the last frame' and only describes what changes between them.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（540 字符）</summary>
-
-```text
-Open on the first frame and end exactly on the last frame. Two hands, the only hands in the shot, build the poke bowl one topping at a time with the chopsticks: the salmon goes on first, then the avocado, the edamame, the cucumber and the carrot, and a pinch of sesame seeds and the nori strips land last. Locked-off top-down camera, single continuous shot, no cuts. Audio: the soft tap of the chopsticks on the dishes, each topping settling on the rice, quiet kitchen room tone, a light lo-fi beat underneath. No voices, no on-screen text.
-```
-
-</details>
-
-[单页 · Case page](./runware-first-06.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/first-and-last-frame)
-
-### 6. [让一张静态图动起来 · Animate a Still Image](./higgsfield-guide-08.md)
+### 6. [让一张静态图动起来 · Animate a Still Image](./animate-still-image.md)
 
 `6s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -274,9 +274,9 @@ SOUND: the soft rhythmic creak of the ropes on the branch, the swish of satin wi
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-08.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./animate-still-image.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 7. [宋代绢本画：孩童击球（首帧图生视频，15s 1:1） · Song-dynasty silk painting: children playing ball (first-frame I2V, 15s, 1:1)](./woshipm-song-painting-ball-i2v.md)
+### 7. [宋代绢本画：孩童击球（首帧图生视频，15s 1:1） · Song-dynasty silk painting: children playing ball (first-frame I2V, 15s, 1:1)](./song-painting-ball-game.md)
 
 `15s · 1:1 · 图生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -305,7 +305,7 @@ SOUND: the soft rhythmic creak of the ropes on the branch, the swish of satin wi
 
 </details>
 
-[单页 · Case page](./woshipm-song-painting-ball-i2v.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./song-painting-ball-game.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
 
 ## 起始模板 · Starter templates
 

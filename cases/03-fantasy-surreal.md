@@ -13,29 +13,69 @@ Myth, magic realism, impossible transitions and reference-driven set pieces.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2129055603310125203.md"><img src="../previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="../cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125795267643589086.md"><img src="../previews/x-2125795267643589086.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="../cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128634073547473099.md"><img src="../previews/x-2128634073547473099.webp" width="260" alt="银色飞船俯冲进苏醒的外星机器"></a><br><a href="../cases/x-2128634073547473099.md"><b>银色飞船俯冲进苏醒的外星机器</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/knight-faces-cerberus.md"><img src="../previews/knight-faces-cerberus.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="../cases/knight-faces-cerberus.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/shrine-festival-swordswoman.md"><img src="../previews/shrine-festival-swordswoman.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="../cases/shrine-festival-swordswoman.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/spacecraft-dives-alien-machine.md"><img src="../previews/spacecraft-dives-alien-machine.webp" width="260" alt="银色飞船俯冲进苏醒的外星机器"></a><br><a href="../cases/spacecraft-dives-alien-machine.md"><b>银色飞船俯冲进苏醒的外星机器</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125650981350428965.md"><img src="../previews/x-2125650981350428965.webp" width="260" alt="天上的门"></a><br><a href="../cases/x-2125650981350428965.md"><b>天上的门</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125953898360029477.md"><img src="../previews/x-2125953898360029477.webp" width="260" alt="沉入浅水的石之城"></a><br><a href="../cases/x-2125953898360029477.md"><b>沉入浅水的石之城</b></a><br><sub>30s · 16:9 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127854969743352141.md"><img src="../previews/x-2127854969743352141.webp" width="260" alt="暮色草地上的法师对红色幽灵"></a><br><a href="../cases/x-2127854969743352141.md"><b>暮色草地上的法师对红色幽灵</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/door-in-the-sky.md"><img src="../previews/door-in-the-sky.webp" width="260" alt="天上的门"></a><br><a href="../cases/door-in-the-sky.md"><b>天上的门</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/sunken-stone-town.md"><img src="../previews/sunken-stone-town.webp" width="260" alt="沉入浅水的石之城"></a><br><a href="../cases/sunken-stone-town.md"><b>沉入浅水的石之城</b></a><br><sub>30s · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/wizard-vs-red-wraith.md"><img src="../previews/wizard-vs-red-wraith.webp" width="260" alt="暮色草地上的法师对红色幽灵"></a><br><a href="../cases/wizard-vs-red-wraith.md"><b>暮色草地上的法师对红色幽灵</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125709346759929957.md"><img src="../previews/x-2125709346759929957.webp" width="260" alt="黎明林间的木质精灵女王"></a><br><a href="../cases/x-2125709346759929957.md"><b>黎明林间的木质精灵女王</b></a><br><sub>时长未写 · 4:3 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125658296052813844.md"><img src="../previews/x-2125658296052813844.webp" width="260" alt="一镜到底的五种画风"></a><br><a href="../cases/x-2125658296052813844.md"><b>一镜到底的五种画风</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125765023653843175.md"><img src="../previews/x-2125765023653843175.webp" width="260" alt="Skyfall Protocol：十镜头 21:9 科幻动作"></a><br><a href="../cases/x-2125765023653843175.md"><b>Skyfall Protocol：十镜头 21:9 科幻动作</b></a><br><sub>30s · 21:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/wooden-faerie-queen-dawn.md"><img src="../previews/wooden-faerie-queen-dawn.webp" width="260" alt="黎明林间的木质精灵女王"></a><br><a href="../cases/wooden-faerie-queen-dawn.md"><b>黎明林间的木质精灵女王</b></a><br><sub>时长未写 · 4:3 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/five-art-styles-one-take.md"><img src="../previews/five-art-styles-one-take.webp" width="260" alt="一镜到底的五种画风"></a><br><a href="../cases/five-art-styles-one-take.md"><b>一镜到底的五种画风</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/skyfall-protocol-ten-shots.md"><img src="../previews/skyfall-protocol-ten-shots.webp" width="260" alt="Skyfall Protocol：十镜头 21:9 科幻动作"></a><br><a href="../cases/skyfall-protocol-ten-shots.md"><b>Skyfall Protocol：十镜头 21:9 科幻动作</b></a><br><sub>30s · 21:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125963692999328074.md"><img src="../previews/x-2125963692999328074.webp" width="260" alt="观景台上的巨大黑鸟"></a><br><a href="../cases/x-2125963692999328074.md"><b>观景台上的巨大黑鸟</b></a><br><sub>15s · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127860449534202061.md"><img src="../previews/x-2127860449534202061.webp" width="82" height="146" alt="目击者手机拍下的纽约上空巨舰"></a><br><a href="../cases/x-2127860449534202061.md"><b>目击者手机拍下的纽约上空巨舰</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/giant-black-bird-deck.md"><img src="../previews/giant-black-bird-deck.webp" width="260" alt="观景台上的巨大黑鸟"></a><br><a href="../cases/giant-black-bird-deck.md"><b>观景台上的巨大黑鸟</b></a><br><sub>15s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/eyewitness-giant-ship-nyc.md"><img src="../previews/eyewitness-giant-ship-nyc.webp" width="82" height="146" alt="目击者手机拍下的纽约上空巨舰"></a><br><a href="../cases/eyewitness-giant-ship-nyc.md"><b>目击者手机拍下的纽约上空巨舰</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [神乐祭里的剑士对战黑面舞者（25 个切镜） · A shrine-festival swordswoman against a masked dancer in 25 cuts](./x-2129055603310125203.md)
+### 1. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./knight-faces-cerberus.md)
+
+`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @AwajiAqua · 46 赞 · 4 收藏 · 2,136 浏览（2026-12-07 查看）
+
+开头写明设置（16:9 / 1080p / 15 秒 / 开音频 / 关提示词增强）。@Image1-3 各有分工，其中 @Image3 是按时间顺序排列的 3x3 深度图网格，用来控制镜头构图。
+
+<sub>Header states settings (16:9 / 1080p / 15 s / audio on / prompt enhance off). @Image1-3 each get a job; @Image3 is a 3x3 grid of depth maps in time order used to control camera framing.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,931 字符）</summary>
+
+```text
+Settings: 16:9 / 1080p / 15s / audio on / prompt enhance off
+
+@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.
+
+@Image3 is a 3x3 grid of linear depth maps of this exact shot (white = near, black = far), in time order from top-left to bottom-right. Use it only for depth, layout, occlusion, the Cerberus's four-legged body and its path down the steps, camera positions and the relative scale. Do not show any grayscale image, panel borders or the grid.
+
+A 15-second high-fantasy action shot in four cuts at a sunlit ancient ruin: a giant three-headed Cerberus, a four-legged wolf beast, roars, breathes violet-black flame, gallops down the stone steps on all four legs and is knocked back by the golden light wall of Leon's shield.
+
+Style lock: the exact look of @Image1, a painting: dreamlike, ultra-detailed, semi-photoreal high fantasy, ancient ivory-and-gold ruins with two giant robed stone statues holding staffs on either side of wide stone steps, waterfalls behind, soft golden morning haze, sun shafts and glittering mist. Keep this painterly-photoreal finish, its color grade and its fine detail in every frame.
+
+The Cerberus from @Image1: one giant three-headed wolf beast with long flowing white-silver fur, a crown of spiked golden horns on each head, glowing amber eyes, dark black-iron armor plates with gold trim on its back, shoulders and legs, and a faint pale-blue crystal glow in its chest. Its body is horizontal like a wolf's, carried on four thick legs. Scale: 5 meters at the shoulder and 10 meters long. Leon's head reaches only the height of its elbow, and one of its paws is as wide as Leon's shoulders.
+
+Leon from @Image2: a young knight with short brown hair, silver plate armor with sapphire-blue panels and a gold sun emblem on the chest, a royal-blue cape, a large silver kite shield with a golden sunburst crest (no face) strapped to his LEFT forearm, and a longsword in his RIGHT hand. The shield stays on his left arm in every shot.
+
+The hounds: wolf-sized black iron-furred hounds with red eyes.
+
+[0s-4s | Roar] Wide low three-quarter shot from the front right of the steps, so the whole length of the Cerberus's body and all four legs are visible: it stands on all four paws planted at the top of the stone steps between the two statues, lowers its shoulders like a wolf about to pounce, stretches its three necks forward and roars with all three jaws wide open; the black hounds at the foot of the steps scatter to the left and right; chunks of stone fall from the arch behind it. Camera: slow dolly in.
+[4s-7s | Flames] Low-angle medium shot of the three heads, the front legs and chest visible below them: the heads swing down, jaws open wide, and pour out three streams of violet-black flame that roll down the steps; the fur ripples in the heat wave. Camera: slow push in.
+[7s-11s | Charge] Over Leon's right shoulder: the Cerberus bounds down the steps in a low four-legged gallop like a giant wolf, front paws landing halfway down so the steps crack and burst, and charges straight at Leon, growing until its body fills the frame; dust and stone fragments fly toward the camera. Camera: locked behind Leon, with ground shake on each footfall.
+[11s-15s | Claw and shield] Low wide angle from behind and to the right of Leon, with Leon and the whole Cerberus in the same frame: the Cerberus skids to a stop on its four paws, lifts ONE front paw high and slams its claws down at Leon while the other three paws stay on the ground; Leon braces behind the kite shield on his left arm, the golden sunburst crest flares and spreads into a round wall of golden light; the claw hits the light wall with a shockwave of gold sparks; the Cerberus is knocked back, sliding backward on all four paws with its three heads recoiling; Leon slides back one step and holds. Camera: static, strong shake on the impact.
+Light and color: warm low morning sun from behind the ruins through the haze, bright rim light on the white fur; the violet-black flames throw flickering purple light on the fur and stone; the shield wall glows warm gold. Base color ivory stone and golden haze, secondary white-silver fur and black iron, accent violet-black flame and the shield's gold.
+Keep: the Cerberus is a quadruped in every shot: it always stands, runs and fights on four legs like a wolf, its body stays horizontal, and it never rises onto its hind legs or stands upright like a bear or a person; exactly one Cerberus with exactly three heads; exactly one Leon; the shield on Leon's left arm; the same location as @Image1; the camera stays on the same side of the action. Do not introduce: text, subtitles, logos, watermarks, panel borders or numbers, a grey untextured 3D look, extra characters, extra heads, blood, gore. Audio: roars, roaring flames, cracking stone, a heavy impact and a metallic shield clang only; no music, no speech.
+```
+
+</details>
+
+[单页 · Case page](./knight-faces-cerberus.md) · [原帖 · Source](https://x.com/AwajiAqua/status/2125795267643589086)
+
+### 2. [神乐祭里的剑士对战黑面舞者（25 个切镜） · A shrine-festival swordswoman against a masked dancer in 25 cuts](./shrine-festival-swordswoman.md)
 
 `30s · 1:1 · 参考驱动 · 日文提示词` · 社区 · X · @ai_lifehack55 · 126 赞 · 6 收藏 · 1,981 浏览（2026-12-07 查看）
 
@@ -266,49 +306,9 @@ BGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし�
 
 </details>
 
-[单页 · Case page](./x-2129055603310125203.md) · [原帖 · Source](https://x.com/ai_lifehack55/status/2129055603310125203)
+[单页 · Case page](./shrine-festival-swordswoman.md) · [原帖 · Source](https://x.com/ai_lifehack55/status/2129055603310125203)
 
-### 2. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./x-2125795267643589086.md)
-
-`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @AwajiAqua · 46 赞 · 4 收藏 · 2,136 浏览（2026-12-07 查看）
-
-开头写明设置（16:9 / 1080p / 15 秒 / 开音频 / 关提示词增强）。@Image1-3 各有分工，其中 @Image3 是按时间顺序排列的 3x3 深度图网格，用来控制镜头构图。
-
-<sub>Header states settings (16:9 / 1080p / 15 s / audio on / prompt enhance off). @Image1-3 each get a job; @Image3 is a 3x3 grid of depth maps in time order used to control camera framing.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（4,931 字符）</summary>
-
-```text
-Settings: 16:9 / 1080p / 15s / audio on / prompt enhance off
-
-@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.
-
-@Image3 is a 3x3 grid of linear depth maps of this exact shot (white = near, black = far), in time order from top-left to bottom-right. Use it only for depth, layout, occlusion, the Cerberus's four-legged body and its path down the steps, camera positions and the relative scale. Do not show any grayscale image, panel borders or the grid.
-
-A 15-second high-fantasy action shot in four cuts at a sunlit ancient ruin: a giant three-headed Cerberus, a four-legged wolf beast, roars, breathes violet-black flame, gallops down the stone steps on all four legs and is knocked back by the golden light wall of Leon's shield.
-
-Style lock: the exact look of @Image1, a painting: dreamlike, ultra-detailed, semi-photoreal high fantasy, ancient ivory-and-gold ruins with two giant robed stone statues holding staffs on either side of wide stone steps, waterfalls behind, soft golden morning haze, sun shafts and glittering mist. Keep this painterly-photoreal finish, its color grade and its fine detail in every frame.
-
-The Cerberus from @Image1: one giant three-headed wolf beast with long flowing white-silver fur, a crown of spiked golden horns on each head, glowing amber eyes, dark black-iron armor plates with gold trim on its back, shoulders and legs, and a faint pale-blue crystal glow in its chest. Its body is horizontal like a wolf's, carried on four thick legs. Scale: 5 meters at the shoulder and 10 meters long. Leon's head reaches only the height of its elbow, and one of its paws is as wide as Leon's shoulders.
-
-Leon from @Image2: a young knight with short brown hair, silver plate armor with sapphire-blue panels and a gold sun emblem on the chest, a royal-blue cape, a large silver kite shield with a golden sunburst crest (no face) strapped to his LEFT forearm, and a longsword in his RIGHT hand. The shield stays on his left arm in every shot.
-
-The hounds: wolf-sized black iron-furred hounds with red eyes.
-
-[0s-4s | Roar] Wide low three-quarter shot from the front right of the steps, so the whole length of the Cerberus's body and all four legs are visible: it stands on all four paws planted at the top of the stone steps between the two statues, lowers its shoulders like a wolf about to pounce, stretches its three necks forward and roars with all three jaws wide open; the black hounds at the foot of the steps scatter to the left and right; chunks of stone fall from the arch behind it. Camera: slow dolly in.
-[4s-7s | Flames] Low-angle medium shot of the three heads, the front legs and chest visible below them: the heads swing down, jaws open wide, and pour out three streams of violet-black flame that roll down the steps; the fur ripples in the heat wave. Camera: slow push in.
-[7s-11s | Charge] Over Leon's right shoulder: the Cerberus bounds down the steps in a low four-legged gallop like a giant wolf, front paws landing halfway down so the steps crack and burst, and charges straight at Leon, growing until its body fills the frame; dust and stone fragments fly toward the camera. Camera: locked behind Leon, with ground shake on each footfall.
-[11s-15s | Claw and shield] Low wide angle from behind and to the right of Leon, with Leon and the whole Cerberus in the same frame: the Cerberus skids to a stop on its four paws, lifts ONE front paw high and slams its claws down at Leon while the other three paws stay on the ground; Leon braces behind the kite shield on his left arm, the golden sunburst crest flares and spreads into a round wall of golden light; the claw hits the light wall with a shockwave of gold sparks; the Cerberus is knocked back, sliding backward on all four paws with its three heads recoiling; Leon slides back one step and holds. Camera: static, strong shake on the impact.
-Light and color: warm low morning sun from behind the ruins through the haze, bright rim light on the white fur; the violet-black flames throw flickering purple light on the fur and stone; the shield wall glows warm gold. Base color ivory stone and golden haze, secondary white-silver fur and black iron, accent violet-black flame and the shield's gold.
-Keep: the Cerberus is a quadruped in every shot: it always stands, runs and fights on four legs like a wolf, its body stays horizontal, and it never rises onto its hind legs or stands upright like a bear or a person; exactly one Cerberus with exactly three heads; exactly one Leon; the shield on Leon's left arm; the same location as @Image1; the camera stays on the same side of the action. Do not introduce: text, subtitles, logos, watermarks, panel borders or numbers, a grey untextured 3D look, extra characters, extra heads, blood, gore. Audio: roars, roaring flames, cracking stone, a heavy impact and a metallic shield clang only; no music, no speech.
-```
-
-</details>
-
-[单页 · Case page](./x-2125795267643589086.md) · [原帖 · Source](https://x.com/AwajiAqua/status/2125795267643589086)
-
-### 3. [银色飞船俯冲进苏醒的外星机器 · A silver spacecraft dives into an awakening alien machine](./x-2128634073547473099.md)
+### 3. [银色飞船俯冲进苏醒的外星机器 · A silver spacecraft dives into an awakening alien machine](./spacecraft-dives-alien-machine.md)
 
 `15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @AllaAisling · 39 赞 · 3 收藏 · 1,658 浏览（2026-12-07 查看）
 
@@ -341,9 +341,9 @@ Made with MAGI-2 in @openart_ai
 
 </details>
 
-[单页 · Case page](./x-2128634073547473099.md) · [原帖 · Source](https://x.com/AllaAisling/status/2128634073547473099)
+[单页 · Case page](./spacecraft-dives-alien-machine.md) · [原帖 · Source](https://x.com/AllaAisling/status/2128634073547473099)
 
-### 4. [天上的门 · The door in the sky](./x-2125650981350428965.md)
+### 4. [天上的门 · The door in the sky](./door-in-the-sky.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Naiknelofar788 · 38 赞 · 8 收藏 · 1,741 浏览（2026-12-07 查看）
 
@@ -365,9 +365,9 @@ Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR 
 
 </details>
 
-[单页 · Case page](./x-2125650981350428965.md) · [原帖 · Source](https://x.com/Naiknelofar788/status/2125650981350428965)
+[单页 · Case page](./door-in-the-sky.md) · [原帖 · Source](https://x.com/Naiknelofar788/status/2125650981350428965)
 
-### 5. [沉入浅水的石之城 · Sunken Stone Town](./x-2125953898360029477.md)
+### 5. [沉入浅水的石之城 · Sunken Stone Town](./sunken-stone-town.md)
 
 `30s · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @akakuma0219 · 30 赞 · 9 收藏 · 1,950 浏览（2026-12-07 查看）
 
@@ -438,9 +438,9 @@ Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR 
 
 </details>
 
-[单页 · Case page](./x-2125953898360029477.md) · [原帖 · Source](https://x.com/akakuma0219/status/2125953898360029477)
+[单页 · Case page](./sunken-stone-town.md) · [原帖 · Source](https://x.com/akakuma0219/status/2125953898360029477)
 
-### 6. [暮色草地上的法师对红色幽灵 · A wizard against a red wraith in a twilight meadow](./x-2127854969743352141.md)
+### 6. [暮色草地上的法师对红色幽灵 · A wizard against a red wraith in a twilight meadow](./wizard-vs-red-wraith.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @0xKiriKev · 22 赞 · 3 收藏 · 960 浏览（2026-12-07 查看）
 
@@ -465,9 +465,9 @@ SOUND (premium, loud, crisp, full-range, never muffled): high-tempo epic orchest
 
 </details>
 
-[单页 · Case page](./x-2127854969743352141.md) · [原帖 · Source](https://x.com/0xKiriKev/status/2127854969743352141)
+[单页 · Case page](./wizard-vs-red-wraith.md) · [原帖 · Source](https://x.com/0xKiriKev/status/2127854969743352141)
 
-### 7. [黎明林间的木质精灵女王 · The wooden faerie queen at dawn](./x-2125709346759929957.md)
+### 7. [黎明林间的木质精灵女王 · The wooden faerie queen at dawn](./wooden-faerie-queen-dawn.md)
 
 `时长未写 · 4:3 · 参考驱动 · 英文提示词` · 社区 · X · @maxescu · 17 赞 · 10 收藏 · 1,677 浏览（2026-12-07 查看）
 
@@ -540,9 +540,9 @@ Queen Ashwen keeps exactly the design of the supplied sheet in every shot: the h
 
 </details>
 
-[单页 · Case page](./x-2125709346759929957.md) · [原帖 · Source](https://x.com/maxescu/status/2125709346759929957)
+[单页 · Case page](./wooden-faerie-queen-dawn.md) · [原帖 · Source](https://x.com/maxescu/status/2125709346759929957)
 
-### 8. [一镜到底的五种画风 · Five art styles in one continuous take](./x-2125658296052813844.md)
+### 8. [一镜到底的五种画风 · Five art styles in one continuous take](./five-art-styles-one-take.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Dheepanratnam · 7 赞 · 1 收藏 · 618 浏览（2026-12-07 查看）
 
@@ -570,9 +570,9 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 
 </details>
 
-[单页 · Case page](./x-2125658296052813844.md) · [原帖 · Source](https://x.com/Dheepanratnam/status/2125658296052813844)
+[单页 · Case page](./five-art-styles-one-take.md) · [原帖 · Source](https://x.com/Dheepanratnam/status/2125658296052813844)
 
-### 9. [Skyfall Protocol：十镜头 21:9 科幻动作 · Skyfall Protocol in ten timed shots](./x-2125765023653843175.md)
+### 9. [Skyfall Protocol：十镜头 21:9 科幻动作 · Skyfall Protocol in ten timed shots](./skyfall-protocol-ten-shots.md)
 
 `30s · 21:9 · 文生视频 · 中文提示词` · 社区 · X · @MaAyyoub · 5 赞 · 0 收藏 · 306 浏览（2026-12-07 查看）
 
@@ -831,9 +831,9 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 </details>
 
-[单页 · Case page](./x-2125765023653843175.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2125765023653843175)
+[单页 · Case page](./skyfall-protocol-ten-shots.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2125765023653843175)
 
-### 10. [观景台上的巨大黑鸟 · A giant black bird on the observation deck](./x-2125963692999328074.md)
+### 10. [观景台上的巨大黑鸟 · A giant black bird on the observation deck](./giant-black-bird-deck.md)
 
 `15s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @MinaminAiXX · 4 赞 · 1 收藏 · 473 浏览（2026-12-07 查看）
 
@@ -863,9 +863,9 @@ generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面
 
 </details>
 
-[单页 · Case page](./x-2125963692999328074.md) · [原帖 · Source](https://x.com/MinaminAiXX/status/2125963692999328074)
+[单页 · Case page](./giant-black-bird-deck.md) · [原帖 · Source](https://x.com/MinaminAiXX/status/2125963692999328074)
 
-### 11. [目击者手机拍下的纽约上空巨舰 · Eyewitness phone footage of a giant ship over New York](./x-2127860449534202061.md)
+### 11. [目击者手机拍下的纽约上空巨舰 · Eyewitness phone footage of a giant ship over New York](./eyewitness-giant-ship-nyc.md)
 
 `30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @Nick_mmmAI · 2 赞 · 0 收藏 · 74 浏览（2026-12-07 查看）
 
@@ -896,41 +896,9 @@ Sound: wind on the mic, a deep growing hum, the roar of the swarm.
 
 </details>
 
-[单页 · Case page](./x-2127860449534202061.md) · [原帖 · Source](https://x.com/Nick_mmmAI/status/2127860449534202061)
+[单页 · Case page](./eyewitness-giant-ship-nyc.md) · [原帖 · Source](https://x.com/Nick_mmmAI/status/2127860449534202061)
 
-### 12. [30 秒一镜到底 · 30-Second Single Take](./higgsfield-guide-10.md)
-
-`30s · 3:4 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
-
-电车内固定机位，窗外四季变换，每次变化都藏在一个经过的物体后面（Higgsfield 指南）。
-
-<sub>Fixed viewpoint inside a tram while seasons change outside the window, each hidden behind a passing object (Higgsfield guide). Guide says: A fixed viewpoint inside the tram keeps the woman steady while the seasons change outside, each hidden behind an object passing the window.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（2,937 字符）</summary>
-
-```text
-SCENE CONTEXT: one continuous 30-second take inside an old tram: a young woman rides by the window while a whole year passes outside, spring to winter, in one ride. Quiet, warm, a little nostalgic.
-LOOK: realistic cinematic footage on 35 mm film, natural grain, not over-graded; no on-screen text. The same woman, the same seat, the same outfit and the same tram for the whole clip.
-CHARACTER: a woman in her late 20s with long dark curly hair, small gold hoop earrings, an oversized cream knit sweater under a long camel coat, a burnt-orange scarf, holding a plain paper coffee cup with no print.
-SETUP AND BLOCKING: she sits on a worn wooden bench by the tram window; the window is on screen-left, she is on the right half of the vertical 3:4 frame, her face in three-quarter profile looking out of the window; brass handrails, a cord for the bell; the tram has no route numbers, signs or text.
-CAMERA: one continuous take, no cuts: professional cinema camera, 40-degree lens at T2, handheld-steady from the bench across the aisle at seated eye level 1.2 meters from her, riding with the tram's gentle sway; one very slow push-in from a medium shot to a medium close-up over the full 30 seconds; the camera never leaves the tram.
-CHANGES INSIDE THE SINGLE TAKE (seen through the window and in the light on her face; each change happens as a tree trunk, a bridge pillar or a building corner wipes across the window):
-0.0s to 7.5s: spring: a street of cherry trees in full bloom, petals blowing against the glass, soft pink morning light on her face.
-7.5s to 15.0s: summer: the tram runs along the sea in bright noon sun, glittering water and white sails; the light on her face turns hard and golden; she squints and smiles.
-15.0s to 22.5s: autumn: a boulevard of orange and red trees, leaves swirling, rain begins and drops streak the window; the light turns amber and soft.
-22.5s to 30.0s: winter night: snow falls through the light of street lamps and warm shop windows; her breath fogs a small patch on the glass and at 27.0s she draws a tiny heart in it with her fingertip.
-VOICEOVER: a calm female voice, off-screen; her lips do not move: at 2.0s "Spring was loud." At 9.5s "Summer felt endless." At 17.0s "Autumn told me to slow down." At 24.5s "And winter... finally brought me home."
-EFFECTS: the tram bell at 0.5s and at 15.0s, the steady clack of the wheels on rail joints, the motor whine as the tram speeds up, petals ticking on the glass in spring, gulls and surf in summer, rain drumming on the window in autumn, the muffled hush of snow and the soft ding of the doors at the very end.
-MUSIC: a gentle piano and strings piece that starts soft and builds through the seasons, swelling warmly when winter begins at 22.5s, always kept under the voiceover.
-POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole take; the window stays on screen-left; one continuous take with no cuts; no text, no logos.
-```
-
-</details>
-
-[单页 · Case page](./higgsfield-guide-10.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
-
-### 13. [一镜到底坠穿六种材质（15s 垂直俯拍） · One take falling through six materials (15s, top-down vertical)](./woshipm-fall-through-six-materials-15s.md)
+### 12. [一镜到底坠穿六种材质（15s 垂直俯拍） · One take falling through six materials (15s, top-down vertical)](./six-materials-falling-take.md)
 
 `15s · vertical top-down (aspect not stated) · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -968,7 +936,39 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 
 </details>
 
-[单页 · Case page](./woshipm-fall-through-six-materials-15s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./six-materials-falling-take.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+
+### 13. [30 秒一镜到底 · 30-Second Single Take](./thirty-second-single-take.md)
+
+`30s · 3:4 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
+
+电车内固定机位，窗外四季变换，每次变化都藏在一个经过的物体后面（Higgsfield 指南）。
+
+<sub>Fixed viewpoint inside a tram while seasons change outside the window, each hidden behind a passing object (Higgsfield guide). Guide says: A fixed viewpoint inside the tram keeps the woman steady while the seasons change outside, each hidden behind an object passing the window.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,937 字符）</summary>
+
+```text
+SCENE CONTEXT: one continuous 30-second take inside an old tram: a young woman rides by the window while a whole year passes outside, spring to winter, in one ride. Quiet, warm, a little nostalgic.
+LOOK: realistic cinematic footage on 35 mm film, natural grain, not over-graded; no on-screen text. The same woman, the same seat, the same outfit and the same tram for the whole clip.
+CHARACTER: a woman in her late 20s with long dark curly hair, small gold hoop earrings, an oversized cream knit sweater under a long camel coat, a burnt-orange scarf, holding a plain paper coffee cup with no print.
+SETUP AND BLOCKING: she sits on a worn wooden bench by the tram window; the window is on screen-left, she is on the right half of the vertical 3:4 frame, her face in three-quarter profile looking out of the window; brass handrails, a cord for the bell; the tram has no route numbers, signs or text.
+CAMERA: one continuous take, no cuts: professional cinema camera, 40-degree lens at T2, handheld-steady from the bench across the aisle at seated eye level 1.2 meters from her, riding with the tram's gentle sway; one very slow push-in from a medium shot to a medium close-up over the full 30 seconds; the camera never leaves the tram.
+CHANGES INSIDE THE SINGLE TAKE (seen through the window and in the light on her face; each change happens as a tree trunk, a bridge pillar or a building corner wipes across the window):
+0.0s to 7.5s: spring: a street of cherry trees in full bloom, petals blowing against the glass, soft pink morning light on her face.
+7.5s to 15.0s: summer: the tram runs along the sea in bright noon sun, glittering water and white sails; the light on her face turns hard and golden; she squints and smiles.
+15.0s to 22.5s: autumn: a boulevard of orange and red trees, leaves swirling, rain begins and drops streak the window; the light turns amber and soft.
+22.5s to 30.0s: winter night: snow falls through the light of street lamps and warm shop windows; her breath fogs a small patch on the glass and at 27.0s she draws a tiny heart in it with her fingertip.
+VOICEOVER: a calm female voice, off-screen; her lips do not move: at 2.0s "Spring was loud." At 9.5s "Summer felt endless." At 17.0s "Autumn told me to slow down." At 24.5s "And winter... finally brought me home."
+EFFECTS: the tram bell at 0.5s and at 15.0s, the steady clack of the wheels on rail joints, the motor whine as the tram speeds up, petals ticking on the glass in spring, gulls and surf in summer, rain drumming on the window in autumn, the muffled hush of snow and the soft ding of the doors at the very end.
+MUSIC: a gentle piano and strings piece that starts soft and builds through the seasons, swelling warmly when winter begins at 22.5s, always kept under the voiceover.
+POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole take; the window stays on screen-left; one continuous take with no cuts; no text, no logos.
+```
+
+</details>
+
+[单页 · Case page](./thirty-second-single-take.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
 ## 起始模板 · Starter templates
 

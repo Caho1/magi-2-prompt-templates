@@ -13,33 +13,33 @@ One-take FPV chases, racing and creature action with hard physical constraints.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125373412910747712.md"><img src="../previews/x-2125373412910747712.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="../cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125950604694667400.md"><img src="../previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="../cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125537498659225849.md"><img src="../previews/x-2125537498659225849.webp" width="260" alt="草原上的猎豹追逐"></a><br><a href="../cases/x-2125537498659225849.md"><b>草原上的猎豹追逐</b></a><br><sub>20s · 21:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/fpv-dinosaur-flight.md"><img src="../previews/fpv-dinosaur-flight.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="../cases/fpv-dinosaur-flight.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/hong-kong-kung-fu-sequence.md"><img src="../previews/hong-kong-kung-fu-sequence.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="../cases/hong-kong-kung-fu-sequence.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/cheetah-savannah-chase.md"><img src="../previews/cheetah-savannah-chase.webp" width="260" alt="草原上的猎豹追逐"></a><br><a href="../cases/cheetah-savannah-chase.md"><b>草原上的猎豹追逐</b></a><br><sub>20s · 21:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125719013473014266.md"><img src="../previews/x-2125719013473014266.webp" width="260" alt="碎石坡上的山地追逐"></a><br><a href="../cases/x-2125719013473014266.md"><b>碎石坡上的山地追逐</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127865733858394435.md"><img src="../previews/x-2127865733858394435.webp" width="260" alt="坍塌桥梁上的公交营救"></a><br><a href="../cases/x-2127865733858394435.md"><b>坍塌桥梁上的公交营救</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126045556946731324.md"><img src="../previews/x-2126045556946731324.webp" width="260" alt="毫秒定胜负的赛车决赛"></a><br><a href="../cases/x-2126045556946731324.md"><b>毫秒定胜负的赛车决赛</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/mountain-scree-chase.md"><img src="../previews/mountain-scree-chase.webp" width="260" alt="碎石坡上的山地追逐"></a><br><a href="../cases/mountain-scree-chase.md"><b>碎石坡上的山地追逐</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/bus-rescue-bridge-collapse.md"><img src="../previews/bus-rescue-bridge-collapse.webp" width="260" alt="坍塌桥梁上的公交营救"></a><br><a href="../cases/bus-rescue-bridge-collapse.md"><b>坍塌桥梁上的公交营救</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/racing-final-milliseconds.md"><img src="../previews/racing-final-milliseconds.webp" width="260" alt="毫秒定胜负的赛车决赛"></a><br><a href="../cases/racing-final-milliseconds.md"><b>毫秒定胜负的赛车决赛</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126644451611123786.md"><img src="../previews/x-2126644451611123786.webp" width="82" height="146" alt="开放世界游戏直播画面"></a><br><a href="../cases/x-2126644451611123786.md"><b>开放世界游戏直播画面</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125775625797632020.md"><img src="../previews/x-2125775625797632020.webp" width="260" alt="工业场馆里的机器人拳击"></a><br><a href="../cases/x-2125775625797632020.md"><b>工业场馆里的机器人拳击</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125794173051953252.md"><img src="../previews/x-2125794173051953252.webp" width="260" alt="霓虹雨夜里的两台战斗机器"></a><br><a href="../cases/x-2125794173051953252.md"><b>霓虹雨夜里的两台战斗机器</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/open-world-game-livestream.md"><img src="../previews/open-world-game-livestream.webp" width="82" height="146" alt="开放世界游戏直播画面"></a><br><a href="../cases/open-world-game-livestream.md"><b>开放世界游戏直播画面</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/robot-boxing-arena.md"><img src="../previews/robot-boxing-arena.webp" width="260" alt="工业场馆里的机器人拳击"></a><br><a href="../cases/robot-boxing-arena.md"><b>工业场馆里的机器人拳击</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/machines-face-off-neon-rain.md"><img src="../previews/machines-face-off-neon-rain.webp" width="260" alt="霓虹雨夜里的两台战斗机器"></a><br><a href="../cases/machines-face-off-neon-rain.md"><b>霓虹雨夜里的两台战斗机器</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127750955588571286.md"><img src="../previews/x-2127750955588571286.webp" width="260" alt="石兽冲进市中心十字路口"></a><br><a href="../cases/x-2127750955588571286.md"><b>石兽冲进市中心十字路口</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128074198404997574.md"><img src="../previews/x-2128074198404997574.webp" width="260" alt="夜路摩托追逐一镜到底"></a><br><a href="../cases/x-2128074198404997574.md"><b>夜路摩托追逐一镜到底</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125654127535665301.md"><img src="../previews/x-2125654127535665301.webp" width="260" alt="宽银幕沙漠动作段落"></a><br><a href="../cases/x-2125654127535665301.md"><b>宽银幕沙漠动作段落</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/stone-beast-downtown-rampage.md"><img src="../previews/stone-beast-downtown-rampage.webp" width="260" alt="石兽冲进市中心十字路口"></a><br><a href="../cases/stone-beast-downtown-rampage.md"><b>石兽冲进市中心十字路口</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/night-motorcycle-chase-one-take.md"><img src="../previews/night-motorcycle-chase-one-take.webp" width="260" alt="夜路摩托追逐一镜到底"></a><br><a href="../cases/night-motorcycle-chase-one-take.md"><b>夜路摩托追逐一镜到底</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/desert-action-widescreen.md"><img src="../previews/desert-action-widescreen.webp" width="260" alt="宽银幕沙漠动作段落"></a><br><a href="../cases/desert-action-widescreen.md"><b>宽银幕沙漠动作段落</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127711810220601643.md"><img src="../previews/x-2127711810220601643.webp" width="260" alt="超级英雄女主对抗巨型怪兽（24 个镜头）"></a><br><a href="../cases/x-2127711810220601643.md"><b>超级英雄女主对抗巨型怪兽（24 个镜头）</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/superheroine-vs-giant-creature.md"><img src="../previews/superheroine-vs-giant-creature.webp" width="260" alt="超级英雄女主对抗巨型怪兽（24 个镜头）"></a><br><a href="../cases/superheroine-vs-giant-creature.md"><b>超级英雄女主对抗巨型怪兽（24 个镜头）</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [恐龙时代的 FPV 穿越 · An FPV flight through the age of dinosaurs](./x-2125373412910747712.md)
+### 1. [恐龙时代的 FPV 穿越 · An FPV flight through the age of dinosaurs](./fpv-dinosaur-flight.md)
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @abulu8 · 164 赞 · 97 收藏 · 21,460 浏览（2026-12-07 查看）
 
@@ -64,11 +64,11 @@ Global style lock: cinematic photoreal FPV documentary footage, consistent creat
 
 </details>
 
-[单页 · Case page](./x-2125373412910747712.md) · [原帖 · Source](https://x.com/abulu8/status/2125373412910747712)
+[单页 · Case page](./fpv-dinosaur-flight.md) · [原帖 · Source](https://x.com/abulu8/status/2125373412910747712)
 
-### 2. [70 年代港式武侠打斗 · An old-school Hong Kong kung fu sequence](./x-2125950604694667400.md)
+### 2. [70 年代港式武侠打斗 · An old-school Hong Kong kung fu sequence](./hong-kong-kung-fu-sequence.md)
 
-`时长未写 · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 115 赞 · 43 收藏 · 15,062 浏览（2026-12-07 查看）
+`30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 115 赞 · 43 收藏 · 15,062 浏览（2026-12-07 查看）
 
 先写全局画质块（宽银幕 2.35:1、褪色 Eastmancolor、胶片颗粒、雨夜与灯笼光），再给 11 个带时间戳的动作段。
 
@@ -305,9 +305,9 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 </details>
 
-[单页 · Case page](./x-2125950604694667400.md) · [原帖 · Source](https://x.com/abulu8/status/2125950604694667400)
+[单页 · Case page](./hong-kong-kung-fu-sequence.md) · [原帖 · Source](https://x.com/abulu8/status/2125950604694667400)
 
-### 3. [草原上的猎豹追逐 · A cheetah chase across the savannah](./x-2125537498659225849.md)
+### 3. [草原上的猎豹追逐 · A cheetah chase across the savannah](./cheetah-savannah-chase.md)
 
 `20s · 21:9 · 文生视频 · 英文提示词` · 社区 · X · @abulu8 · 145 赞 · 95 收藏 · 19,010 浏览（2026-12-07 查看）
 
@@ -332,9 +332,9 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 
 </details>
 
-[单页 · Case page](./x-2125537498659225849.md) · [原帖 · Source](https://x.com/abulu8/status/2125537498659225849)
+[单页 · Case page](./cheetah-savannah-chase.md) · [原帖 · Source](https://x.com/abulu8/status/2125537498659225849)
 
-### 4. [碎石坡上的山地追逐 · A mountain chase down a scree chute](./x-2125719013473014266.md)
+### 4. [碎石坡上的山地追逐 · A mountain chase down a scree chute](./mountain-scree-chase.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @abulu8 · 121 赞 · 80 收藏 · 11,489 浏览（2026-12-07 查看）
 
@@ -361,9 +361,9 @@ Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing ri
 
 </details>
 
-[单页 · Case page](./x-2125719013473014266.md) · [原帖 · Source](https://x.com/abulu8/status/2125719013473014266)
+[单页 · Case page](./mountain-scree-chase.md) · [原帖 · Source](https://x.com/abulu8/status/2125719013473014266)
 
-### 5. [坍塌桥梁上的公交营救 · Bus rescue on a collapsing bridge](./x-2127865733858394435.md)
+### 5. [坍塌桥梁上的公交营救 · Bus rescue on a collapsing bridge](./bus-rescue-bridge-collapse.md)
 
 `时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 65 赞 · 6 收藏 · 7,242 浏览（2026-12-07 查看）
 
@@ -389,9 +389,9 @@ Medium shot in pouring rain at night as the female uniform officer steps out of 
 
 </details>
 
-[单页 · Case page](./x-2127865733858394435.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2127865733858394435)
+[单页 · Case page](./bus-rescue-bridge-collapse.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2127865733858394435)
 
-### 6. [毫秒定胜负的赛车决赛 · A racing final decided in milliseconds](./x-2126045556946731324.md)
+### 6. [毫秒定胜负的赛车决赛 · A racing final decided in milliseconds](./racing-final-milliseconds.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 55 赞 · 7 收藏 · 11,428 浏览（2026-12-07 查看）
 
@@ -432,9 +432,9 @@ AVOID: Slow motion, crashes, fire, blood, real car brand logos, cartoon look, sl
 
 </details>
 
-[单页 · Case page](./x-2126045556946731324.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2126045556946731324)
+[单页 · Case page](./racing-final-milliseconds.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2126045556946731324)
 
-### 7. [开放世界游戏直播画面 · Open world gaming livestream using MAGI-2 on AZ8](./x-2126644451611123786.md)
+### 7. [开放世界游戏直播画面 · Open world gaming livestream using MAGI-2 on AZ8](./open-world-game-livestream.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @abs_crea8or · 46 赞 · 13 收藏 · 2,853 浏览（2026-12-07 查看）
 
@@ -465,9 +465,9 @@ The final result must look like an authentic PC gaming livestream recording, not
 
 </details>
 
-[单页 · Case page](./x-2126644451611123786.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2126644451611123786)
+[单页 · Case page](./open-world-game-livestream.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2126644451611123786)
 
-### 8. [工业场馆里的机器人拳击 · Robot boxing in an industrial arena](./x-2125775625797632020.md)
+### 8. [工业场馆里的机器人拳击 · Robot boxing in an industrial arena](./robot-boxing-arena.md)
 
 `时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @VirgowatiShema · 32 赞 · 3 收藏 · 934 浏览（2026-12-07 查看）
 
@@ -484,9 +484,9 @@ A premium futuristic robot boxing match inside a huge industrial arena. Two athl
 
 </details>
 
-[单页 · Case page](./x-2125775625797632020.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125775625797632020)
+[单页 · Case page](./robot-boxing-arena.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125775625797632020)
 
-### 9. [霓虹雨夜里的两台战斗机器 · Two machines face off in neon rain](./x-2125794173051953252.md)
+### 9. [霓虹雨夜里的两台战斗机器 · Two machines face off in neon rain](./machines-face-off-neon-rain.md)
 
 `时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @VirgowatiShema · 24 赞 · 4 收藏 · 609 浏览（2026-12-07 查看）
 
@@ -503,9 +503,9 @@ A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A 
 
 </details>
 
-[单页 · Case page](./x-2125794173051953252.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125794173051953252)
+[单页 · Case page](./machines-face-off-neon-rain.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125794173051953252)
 
-### 10. [石兽冲进市中心十字路口 · A stone beast rampages through a downtown intersection](./x-2127750955588571286.md)
+### 10. [石兽冲进市中心十字路口 · A stone beast rampages through a downtown intersection](./stone-beast-downtown-rampage.md)
 
 `30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @0kncn · 14 赞 · 12 收藏 · 1,991 浏览（2026-12-07 查看）
 
@@ -600,9 +600,9 @@ No subtitles, no on-screen text, no watermarks.
 
 </details>
 
-[单页 · Case page](./x-2127750955588571286.md) · [原帖 · Source](https://x.com/0kncn/status/2127750955588571286)
+[单页 · Case page](./stone-beast-downtown-rampage.md) · [原帖 · Source](https://x.com/0kncn/status/2127750955588571286)
 
-### 11. [夜路摩托追逐一镜到底 · A night motorcycle chase in one unbroken take](./x-2128074198404997574.md)
+### 11. [夜路摩托追逐一镜到底 · A night motorcycle chase in one unbroken take](./night-motorcycle-chase-one-take.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @anditiarizki · 9 赞 · 2 收藏 · 1,388 浏览（2026-12-07 查看）
 
@@ -715,9 +715,9 @@ NEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth c
 
 </details>
 
-[单页 · Case page](./x-2128074198404997574.md) · [原帖 · Source](https://x.com/anditiarizki/status/2128074198404997574)
+[单页 · Case page](./night-motorcycle-chase-one-take.md) · [原帖 · Source](https://x.com/anditiarizki/status/2128074198404997574)
 
-### 12. [宽银幕沙漠动作段落 · A desert action sequence in widescreen](./x-2125654127535665301.md)
+### 12. [宽银幕沙漠动作段落 · A desert action sequence in widescreen](./desert-action-widescreen.md)
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @aanggaamc · 7 赞 · 3 收藏 · 522 浏览（2026-12-07 查看）
 
@@ -1125,9 +1125,9 @@ Premium grounded live-action cinematic photorealism, authentic Japanese supernat
 
 </details>
 
-[单页 · Case page](./x-2125654127535665301.md) · [原帖 · Source](https://x.com/aanggaamc/status/2125654127535665301)
+[单页 · Case page](./desert-action-widescreen.md) · [原帖 · Source](https://x.com/aanggaamc/status/2125654127535665301)
 
-### 13. [超级英雄女主对抗巨型怪兽（24 个镜头） · A superheroine against a giant creature in 24 shots](./x-2127711810220601643.md)
+### 13. [超级英雄女主对抗巨型怪兽（24 个镜头） · A superheroine against a giant creature in 24 shots](./superheroine-vs-giant-creature.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @anditiarizki · 7 赞 · 3 收藏 · 1,005 浏览（2026-12-07 查看）
 
@@ -1208,7 +1208,7 @@ AVOID: a window frame, glass or wall in front of the lens; a visible sun disc, a
 
 </details>
 
-[单页 · Case page](./x-2127711810220601643.md) · [原帖 · Source](https://x.com/anditiarizki/status/2127711810220601643)
+[单页 · Case page](./superheroine-vs-giant-creature.md) · [原帖 · Source](https://x.com/anditiarizki/status/2127711810220601643)
 
 ---
 

@@ -8,19 +8,19 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.webp" width="260" alt="相册里的一个冬日"></a><br><a href="./cases/x-2125844812167569730.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.webp" width="260" alt="末班车"></a><br><a href="./cases/x-2125849409078645150.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.webp" width="260" alt="暗黑民间故事里的盲剑客"></a><br><a href="./cases/x-2125791629982437711.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.webp" width="260" alt="相册里的一个冬日"></a><br><a href="./cases/winter-day-camera-roll.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/last-train-home.md"><img src="./previews/last-train-home.webp" width="260" alt="末班车"></a><br><a href="./cases/last-train-home.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.webp" width="260" alt="暗黑民间故事里的盲剑客"></a><br><a href="./cases/blind-swordsman-folktale.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="260" alt="手绘迷你冒险家"></a><br><a href="./cases/x-2125940546598293935.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/higgsfield-guide-01.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/fpv-dinosaur-flight.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/hand-drawn-miniature-adventurer.md"><img src="./previews/hand-drawn-miniature-adventurer.webp" width="260" alt="手绘迷你冒险家"></a><br><a href="./cases/hand-drawn-miniature-adventurer.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/character-speaks-real-location.md"><img src="./previews/character-speaks-real-location.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/character-speaks-real-location.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/hong-kong-kung-fu-sequence.md"><img src="./previews/hong-kong-kung-fu-sequence.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="./cases/hong-kong-kung-fu-sequence.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/knight-faces-cerberus.md"><img src="./previews/knight-faces-cerberus.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/knight-faces-cerberus.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/wedding-banquet-dart-chase.md"><img src="./previews/wedding-banquet-dart-chase.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/wedding-banquet-dart-chase.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -40,51 +40,51 @@
 
 ## 精选案例
 
-### [相册里的一个冬日](./cases/x-2125844812167569730.md)
+### [相册里的一个冬日](./cases/winter-day-camera-roll.md)
 
-<a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.jpg" width="320" align="right" alt="相册里的一个冬日"></a>
+<a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.jpg" width="320" align="right" alt="相册里的一个冬日"></a>
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Ciri_ai · 454 赞 · 70 收藏 · 58,917 浏览（2026-12-07 查看）
 
 家庭录像风格：用“Start immediately with...”让片子一开始就在动；两句台词，其中一句是对拿相机的人说的；脚步声和街道声直接写进动作里。
 
-[看提示词原文 →](./cases/x-2125844812167569730.md)
+[看提示词原文 →](./cases/winter-day-camera-roll.md)
 
 <br clear="right">
 
-### [末班车](./cases/x-2125849409078645150.md)
+### [末班车](./cases/last-train-home.md)
 
-<a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.jpg" width="320" align="right" alt="末班车"></a>
+<a href="./cases/last-train-home.md"><img src="./previews/last-train-home.jpg" width="320" align="right" alt="末班车"></a>
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @oggii_0 · 330 赞 · 49 收藏 · 68,992 浏览（2026-12-07 查看）
 
 30 秒恐怖短片：一句身份锁定（“保持她的脸、发型、身材比例和服装完全一致”），再按每 4 秒一个时间码写节拍。
 
-[看提示词原文 →](./cases/x-2125849409078645150.md)
+[看提示词原文 →](./cases/last-train-home.md)
 
 <br clear="right">
 
-### [暗黑民间故事里的盲剑客](./cases/x-2125791629982437711.md)
+### [暗黑民间故事里的盲剑客](./cases/blind-swordsman-folktale.md)
 
-<a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.jpg" width="320" align="right" alt="暗黑民间故事里的盲剑客"></a>
+<a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.jpg" width="320" align="right" alt="暗黑民间故事里的盲剑客"></a>
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @oggii_0 · 323 赞 · 42 收藏 · 85,714 浏览（2026-12-07 查看）
 
 很短（约 520 字符）但完整：媒介、色板、角色和反转都有。证明只要每个分句都有信息量，短提示词也能成立。
 
-[看提示词原文 →](./cases/x-2125791629982437711.md)
+[看提示词原文 →](./cases/blind-swordsman-folktale.md)
 
 <br clear="right">
 
-### [恐龙时代的 FPV 穿越](./cases/x-2125373412910747712.md)
+### [恐龙时代的 FPV 穿越](./cases/fpv-dinosaur-flight.md)
 
-<a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.jpg" width="320" align="right" alt="恐龙时代的 FPV 穿越"></a>
+<a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.jpg" width="320" align="right" alt="恐龙时代的 FPV 穿越"></a>
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @abulu8 · 164 赞 · 97 收藏 · 21,460 浏览（2026-12-07 查看）
 
 一条连续 FPV 镜头，硬性规定“不许剪切”，只允许一次慢动作，并明确写出不收尾（不逃脱、不黑场）。单独一段写拍摄参数（镜头、快门、颗粒），两张参考图按编号引用。
 
-[看提示词原文 →](./cases/x-2125373412910747712.md)
+[看提示词原文 →](./cases/fpv-dinosaur-flight.md)
 
 <br clear="right">
 
@@ -92,14 +92,14 @@
 
 | 日期 | 案例 | 分类 | 参数 | 预览 |
 |---|---|---|---|---|
-| 2026-12-06 | [卧室惊吓与好笑的结尾](./cases/x-2129523749208621212.md) | [04 · 喜剧与段子](./cases/04-comedy-skits.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
-| 2026-12-06 | [针毡骆驼商队穿越 11 座丝路古城](./cases/x-2129471769249743234.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-12-05 | [神乐祭里的剑士对战黑面舞者（25 个切镜）](./cases/x-2129055603310125203.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 30s · 1:1 · 参考驱动 · 日文提示词 | ✓ |
-| 2026-12-05 | [五位模特的十二镜头复古时装大片](./cases/x-2128933879998451879.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
-| 2026-12-05 | [乡间小站的雨夜](./cases/x-2128927343750025564.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 9:16 · 文生视频 · 英文提示词 | ✓ |
-| 2026-12-04 | [带旁白的蒸汽朋克动画宣传片](./cases/x-2128668385755992400.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-12-04 | [银色飞船俯冲进苏醒的外星机器](./cases/x-2128634073547473099.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 15s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-12-04 | [用 Niji 静帧驱动的兽族少女](./cases/x-2128631574497476751.md) | [09 · 图生视频与首尾帧](./cases/09-image-to-video.md) | 15s · 16:9 · 图生视频 · 日文提示词 | ✓ |
+| 2026-12-06 | [针毡骆驼商队穿越 11 座丝路古城](./cases/needle-felt-silk-road-caravan.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-06 | [卧室惊吓与好笑的结尾](./cases/bedroom-scare-funny-ending.md) | [04 · 喜剧与段子](./cases/04-comedy-skits.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
+| 2026-12-05 | [神乐祭里的剑士对战黑面舞者（25 个切镜）](./cases/shrine-festival-swordswoman.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 30s · 1:1 · 参考驱动 · 日文提示词 | ✓ |
+| 2026-12-05 | [五位模特的十二镜头复古时装大片](./cases/retro-fashion-twelve-shots.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
+| 2026-12-05 | [乡间小站的雨夜](./cases/rainy-countryside-train-station.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 9:16 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [带旁白的蒸汽朋克动画宣传片](./cases/steampunk-anime-promo.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [银色飞船俯冲进苏醒的外星机器](./cases/spacecraft-dives-alien-machine.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 15s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [用 Niji 静帧驱动的兽族少女](./cases/beast-girl-niji-still.md) | [09 · 图生视频与首尾帧](./cases/09-image-to-video.md) | 15s · 16:9 · 图生视频 · 日文提示词 | ✓ |
 
 ## 按你想做的事浏览
 
@@ -111,8 +111,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.webp" width="300" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/fpv-dinosaur-flight.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/hong-kong-kung-fu-sequence.md"><img src="./previews/hong-kong-kung-fu-sequence.webp" width="300" alt="70 年代港式武侠打斗"></a><br><a href="./cases/hong-kong-kung-fu-sequence.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -124,8 +124,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.webp" width="300" alt="暗黑民间故事里的盲剑客"></a><br><a href="./cases/x-2125791629982437711.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="300" alt="手绘迷你冒险家"></a><br><a href="./cases/x-2125940546598293935.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.webp" width="300" alt="暗黑民间故事里的盲剑客"></a><br><a href="./cases/blind-swordsman-folktale.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/hand-drawn-miniature-adventurer.md"><img src="./previews/hand-drawn-miniature-adventurer.webp" width="300" alt="手绘迷你冒险家"></a><br><a href="./cases/hand-drawn-miniature-adventurer.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -137,8 +137,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/knight-faces-cerberus.md"><img src="./previews/knight-faces-cerberus.webp" width="300" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/knight-faces-cerberus.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/shrine-festival-swordswoman.md"><img src="./previews/shrine-festival-swordswoman.webp" width="300" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/shrine-festival-swordswoman.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 </tr>
 </table>
 
@@ -150,8 +150,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="里斯本老电车上的猫"></a><br><a href="./cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/wedding-banquet-dart-chase.md"><img src="./previews/wedding-banquet-dart-chase.webp" width="300" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/wedding-banquet-dart-chase.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/cat-on-lisbon-tram.md"><img src="./previews/cat-on-lisbon-tram.webp" width="300" alt="里斯本老电车上的猫"></a><br><a href="./cases/cat-on-lisbon-tram.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -163,8 +163,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.webp" width="300" alt="末班车"></a><br><a href="./cases/x-2125849409078645150.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125761364677529817.md"><img src="./previews/x-2125761364677529817.webp" width="300" alt="复古港风武侠片段"></a><br><a href="./cases/x-2125761364677529817.md"><b>复古港风武侠片段</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/last-train-home.md"><img src="./previews/last-train-home.webp" width="300" alt="末班车"></a><br><a href="./cases/last-train-home.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/vintage-hong-kong-wuxia.md"><img src="./previews/vintage-hong-kong-wuxia.webp" width="300" alt="复古港风武侠片段"></a><br><a href="./cases/vintage-hong-kong-wuxia.md"><b>复古港风武侠片段</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -176,8 +176,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.webp" width="300" alt="相册里的一个冬日"></a><br><a href="./cases/x-2125844812167569730.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125795679201304780.md"><img src="./previews/x-2125795679201304780.webp" width="300" alt="整座城市为一杯巴黎咖啡弯腰"></a><br><a href="./cases/x-2125795679201304780.md"><b>整座城市为一杯巴黎咖啡弯腰</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.webp" width="300" alt="相册里的一个冬日"></a><br><a href="./cases/winter-day-camera-roll.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/parisian-coffee-city-bows.md"><img src="./previews/parisian-coffee-city-bows.webp" width="300" alt="整座城市为一杯巴黎咖啡弯腰"></a><br><a href="./cases/parisian-coffee-city-bows.md"><b>整座城市为一杯巴黎咖啡弯腰</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -189,8 +189,8 @@ MV 结构、表演和跟歌曲走的节奏。 **6** 条案例（6 条有预览�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125940739293216834.md"><img src="./previews/x-2125940739293216834.webp" width="300" alt="汴水流"></a><br><a href="./cases/x-2125940739293216834.md"><b>汴水流</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125802832838512782.md"><img src="./previews/x-2125802832838512782.webp" width="300" alt="派对之后的电影感圣诞 MV"></a><br><a href="./cases/x-2125802832838512782.md"><b>派对之后的电影感圣诞 MV</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/along-the-bian.md"><img src="./previews/along-the-bian.webp" width="300" alt="汴水流"></a><br><a href="./cases/along-the-bian.md"><b>汴水流</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/christmas-after-party-mv.md"><img src="./previews/christmas-after-party-mv.webp" width="300" alt="派对之后的电影感圣诞 MV"></a><br><a href="./cases/christmas-after-party-mv.md"><b>派对之后的电影感圣诞 MV</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -202,8 +202,8 @@ MV 结构、表演和跟歌曲走的节奏。 **6** 条案例（6 条有预览�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="300" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/higgsfield-guide-01.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126620061158834414.md"><img src="./previews/x-2126620061158834414.webp" width="300" alt="心理咨询室里的演员独白对比"></a><br><a href="./cases/x-2126620061158834414.md"><b>心理咨询室里的演员独白对比</b></a><br><sub>4s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/character-speaks-real-location.md"><img src="./previews/character-speaks-real-location.webp" width="300" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/character-speaks-real-location.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/therapist-office-monologue.md"><img src="./previews/therapist-office-monologue.webp" width="300" alt="心理咨询室里的演员独白对比"></a><br><a href="./cases/therapist-office-monologue.md"><b>心理咨询室里的演员独白对比</b></a><br><sub>4s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -215,8 +215,8 @@ MV 结构、表演和跟歌曲走的节奏。 **6** 条案例（6 条有预览�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126392321587720222.md"><img src="./previews/x-2126392321587720222.webp" width="300" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="./cases/x-2126392321587720222.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126084218660827582.md"><img src="./previews/x-2126084218660827582.webp" width="300" alt="手绘动画里的银发跑者"></a><br><a href="./cases/x-2126084218660827582.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/midjourney-frame-seamless-loop.md"><img src="./previews/midjourney-frame-seamless-loop.webp" width="300" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="./cases/midjourney-frame-seamless-loop.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/silver-haired-runner.md"><img src="./previews/silver-haired-runner.webp" width="300" alt="手绘动画里的银发跑者"></a><br><a href="./cases/silver-haired-runner.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
 </tr>
 </table>
 
@@ -228,8 +228,8 @@ MV 结构、表演和跟歌曲走的节奏。 **6** 条案例（6 条有预览�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2127737483223826496.md"><img src="./previews/x-2127737483223826496.webp" width="95" height="169" alt="锁定参考服装的自信室内走位"></a><br><a href="./cases/x-2127737483223826496.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2128129144789594215.md"><img src="./previews/x-2128129144789594215.webp" width="95" height="169" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="./cases/x-2128129144789594215.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/room-walk-locked-outfit.md"><img src="./previews/room-walk-locked-outfit.webp" width="95" height="169" alt="锁定参考服装的自信室内走位"></a><br><a href="./cases/room-walk-locked-outfit.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/doll-to-human-red-hair.md"><img src="./previews/doll-to-human-red-hair.webp" width="95" height="169" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="./cases/doll-to-human-red-hair.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -321,7 +321,7 @@ python3 scripts/build_prompt.py --show multi-shot-night-market
 
 # 浏览 115 条真实案例并输出其中一条
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
-python3 scripts/build_prompt.py --show-case x-2125373412910747712
+python3 scripts/build_prompt.py --show-case fpv-dinosaur-flight
 
 # 在消耗积分生成前，先体检你的自定义 Prompt
 python3 scripts/build_prompt.py --lint "Medium close-up of a barista pouring latte art. Gentle push-in. Audio: steam hiss, ceramic clink, quiet cafe chatter, no background music."

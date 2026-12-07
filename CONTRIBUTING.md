@@ -28,15 +28,16 @@ Before opening a Pull Request, please verify your template passes these guidelin
 
 1. Copy the prompt **verbatim** from a public page or post. Do not paraphrase or "improve" it; put your commentary in `highlight` (English) and `highlight_zh` (Chinese).
 2. Fill `source_url` (a link that shows the prompt), `author`, `posted`, `title_en`, `title_zh`, and the settings you know (`mode`, `duration_seconds`, `aspect_ratio`). Use `null` for what the source does not state; do not guess. Pages show "来源未写 · not stated" for nulls.
-3. Pick one `category` (what the video is for). Source and generation mode are tags, not categories.
-4. Leave out prompts that name real brands, celebrities, or other companies' products, and anything that fails the safety rules above.
-5. Add the entry to `data/cases.json`, then run:
+3. Give the case a readable `id`: a lowercase kebab-case slug of 3–5 words from the English title, using only `a-z`, `0-9` and hyphens, at most 50 characters, unique across `data/cases.json` (for example `shrine-festival-swordswoman`; add a distinguishing word, or `-2`, on a clash). It becomes the file names `cases/<id>.md` and `previews/<id>.*`, so it should not change once published. Keep the original post in `source_platform` (`x`, `higgsfield`, `runware`, `woshipm`, `sand.ai`) and `source_post_id` (the tweet ID, or the section ID for guide pages) next to `source_url`. `--validate-cases` enforces the format and uniqueness.
+4. Pick one `category` (what the video is for). Source and generation mode are tags, not categories.
+5. Leave out prompts that name real brands, celebrities, or other companies' products, and anything that fails the safety rules above.
+6. Add the entry to `data/cases.json`, then run:
    ```bash
    python3 scripts/build_prompt.py --validate-cases
    python3 scripts/build_readme.py          # writes README*.md, cases/README.md, cases/NN-*.md, cases/<id>.md
    python3 scripts/build_readme.py --check  # what CI runs: stale pages, preview sizes, broken relative links
    ```
-6. Authors can ask for removal at any time; see [`cases/README.md`](./cases/README.md#rights-and-takedown). Remove the entry and its `previews/<id>.*` files together.
+7. Authors can ask for removal at any time; see [`cases/README.md`](./cases/README.md#rights-and-takedown). Remove the entry and its `previews/<id>.*` files together.
 
 ## Add a Preview
 
