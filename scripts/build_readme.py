@@ -187,15 +187,19 @@ class Site:
                   '<p align="center"><b>English</b> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a></p>', ""]
         L += self.card_table(self.featured, "./", zh) + [""]
         b = lambda label, msg, color: f'<img src="https://img.shields.io/badge/{label}-{msg}-{color}?style=flat-square" alt="{unquote(label)} {unquote(msg)}">'
+        try_online = ('<a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/'
+                      '{label}-{msg}-64748b?style=flat-square" alt="{alt}"></a>')
         if zh:
-            badges = [b("适配模型", "MAGI%202%20(480B%20MoE)", "111827"), b("真实案例", f"{self.n_cases}%20条带出处", "f59e0b"),
+            badges = [try_online.format(label="在线试用", msg="trymagi2.com", alt="在线试用 trymagi2.com"),
+                      b("适配模型", "MAGI%202%20(480B%20MoE)", "111827"), b("真实案例", f"{self.n_cases}%20条带出处", "f59e0b"),
                       b("动图预览", f"{self.n_preview}%20条", "db2777"), b("起始模板", f"{self.n_tpl}%20套", "2563eb"),
                       b("数据", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT"></a>'
             off = ('<p align="center">官方写法：<a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai 提示词指南</a>'
                    ' · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a></p>')
         else:
-            badges = [b("Model", "MAGI%202%20(480B%20MoE)", "111827"), b("Real%20cases", f"{self.n_cases}%20sourced", "f59e0b"),
+            badges = [try_online.format(label="Try%20online", msg="trymagi2.com", alt="Try online trymagi2.com"),
+                      b("Model", "MAGI%202%20(480B%20MoE)", "111827"), b("Real%20cases", f"{self.n_cases}%20sourced", "f59e0b"),
                       b("Previews", f"{self.n_preview}%20animated", "db2777"), b("Starter%20templates", str(self.n_tpl), "2563eb"),
                       b("Dataset", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT"></a>'

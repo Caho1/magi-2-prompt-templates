@@ -20,6 +20,7 @@
 </table>
 
 <p align="center">
+  <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/在线试用-trymagi2.com-64748b?style=flat-square" alt="在线试用 trymagi2.com"></a>
   <img src="https://img.shields.io/badge/适配模型-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="适配模型 MAGI 2 (480B MoE)">
   <img src="https://img.shields.io/badge/真实案例-61%20条带出处-f59e0b?style=flat-square" alt="真实案例 61 条带出处">
   <img src="https://img.shields.io/badge/动图预览-48%20条-db2777?style=flat-square" alt="动图预览 48 条">

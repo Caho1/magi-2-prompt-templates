@@ -20,6 +20,7 @@
 </table>
 
 <p align="center">
+  <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/Try%20online-trymagi2.com-64748b?style=flat-square" alt="Try online trymagi2.com"></a>
   <img src="https://img.shields.io/badge/Model-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="Model MAGI 2 (480B MoE)">
   <img src="https://img.shields.io/badge/Real%20cases-61%20sourced-f59e0b?style=flat-square" alt="Real cases 61 sourced">
   <img src="https://img.shields.io/badge/Previews-48%20animated-db2777?style=flat-square" alt="Previews 48 animated">
