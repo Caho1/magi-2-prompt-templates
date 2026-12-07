@@ -1,78 +1,160 @@
-# MAGI 2 Prompt Templates (Multi-Shot, Native Audio & Image-to-Video)
+# MAGI 2 Prompt Templates
 
-A curated, practical reference of tested prompt templates for **Sand.ai's MAGI 2 (480B MoE)** video generation model — covering multi-shot cuts, native audio & lip sync, negative-prompt workarounds, and image-to-video motion cues.
+<p align="center">
+  <strong>Structured prompt templates, JSON dataset, audio/lip-sync syntax, and a zero-dependency CLI validator for Sand.ai's MAGI 2 (480B) AI video model.</strong>
+</p>
 
-- **Web Playground & Specs:** [Try MAGI-2 (trymagi2.com)](https://trymagi2.com/)
-- **Full Prompt Guide:** [MAGI 2 Prompt Guide](https://trymagi2.com/prompt-guide)
-- **Audio & No-Sound Fixes:** [MAGI 2 With Audio Guide](https://trymagi2.com/audio)
-- **Curated Examples:** [MAGI 2 Video Examples](https://trymagi2.com/examples)
-- **Local Hardware & ComfyUI:** [MAGI 2 System Requirements](https://trymagi2.com/system-requirements)
+<p align="center">
+  <b>English</b> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
----
-
-## Quick Specs (MAGI 2 Flagship vs. Preview)
-
-| Model | Parameters | Max Clip | Native Audio | Open Weights |
-|---|---|---|---|---|
-| **MAGI 2 (Flagship)** | 480B MoE (~28B active) | 4–30s @ 1080p 25fps | Yes (dialogue, foley, music) | Announced (not yet released) |
-| **MAGI 2 Preview** | 114B MoE (~6B active) | Up to 10s | Yes | Apache 2.0 (`sand-ai/MAGI-2-preview`) |
-| **MAGI-1** | 4.5B / 24B | Short clips | No | Apache 2.0 |
+<p align="center">
+  <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/Playground-Try%20MAGI--2-a3e635?style=flat-square&logoColor=000" alt="Try MAGI-2 Playground"></a>
+  <img src="https://img.shields.io/badge/Model-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="MAGI 2 480B MoE">
+  <img src="https://img.shields.io/badge/Templates-26%20Curated-2563eb?style=flat-square" alt="26 Templates">
+  <img src="https://img.shields.io/badge/Dataset-JSON%20%2B%20CLI-059669?style=flat-square" alt="JSON + CLI">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT License"></a>
+</p>
 
 ---
 
-## 1. Multi-Shot Street Sequence (Hard Cuts + Foley)
+## Why This Repository Exists
 
-MAGI 2 accepts prompts up to 20,000 characters and handles explicit shot cuts in a single pass.
+Sand.ai's **MAGI 2** (480B MoE, ~28B active parameters) differs sharply from silent, single-shot video generators:
+
+1. **20,000-character scriptable prompts** that follow numbered shot lists (`Shot 1:` -> `Hard cut to Shot 2:`).
+2. **Native synchronized audio** (foley, room tone, score, and lip-synced speech generated in the same pass).
+3. **Omni-Reference conditioning** (start/end keyframes plus up to 20 multimodal references: 10 images, 5 videos, 5 audio clips).
+
+Short tag-soup prompts (*"cinematic 8k masterpiece"*) waste these strengths and frequently produce drifting camera motion or silent audio tracks. This repository packages **26 tested prompt templates**, **4 practical engineering guides**, a **machine-readable JSON dataset**, and a **Python CLI prompt linter** so creators and developers can ship reliable 1080p renders faster.
+
+> **Want to test prompts immediately without setting up GPUs or monthly subscriptions?**
+> Try the hosted 5-second 1080p playground & specs hub at **[trymagi2.com](https://trymagi2.com/)** (pay-as-you-go credit packs, no subscription).
+
+---
+
+## Repository Structure
+
+```text
+magi-2-prompt-templates/
+├── README.md                          # English documentation (default)
+├── README.zh-CN.md                    # 简体中文完整文档
+├── LICENSE                            # MIT License
+├── CONTRIBUTING.md                    # How to contribute new tested templates
+├── templates/                         # 26 copy-ready templates across 5 categories
+│   ├── 01-multi-shot-storytelling.md  # Hard cuts, shot lists, narrative beats (6)
+│   ├── 02-native-audio-dialogue.md    # Lip sync, dialogue pacing, foley layering (5)
+│   ├── 03-commercial-product.md       # Macro textures, beverage/watch/tech ads (5)
+│   ├── 04-image-to-video-omni.md      # Keyframes & 20-asset Omni-Reference prompts (5)
+│   └── 05-cinematic-stylized.md       # Aerial tracking, sci-fi, anime, documentary (5)
+├── guides/                            # Engineering & troubleshooting playbooks
+│   ├── prompt-syntax-cheat-sheet.md   # Camera grammar, lighting, pacing, 20k budget
+│   ├── negative-prompts.md            # Concrete inline exclusions for clean visuals/audio
+│   ├── audio-troubleshooting.md       # Fixing "MAGI-2 no sound" & muddy mixes
+│   └── local-hardware-comfyui.md      # 480B vs 114B Preview vs MAGI-1 VRAM matrix
+├── data/
+│   └── prompts.json                   # Structured JSON dataset for apps, APIs, & nodes
+└── scripts/
+    └── build_prompt.py                # Zero-dependency CLI browser, exporter & linter
+```
+
+---
+
+## Quick Start (CLI & Dataset)
+
+No external dependencies required (Python 3.8+ standard library only).
+
+```bash
+git clone https://github.com/Caho1/magi-2-prompt-templates.git
+cd magi-2-prompt-templates
+
+# List all 26 prompt templates by category
+python3 scripts/build_prompt.py --list
+
+# Filter by category (multi-shot, audio-dialogue, commercial, image-to-video, stylized)
+python3 scripts/build_prompt.py --category audio-dialogue
+
+# Print a copy-ready prompt by ID
+python3 scripts/build_prompt.py --show multi-shot-night-market
+
+# Lint your own prompt before spending generation credits
+python3 scripts/build_prompt.py --lint "Medium close-up of a barista pouring latte art. Gentle push-in. Audio: steam hiss, ceramic clink, quiet cafe chatter, no background music."
+```
+
+The linter checks:
+- **Camera scale & motion specificity** (flags missing or vague lens/movement verbs)
+- **Audio layer coverage** (prevents accidental muted / near-silent outputs)
+- **Dialogue pacing** (warns if quoted speech exceeds ~12 words per 5-second beat)
+- **Style conflicts** (flags contradictory 2D anime vs. photorealistic lens tags)
+- **Length budget** (tracks character count against MAGI 2's 20,000-character limit)
+
+---
+
+## Anatomy of a High-Reliability MAGI 2 Prompt
+
+Use this 4-part structure for consistent 1080p results:
+
+```text
+[Shot & Camera]  Shot scale + lens feel + explicit camera movement
+[Subject & Action] Concrete visual transformation (1–2 clear beats per 5 seconds)
+[Lighting & Mood] Consistent color temperature and atmosphere across cuts
+[Audio & Exclusions] Foreground foley/dialogue + ambient room tone + inline constraints
+```
+
+### Example: Multi-Shot Street Food Sequence
 
 ```text
 Shot 1: wide shot of a tiny noodle stall in a rainy night market, steam rising from boiling pots under a glowing red neon sign.
 Hard cut to Shot 2: tight close-up of the cook tossing noodles in a flaming wok, sparks lifting into the air.
 Audio: steady rain on awning, loud wok sizzle, lively night-market chatter, no background music.
+Constraints: no on-screen text, no watermarks, consistent wet neon reflections across both shots.
 ```
-
-## 2. Commercial Product Macro (Texture + Crisp Sound)
-
-```text
-Slow macro dolly shot across a matte black mechanical watch resting on wet dark basalt stone as fine cool mist drifts over the sapphire glass. Soft rim lighting reveals brushed metal edges.
-Audio: crisp rhythmic mechanical ticking, subtle ambient studio room tone, no music.
-```
-
-## 3. Dialogue & Lip-Sync Close-Up
-
-Keep spoken lines concise (8–12 words per 5 seconds) and explicitly write `no background music` for cleaner speech.
-
-```text
-Medium close-up of a tired detective sitting inside a parked car at night, warm streetlight reflecting on rain-streaked glass. He glances sideways at the camera and says calmly: "We already know who took the key."
-Audio: clear low male voice, rain tapping softly on the car roof, distant city hum, no background music.
-```
-
-## 4. Aerial Tracking Shot
-
-```text
-Smooth aerial tracking shot following a red vintage passenger train crossing a tall stone viaduct in misty alpine mountains at golden dawn. Steam trails backward into the valley.
-Audio: soft mountain wind, rhythmic steel rail clatter, one distant train whistle echoing off the cliffs.
-```
-
-## 5. Image-to-Video Motion Template
-
-When animating a starting keyframe (or using Omni-Reference), describe **what changes** rather than re-describing static elements already in the photo:
-
-```text
-Locked medium shot with a gentle 5-degree push-in. Evening breeze lifts the subject's hair and coat hem as they turn slowly toward the lens and smile. Warm streetlamp bokeh shifts softly in the background.
-Audio: gentle evening wind, distant city traffic hum, soft footsteps on pavement.
-```
-
-See the full [MAGI 2 Image-to-Video & Omni-Reference Guide](https://trymagi2.com/image-to-video) for keyframe anchoring rules.
 
 ---
 
-## Negative Prompt & Audio Troubleshooting Tips
+## Template Index
 
-- **No separate negative-prompt box needed:** Append concise exclusions at the end of your prompt (e.g., `no on-screen text, no watermarks, no sudden camera shake, no background music`).
-- **Silent output (`MAGI-2 no sound`)?** Verify your browser player is unmuted, confirm you are running MAGI 2 (not MAGI-1, which has no native audio), ensure `with_audio` is enabled on your API/ComfyUI node, and always include at least one foreground sound + room tone cue.
+| Category | File | Templates | Best For |
+|---|---|---|---|
+| **Multi-Shot Storytelling** | [`templates/01-multi-shot-storytelling.md`](./templates/01-multi-shot-storytelling.md) | 6 | Hard cuts, trailers, narrative shorts, travel hooks |
+| **Native Audio & Dialogue** | [`templates/02-native-audio-dialogue.md`](./templates/02-native-audio-dialogue.md) | 5 | Lip-sync scenes, ASMR foley, dramatic close-ups |
+| **Commercial & Product** | [`templates/03-commercial-product.md`](./templates/03-commercial-product.md) | 5 | Macro packshots, watch/beverage/gadget ads |
+| **Image-to-Video & Omni** | [`templates/04-image-to-video-omni.md`](./templates/04-image-to-video-omni.md) | 5 | First-frame animation, start/end keyframes, character lock |
+| **Cinematic & Stylized** | [`templates/05-cinematic-stylized.md`](./templates/05-cinematic-stylized.md) | 5 | Aerial tracking, 2D cel-shaded anime, sci-fi, documentary |
 
 ---
 
-## License
+## Engineering Guides
 
-Prompt templates in this repository are released under MIT. Independent community resource — not affiliated with Sand.ai.
+- **[Prompt Syntax Cheat Sheet](./guides/prompt-syntax-cheat-sheet.md)** — Camera verbs, shot scales, timing stamps, and 20k-char budget patterns.
+- **[Negative Prompts in MAGI 2](./guides/negative-prompts.md)** — How to replace tag dumps with inline exclusions for clean hands, text, and dialogue.
+- **[Audio & No-Sound Troubleshooting](./guides/audio-troubleshooting.md)** — 5-step checklist when clips render silent or dialogue sounds muddy.
+- **[Local Hardware & ComfyUI Matrix](./guides/local-hardware-comfyui.md)** — Exact VRAM requirements for MAGI-1, MAGI 2 Preview (114B), and cloud 480B inference.
+
+---
+
+## MAGI Release Comparison (Avoid Downloading the Wrong Checkpoint)
+
+| Release | Parameters | Clip Length | Native Audio | Open Weights | Typical Hardware / Access |
+|---|---|---|---|---|---|
+| **MAGI 2 (Flagship)** | 480B MoE (~28B active) | 4–30s @ 1080p 25fps | Yes | Announced (not released yet) | Cloud API (~$0.08/s) or hosted web tools |
+| **MAGI 2 Preview** | 114B MoE (~6B active) | Up to 10s | Yes | Apache 2.0 (`sand-ai/MAGI-2-preview`) | 96GB single GPU (ComfyUI) / multi-GPU Hopper |
+| **MAGI-1** | 4.5B / 24B | Short clips | **No** | Apache 2.0 | Consumer / workstation GPUs |
+
+---
+
+## Companion Guides & Live Tools
+
+- **Live Web Generator & Specs:** [Try MAGI-2 (`trymagi2.com`)](https://trymagi2.com/)
+- **Interactive Prompt Guide:** [MAGI 2 Prompt Guide](https://trymagi2.com/prompt-guide)
+- **Video Examples Breakdown:** [MAGI 2 Video Examples](https://trymagi2.com/examples)
+- **Image-to-Video & Keyframes:** [MAGI 2 Image to Video Guide](https://trymagi2.com/image-to-video)
+- **Native Sound & Lip Sync:** [MAGI 2 With Audio & No-Sound Fix](https://trymagi2.com/audio)
+- **Cost Comparisons:** [Higgsfield MAGI 2 vs Pay-As-You-Go](https://trymagi2.com/higgsfield) · [MAGI 2 API Pricing](https://trymagi2.com/api-pricing) · [System Requirements](https://trymagi2.com/system-requirements)
+
+---
+
+## Contributing & License
+
+Pull requests with verified, reproducible prompts are welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+Licensed under the [MIT License](./LICENSE). Independent community project; not affiliated with Sand.ai.
