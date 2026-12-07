@@ -37,8 +37,9 @@ SOURCE_LABEL = {
     "official-partner-guide": ("官方合作方 · Higgsfield", "Partner · Higgsfield"),
     "official-partner-doc": ("官方合作方 · Runware", "Partner · Runware"),
     "official-sand-ai-guide": ("官方 · Sand.ai", "Official · Sand.ai"),
+    "official-linked-x": ("官方关联账号 · X", "Official-linked account · X"),
 }
-LANG_LABEL = {"en": ("英文提示词", "English prompt"), "zh": ("中文提示词", "Chinese prompt"),
+LANG_LABEL = {"en": ("英文提示词", "English prompt"), "zh": ("中文提示词", "Chinese prompt"), "ja": ("日文提示词", "Japanese prompt"),
               "en+zh (mixed)": ("中英混合", "EN + ZH mixed")}
 
 
@@ -187,20 +188,26 @@ class Site:
                   '<p align="center"><b>English</b> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a></p>', ""]
         L += self.card_table(self.featured, "./", zh) + [""]
         b = lambda label, msg, color: f'<img src="https://img.shields.io/badge/{label}-{msg}-{color}?style=flat-square" alt="{unquote(label)} {unquote(msg)}">'
+        try_online = ('<a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/'
+                      '{label}-{msg}-64748b?style=flat-square" alt="{alt}"></a>')
         if zh:
-            badges = [b("适配模型", "MAGI%202%20(480B%20MoE)", "111827"), b("真实案例", f"{self.n_cases}%20条带出处", "f59e0b"),
+            badges = [try_online.format(label="在线试用", msg="trymagi2.com", alt="在线试用 trymagi2.com"),
+                      b("适配模型", "MAGI%202%20(480B%20MoE)", "111827"), b("真实案例", f"{self.n_cases}%20条带出处", "f59e0b"),
                       b("动图预览", f"{self.n_preview}%20条", "db2777"), b("起始模板", f"{self.n_tpl}%20套", "2563eb"),
                       b("数据", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT"></a>'
             off = ('<p align="center">官方写法：<a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai 提示词指南</a>'
-                   ' · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a></p>')
+                   ' · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a>'
+                   ' · 在线试用：<a href="https://trymagi2.com/">trymagi2.com</a></p>')
         else:
-            badges = [b("Model", "MAGI%202%20(480B%20MoE)", "111827"), b("Real%20cases", f"{self.n_cases}%20sourced", "f59e0b"),
+            badges = [try_online.format(label="Try%20online", msg="trymagi2.com", alt="Try online trymagi2.com"),
+                      b("Model", "MAGI%202%20(480B%20MoE)", "111827"), b("Real%20cases", f"{self.n_cases}%20sourced", "f59e0b"),
                       b("Previews", f"{self.n_preview}%20animated", "db2777"), b("Starter%20templates", str(self.n_tpl), "2563eb"),
                       b("Dataset", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT"></a>'
             off = ('<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a>'
-                   ' · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a></p>')
+                   ' · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a>'
+                   ' · Try online: <a href="https://trymagi2.com/">trymagi2.com</a></p>')
         L += ['<p align="center">', *("  " + x for x in badges + [lic]), "</p>", "", off, "", "---", ""]
 
         # featured
@@ -340,7 +347,7 @@ class Site:
               f"| 时长 · Duration | {str(c['duration_seconds']) + ' s' if c.get('duration_seconds') else ns} |",
               f"| 画幅 · Aspect ratio | {c.get('aspect_ratio') or ns} |",
               f"| 音频 · Audio | {c.get('audio') or ns} |",
-              f"| 提示词语言 · Prompt language | {c.get('language') or ns} |",
+              f"| 提示词语言 · Prompt language | {' / '.join(LANG_LABEL[c['language']]) if c.get('language') in LANG_LABEL else (c.get('language') or ns)} |",
               f"| 核对方式 · Verification | {c.get('verification') or ns} |",
               f"| 案例 ID | `{c['id']}` |", "", "---", "",
               "提示词版权归原作者，此处原文照录并注明出处，仅供学习参考；作者如需修改或下架，请开 issue 附上案例 id。"
@@ -396,6 +403,7 @@ class Site:
             "official-partner-doc": "<https://runware.ai/docs/models/sandai-magi-2/guides/prompting> 及同目录指南页 · and sibling guide pages",
             "community-article": "<https://www.woshipm.com/ai/6500961.html>。原文中的 `{{Mixed 1}}` / `{{Node ...}}` 占位符表示文章挂参考图的位置 · placeholders mark where the article attached reference images.",
             "official-sand-ai-guide": "<https://sand.ai/resource/magi-2-prompt-guide>",
+            "official-linked-x": "<https://x.com/magiai_hq>（简介链接 sand.ai，并称 vidmuse.ai 为官方合作方）· bio links to sand.ai and names vidmuse.ai as official partner.",
         }
         L = [GENERATED_NOTE, "", "# MAGI 2 真实案例 · Real-world cases", "",
              f"{self.n_cases} 条 MAGI 2 真实提示词，均从公开来源原文照录，附作者、链接和已知参数；其中 {self.n_preview} 条带 2–3 秒动图预览。",

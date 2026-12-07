@@ -44,7 +44,7 @@ A vertical testimonial clip for a small business. The owner of a neighborhood bi
 | 时长 · Duration | 8 s |
 | 画幅 · Aspect ratio | 9:16 |
 | 音频 · Audio | 来源未写 · not stated |
-| 提示词语言 · Prompt language | en |
+| 提示词语言 · Prompt language | 英文提示词 / English prompt |
 | 核对方式 · Verification | copied from Runware docs markdown (fetched 2026-12-07); request params from the JSON example on the same page where shown |
 | 案例 ID | `runware-dialogue-00` |
 

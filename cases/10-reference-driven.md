@@ -6,25 +6,412 @@
 
 Prompts that assign roles to uploaded images, video and audio.
 
-> **6** 条案例（4 条有预览）· **1** 套起始模板 · 6 cases (4 with preview), 1 starter templates.  
+> **11** 条案例（9 条有预览）· **1** 套起始模板 · 11 cases (9 with preview), 1 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-04.md"><img src="../previews/higgsfield-guide-04.webp" width="260" alt="用图片参考做产品片"></a><br><a href="../cases/higgsfield-guide-04.md"><b>用图片参考做产品片</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-06.md"><img src="../previews/higgsfield-guide-06.webp" width="260" alt="复刻运镜 + 上传音乐"></a><br><a href="../cases/higgsfield-guide-06.md"><b>复刻运镜 + 上传音乐</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-reference-24.md"><img src="../previews/runware-reference-24.webp" width="82" height="146" alt="用三张参考图拼出旅行 vlog"></a><br><a href="../cases/runware-reference-24.md"><b>用三张参考图拼出旅行 vlog</b></a><br><sub>10s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127737483223826496.md"><img src="../previews/x-2127737483223826496.webp" width="82" height="146" alt="锁定参考服装的自信室内走位"></a><br><a href="../cases/x-2127737483223826496.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128129144789594215.md"><img src="../previews/x-2128129144789594215.webp" width="82" height="146" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="../cases/x-2128129144789594215.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125811630210777235.md"><img src="../previews/x-2125811630210777235.webp" width="260" alt="跨镜头保持赛车与车手一致"></a><br><a href="../cases/x-2125811630210777235.md"><b>跨镜头保持赛车与车手一致</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125811634476306885.md"><img src="../previews/x-2125811634476306885.webp" width="260" alt="Feet on the Ground：用原片做运动参考"></a><br><a href="../cases/x-2125811634476306885.md"><b>Feet on the Ground：用原片做运动参考</b></a><br><sub>18s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127813168533762239.md"><img src="../previews/x-2127813168533762239.webp" width="82" height="146" alt="万米高空的自拍拍摄"></a><br><a href="../cases/x-2127813168533762239.md"><b>万米高空的自拍拍摄</b></a><br><sub>15s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-04.md"><img src="../previews/higgsfield-guide-04.webp" width="260" alt="用图片参考做产品片"></a><br><a href="../cases/higgsfield-guide-04.md"><b>用图片参考做产品片</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-06.md"><img src="../previews/higgsfield-guide-06.webp" width="260" alt="复刻运镜 + 上传音乐"></a><br><a href="../cases/higgsfield-guide-06.md"><b>复刻运镜 + 上传音乐</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/runware-reference-24.md"><img src="../previews/runware-reference-24.webp" width="82" height="146" alt="用三张参考图拼出旅行 vlog"></a><br><a href="../cases/runware-reference-24.md"><b>用三张参考图拼出旅行 vlog</b></a><br><sub>10s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/runware-video-36.md"><img src="../previews/runware-video-36.webp" width="82" height="146" alt="沿用视频里的动作，换人换地点"></a><br><a href="../cases/runware-video-36.md"><b>沿用视频里的动作，换人换地点</b></a><br><sub>6s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [用图片参考做产品片 · Product With Image References](./higgsfield-guide-04.md)
+### 1. [锁定参考服装的自信室内走位 · A confident room walk with a locked reference outfit](./x-2127737483223826496.md)
+
+`15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 25 赞 · 18 收藏 · 3,498 浏览（2026-12-07 查看）
+
+先写头部（Duration、Aspect ratio、Reference、Audio、Overall style），再写 GLOBAL CONTINUITY（场景与道具）；Reference 之后正文一律用角色名，不再写 @图片1。
+
+<sub>A header (Duration, Aspect ratio, Reference, Audio, Overall style), then GLOBAL CONTINUITY (setting and props); after the Reference line the body refers to the character by name instead of @图片1.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,304 字符）</summary>
+
+```text
+DIRECTOR PROMPT
+Duration: 15秒
+Aspect ratio: 9:16
+Reference: @图片1＝女主，锁定面部、发型、体型与全套着装，全片严格一致，不额外描述或更换穿着
+           以下正文一律使用中文名字指代，不再出现 @图片编号。
+Audio: 室内轻微环境底噪、脚步轻踩地板声、长发拂动与衣料摩擦声；无对白、无旁白、无音乐、无字幕
+Overall style: 写实手机日常自拍实拍质感，自然室内柔光，真实皮肤肌理与长发飘动，镜头表现力自信舒展，动作与脚步节奏连贯，开场即在动，拒绝游戏CG感与过度磨皮
+
+GLOBAL CONTINUITY
+Setting:
+现代简约室内房间，背景左侧为深色木门，右侧靠墙放着一把浅米色软包餐椅与深色木质衣架，上方为白色阶梯吊顶与空调出风口，地面铺设浅色地板。
+Main subject:
+女主为画面唯一主角，面部五官、长发质感、体型与服装全程严格保持与角色卡一致。
+Lighting:
+室内自然散射光与柔和暖白顶光混合照明，光线均匀铺在人物正面与肩颈，无生硬阴影与人工强补光。
+Color:
+60:30:10——浅米白墙面与暖灰室内空间（60%）/ 深木色门框与家具（30%）/ 自然通透肤色与柔光高光（10%）
+
+CAMERA CONTINUITY
+单一固定低机位竖屏视角 (Locked-off low-angle camera)，机位约在膝盖至大腿高度并微微仰拍，全程一镜到底、不切镜、不推拉变焦、不晃动。所有景别变化完全由女主前后走位自然完成：从贴镜近景 (Close-up) 后退至膝上中全景 (Medium full shot)，最后再向前走回贴镜近景 (Close-up)。
+
+0.0–2.8秒｜近镜起步与后退入画
+开场0.0秒女主正贴近镜头微微前倾，脸部占据画面上方，嘴唇微张、眼神松弛地直视镜头，手臂刚从镜头边缘自然收回。0.6秒她直起身子，踩着轻快节奏向后退两三步进入房间中景，同时双手在身前自然抬到肩侧轻轻展开晃动一下，下巴微抬，目光从容锁定镜头。
+
+2.8–5.2秒｜正面撩发与闭眼轻晃
+2.8秒女主在画面中央站稳，双手同时抬起放到脑后轻轻托起长发，双肘向两侧自然打开、舒展肩背，直视镜头神情自信淡定。3.9秒双手顺着身体两侧顺滑放下、轻搭在腰际，头微微后仰，双眼轻柔闭上，嘴角浮现惬意自信的浅笑，胯部随节奏轻轻左右摆动一下。
+
+5.2–8.2秒｜转身背影与放发律动
+5.2秒女主顺势向左流畅转身，经由右侧身过渡到完全背对镜头 (Back view)；转身过程中双手举过头顶将后脑勺的长发向上拢起，姿态舒展流畅。6.8秒她自然松开双手放下手臂，让长发顺滑垂落回背部，保持背影姿态随节拍轻轻晃动一下重心。
+
+8.2–11.6秒｜侧后整理与回眸微笑
+8.2秒女主微微转成四分之三侧背影，抬起左手轻抚发顶整理发型，右手自然屈肘放在身前，下巴微抬展现侧脸轮廓。9.8秒她顺势放下左手轻搭在右臂上，头从右肩上方灵动回转看向镜头 (Over-the-shoulder look back)，眼神亮起并绽开一个自然俏皮的明朗微笑，定格注视镜头约1.5秒。
+
+11.6–15.0秒｜转身抬手与前倾贴镜收尾
+11.6秒女主利落地转身回到正对镜头，同时双臂画弧高举过头顶轻拂发丝，下巴微扬、眼神自信从容。12.8秒她顺势放下双臂，踩着轻快步子径直朝镜头走来，头微微向左轻歪，目光始终锁住镜头；14.0秒走到镜头前微微俯身前倾，双臂向画面下方两侧自然伸出，脸部再次进入近景特写，唇微启、眼神直视镜头自然收尾。
+
+Performance:
+① 0.0–2.8秒：贴镜时眼神松弛带一点慵懒感，后退过程中呼吸自然平稳，头颈随步伐灵活微动。
+② 2.8–5.2秒：抬手撩发时眼神坚定直视，放手落腰时自然闭眼微笑，神态放松不僵硬。
+③ 8.2–11.6秒：侧背影神情舒展，回眸瞬间眉眼弯起、嘴角上扬，笑意从眼睛里自然透出来。
+④ 11.6–15.0秒：转身正面时眼神从笑意切回略带酷感的松弛注视，最后前倾贴镜时目光聚焦镜头中心。
+
+Environment:
+室内安静整洁，光线稳定无闪烁，背景中的木门与椅子位置全程静止不动，长发随转身与步伐自然飘起落回。
+
+Camera:
+0.0–2.8秒 固定低机位近景随人物后退自然过渡为膝上中全景 (Locked-off low-angle close-up to medium full shot) → 2.8–11.6秒 固定低机位膝上中全景稳定记录正面、转身背影与侧后回眸 (Locked-off medium full shot) → 11.6–15.0秒 人物前移并俯身贴镜，画面自然过渡回近景特写 (Medium full shot to close-up)。全程焦点稳定锁定女主，无变焦、无切镜。
+
+Constraints:
+机位全程固定不动，所有景别变化仅靠女主走位实现；转身动作连续顺滑，长发飘落与手指抚发物理自然，严禁手臂穿模、多指或转身时面部错位变形；全片严禁静止发呆开场。
+
+---
+Negative:
+改变女主人物造型，重新设计服装，服装漂移，面部漂移，人物替换
+中途切镜，机位瞬移，镜头推拉变焦，手持剧烈晃动，背景变形，场景跳变
+静止发呆开场，慢动作，定格，手部穿模，多手多指，手臂扭曲，关节反折，转身时头身错位
+僵硬摆拍，机械转身，面部僵硬，表情突兀跳变
+动漫渲染，游戏CG，塑料皮肤，过度磨皮，强曝光，霓虹光效
+字幕，屏幕文字，水印，品牌标志，旁白，背景音乐
+```
+
+</details>
+
+[单页 · Case page](./x-2127737483223826496.md) · [原帖 · Source](https://x.com/johnAGI168/status/2127737483223826496)
+
+### 2. [手办娃娃变真人：锁定红发角色 · A doll-to-human transformation with a locked red-haired character](./x-2128129144789594215.md)
+
+`20s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 23 赞 · 12 收藏 · 7,012 浏览（2026-12-07 查看）
+
+沿用同一导演提示词模板；Reference 行额外要求忽略角色卡的三视图分栏和灰底，并在撕衣之后严格切换服装。
+
+<sub>Same director-prompt template; the Reference line also tells the model to ignore the three-view layout and grey background of the character sheet, and to switch outfits right after the tear-open moment.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,731 字符）</summary>
+
+```text
+DIRECTOR PROMPT
+Duration: 20秒
+Aspect ratio: 9:16
+Reference: @图片1＝红发女主，锁定面部五官、酒红大波浪长发、金色珍珠耳坠、酒红亮片一字肩短裙与黑色一字带细高跟鞋；开场先穿真丝睡衣，撕衣后严格切换为角色卡全套礼服造型，完全忽略参考图的三视图分栏与灰底
+           以下正文一律使用中文名字指代，不再出现 @图片编号。
+Audio: 开盒拉链声、衣料清脆撕裂卡点声、轻快摩登鼓点节奏、清脆响指声；无对白、无旁白、无字幕
+Overall style: 写实真人微缩创意大片，高质感商业广告摄影，自然肤质与真实真丝、亮片反光，全程强比例反差（前景巨手 vs 精致真人娃娃），拒绝塑料CG感与花哨文字贴纸
+
+GLOBAL CONTINUITY
+Setting:
+前半段为放满大颗珍珠的丝绒复古首饰盲盒；中段切至明亮现代客厅桌面，背景为白纱落地窗；尾段灯光转暗，化作高级暖金聚光展台。
+Main subject:
+红发女主为唯一微缩真人娃娃主角；前景仅出现第一视角真实巨手进行互动，不露巨手主人全身。
+Lighting:
+前中段柔和自然日窗光，突出真丝睡衣光泽与通透肤色；14秒起切为聚光灯暖金轮廓光，激发出酒红亮片璀璨星芒。
+Color:
+60:30:10——柔白与浅灰室内背景（60%）/ 珍珠白真丝睡衣过渡至酒红亮片裙（30%）/ 暖金高光与玫瑰花瓣点缀（10%）
+
+CAMERA CONTINUITY
+固定竖屏机位为主 (Locked-off camera)，全片 4 次利落卡点硬切 (Match cut)：3.0秒切桌面落地、6.2秒与8.2秒撕衣变装跳剪、10.0秒切上妆近景、13.5秒切回全身展台并伴随极缓推镜 (Slow push-in)。
+
+ACTION ENGINE
+开盒拎出 → 桌面摆姿 → 撕掉真丝睡衣露出亮片礼服 → 巨刷轻扫眨眼 → 撒瓣换光 → 响指“苏醒”灵动收尾
+
+0.0–3.0秒｜珍珠盲盒开箱拎出
+红发女主身穿垂顺光泽的香槟白真丝长袖睡衣，像精致人偶般僵直坐在铺满大珍珠的丝绒盒内。一只前景巨手伸入画顶，轻捏她高举的右手腕将她稳稳拎出盒外。
+
+3.0–6.2秒｜桌面落地与摆姿
+硬切至明亮桌面全景 (Full shot)，巨手将她稳稳放到桌面站直；随后左右两只巨手入画，像摆弄玩偶般将她双臂轻抬呈微张姿态，她眼神空灵定格。
+
+6.2–10.0秒｜撕衣变装亮片礼服
+巨手从两侧捏住真丝睡裤边缘向左右利落一撕，动量卡点硬切 (Match cut) 瞬间露出修长双腿与黑色细高跟鞋；8.2秒巨手再捏住睡衣双肩向上一掀，瞬间切换为角色卡同款酒红亮片一字肩短裙与珍珠耳坠，真丝睡衣彻底消失。
+
+10.0–13.5秒｜巨型粉刷上妆与拨发
+切至胸上近景 (Close-up)，巨手握着蓬松化妆刷轻扫红发女主脸颊，她俏皮眨单眼 (Wink)；巨指再轻柔拨松她肩头一缕酒红大波浪长发，精简干练，无多余首饰与头巾。
+
+13.5–16.5秒｜撒瓣换光与名伶定姿
+切回全身中景 (Full shot)，巨手轻推她腰侧摆出单手叉腰、一腿微前的名伶姿态；上方撒下零星暗红玫瑰花瓣与细碎金闪，室内光线顺势转暗，一束暖金聚光灯打下，酒红亮片流光溢彩。
+
+16.5–20.0秒｜响指“苏醒”创意收尾
+前景巨手在画侧打一个清脆响指随即退场，静止如娃娃的红发女主瞬间眨眼“活过来”：嘴角扬起明艳自信的笑容，单手轻撩红发优雅半转身展示礼服轮廓，镜头缓推 (Slow push-in)，她回头朝镜头俏皮眨眼并送上轻盈飞吻定格。
+
+Constraints:
+前景巨手与微缩女主的比例反差全程真实稳定，严禁手指穿模或捏扁肢体；撕衣瞬间严格完成真丝睡衣到酒红亮片礼服的干净切换，绝不残留睡衣碎片；后半段严禁出现蕾丝头巾、满手戒指、多层手链或屏幕花字。
+
+---
+Negative:
+改变红发女主面部与酒红亮片裙造型，角色卡三视图分栏，灰色背景
+蕾丝头巾，繁杂戒指手链，珍珠叠戴项链，睡衣与礼服混穿重叠
+比例失调，巨手多指穿模，肢体僵硬扭曲，人物漂浮
+塑料皮肤，廉价CG特效，屏幕花字，英文装饰字，字幕，水印
+```
+
+</details>
+
+[单页 · Case page](./x-2128129144789594215.md) · [原帖 · Source](https://x.com/johnAGI168/status/2128129144789594215)
+
+### 3. [跨镜头保持赛车与车手一致 · Matching a race car and driver across shots](./x-2125811630210777235.md)
+
+`时长未写 · 16:9 · 参考驱动 · 英文提示词` · 官方关联账号 · X · @magiai_hq · 2 赞 · 3 收藏 · 1,156 浏览（2026-12-07 查看）
+
+官方关联账号 @magiai_hq 的帖子。开头先声明主体（Subject "race car" 用 Image 1，锁定象牙白、朱红、深紫涂装），再写 24 个镜头。
+
+<sub>Post from the official-linked @magiai_hq account. Declares subjects up front (Subject "race car" uses Image 1 and keeps its ivory, vermilion and purple livery), then 24 shots.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（7,155 字符）</summary>
+
+```text
+Subject "race car":
+Use Image 1 directly; strictly preserve its ivory white, vermilion red, and deep purple livery, mechanical suspension, brake discs, bronze calipers, center-lock wheels, cooling vents, and carbon-fiber front/rear wings and diffuser.
+
+Subject "driver":
+Use Image 2 directly; strictly preserve the ivory white, vermilion red, and deep purple racing suit, gold-visor full-face helmet, gloves, and racing shoes.
+
+Scenes:
+A black infinity studio; a pit garage with overhead lights, red signal lights, and a wet reflective floor; a futuristic high-speed tunnel filled with red, green, purple, and white neon light walls and volumetric fog. No people, no temporary props; photorealistic 8K 3D rendering.
+
+Video Prompt
+Subjects: Race car, driver
+Scenes: Dark studio, wet-floor pit garage, neon high-speed tunnel
+Music: Generate a BGM that grows progressively tenser with the on-screen rhythm, with matching sound effects
+
+Shot 1 | 0.000-2.333s
+Dark studio, symmetrical top-down view from front-above, 50-70mm. The camera slowly pulls back and rises; the race car sits centered and still; cyan-white rim light gradually ignites along the nose, suspension, and front wing; the dark background stays deep.
+
+Shot 2 | 2.333-2.700s
+Near-vertical top view, 24-35mm. The camera drops fast and rotates clockwise; the car sits at a diagonal; wet grainy reflections sweep across the body; hard cut mid-action.
+
+Shot 3 | 2.700-3.333s
+Low-side macro, 85-100mm. The camera whips at high speed from the front wing to the front wheel and closes in; focus locks on the center-lock wheel, brake disc, and bronze caliper; the background blurs out rapidly.
+
+Shot 4 | 3.333-4.333s
+Directly rear, symmetrical low angle, 35-50mm. The camera slowly pulls back as the rear wing, suspension, and diffuser are revealed layer by layer; cyan-white highlights intercut with negative, overexposed, and black-frame glitch flickers.
+
+Shot 5 | 4.333-4.667s
+Neon high-speed tunnel, 24-28mm ground-level rear chase. The camera follows at high speed as the car accelerates forward; red taillights reflect on the wet road; strong motion blur on the rear; the camera shakes intensely.
+
+Shot 6 | 4.667-5.133s
+14-18mm POV; the camera rushes along the central vanishing point with slight roll; red and green beams stretch into long trails; volumetric fog parts to both sides; a light-trail match cut completes the transition; the camera shakes intensely.
+
+Shot 7 | 5.133-6.133s
+50-70mm low side view; the camera tracks parallel to the car at high speed; the car stays centered; tires spin furiously; the neon background streaks horizontally; residual color trails at the start; shake level 1.
+
+Shot 8 | 6.133-6.300s
+The car's side shows continuous red-green inversion, outline ghosting, and overexposed flash frames; the image twitches for about 5 frames; a glitch flash-cut enters the close-up.
+
+Shot 9 | 6.300-8.333s
+70-100mm body close-up; the camera slides slowly from rear to front along the sidepod and pushes in; cooling vents, service panels, rivets, and carbon-fiber texture pass in sequence; colored highlights flow across the paint; the camera shakes intensely.
+
+Shot 10 | 8.333-8.567s
+The car's silhouette, white backlight, red taillights, and dark garage flash in succession; black frames alternate with overexposed frames; a glitch flash-cut enters the pit garage.
+
+Shot 11 | 8.567-11.567s
+Wide master of the wet-floor pit garage, 28-35mm. The camera slowly pushes in and arcs right; the car sits center-left; overhead lights form a frame; red signal lights and wet-floor reflections stretch continuously.
+
+Shot 12 | 11.567-12.033s
+85-100mm close-up of the start lights; the camera pushes in slightly; two rows of red lights ignite one by one, then cut out instantly; hard cut on blackout.
+
+Shot 13 | 12.033-12.733s
+70-85mm shallow-depth close-up; the camera tracks across the driver's helmet and pushes in slowly; red, cyan, and green neon slide across the gold visor; a green flare wipes the lens to complete an occlusion cut.
+
+Shot 14 | 12.733-14.400s
+20-24mm ultra-low frontal view; the camera retreats at high speed ahead of the car; the car closes in along the central axis; front wing and tires stay symmetrical; tunnel light walls burst backward; the camera shakes intensely.
+
+Shot 15 | 14.400-15.433s
+35-50mm high rear three-quarter view; the camera tracks parallel with a slight clockwise roll; the car slashes diagonally across the frame; background light walls stretch into horizontal red-green bands.
+
+Shot 16 | 15.433-17.967s
+50-85mm tight on the car; the camera slides from the front side along the body to the cockpit and orbits to the driver's side; body reflections shift green to red to blue; the driver holds driving posture; the camera shakes intensely.
+
+Shot 17 | 17.967-19.267s
+14-18mm cockpit POV; the camera races forward with the car; the Halo forms an overhead frame; road and neon light walls rush at the lens; high-frequency chassis vibration and slight yaw; the camera shakes intensely.
+
+Shot 18 | 19.267-20.300s
+16-20mm onboard side view; the camera hugs the sidepod charging forward with a Dutch-angle roll; the car fills the lower right; light walls whip past on the left; the camera shakes intensely.
+
+Shot 19 | 20.300-20.767s
+85-100mm pedal macro; the camera pushes in slightly and rack-focuses; the driver's right foot snaps the throttle down; mechanical linkages move in sync; car vibration feeds into the frame.
+
+Shot 20 | 20.767-21.367s
+70-100mm digital dash close-up; the camera pushes up and right; speed numbers climb continuously from 260 to 323; the green frame and red alert bar tremble with the vibration.
+
+Shot 21 | 21.367-23.200s
+50-70mm high oblique-down tracking; the camera moves parallel to the car at high speed, slightly ahead; the car tears along the track; signboards and structures repeatedly sweep the foreground as continuous wipe transitions; the camera shakes intensely.
+
+Shot 22 | 23.200-27.333s
+24-35mm continuous long take; the camera pushes from the full front of the car toward the cockpit, then orbits clockwise to the right side of the driver's helmet; the car races at high speed; neon reflections rotate across the gold visor; speed and shake rise gradually from level 1 to level 2; no cut midway.
+
+Shot 23 | 27.333-28.267s
+14mm fisheye feel; the camera spins fast around the Halo and driver, whips out, and pulls back; light bands form a vortex; single black frames, overexposed white frames, and radial blur intersperse; the car's front briefly returns at the end.
+
+Shot 24 | 28.267-30.000s
+Teal particle background; the title "MAGI-2 is launching soon" appears centered; the camera pushes in slowly with a slight drift; a horizontal lens flare sweeps across the title; glow, chromatic aberration, and electronic flicker gradually converge.
+
+Negative Prompt
+Subject appearance changes, body deformation, livery color change, wheel changes, helmet changes, racing suit changes, multiple race cars, extra people, brand logos, text watermarks, wheels not spinning, floating car, uncontrolled screen flicker, background distortion, excessive blur, cartoon look, structural deformation, camera standstill.
+```
+
+</details>
+
+[单页 · Case page](./x-2125811630210777235.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811630210777235)
+
+### 4. [Feet on the Ground：用原片做运动参考 · Feet on the Ground](./x-2125811634476306885.md)
+
+`18s · 16:9 · 参考驱动 · 英文提示词` · 官方关联账号 · X · @magiai_hq · 2 赞 · 2 收藏 · 677 浏览（2026-12-07 查看）
+
+官方关联账号 @magiai_hq 的帖子。18 秒动画风城市片段，以上传的原片作运动参考；先写总体要求，再给八个时间戳。
+
+<sub>Post from the official-linked @magiai_hq account. An 18 s anime city clip that uses an uploaded original video as the motion reference; an Overall Requirements block, then eight timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,406 字符）</summary>
+
+```text
+Overall Requirements
+Create an 18-second, 16:9, 1080p anime-style city video, using the uploaded original as the motion reference for the first half's screen assembly and turn-forward push.
+
+The corrected version's most important requirements: after the bloom transition, the camera must always remain at ground-level walking perspective, and the city must contain clearly visible people with feet on the ground.
+
+No camera rising into the sky, flying, aerial shots, or rooftop overviews; no floating people.
+
+Scene
+A lived-in modern Japanese city street. Warm golden late-afternoon sun, blue sky with white clouds; streetfront shops, cafe terraces, residential buildings, roadside trees, street lamps, benches, bicycle racks, curbs, and sidewalks.
+
+Refined anime hand-painted backgrounds with clean linework and color blocks, soft cel shading.
+
+The street holds a moderate number of adults walking, chatting, waiting to cross, plus a few slow-moving vehicles — full and orderly. No empty streets, no empty plazas.
+
+People
+Once the full streetscape appears, 2–3 adult pedestrians are clearly visible in near-to-mid shots, walking normally on the paved sidewalk, with about 6–10 more passersby active naturally to the sides and in the distance.
+
+Figures follow street perspective; the weight-bearing foot plants truly on the sidewalk or crosswalk surface with no gap between sole and ground, a stable contact shadow underfoot, and natural stepping, weight shifts, and body bounce.
+
+People may scatter naturally — not lined up in a row, no cloned figures, no foot-sliding or floating, no spawning mid-air or dropping from the sky.
+
+The people belong to the scene: some pedestrians are already visible in the earlier city screens; after the transition they still walk naturally in the same ground space.
+
+Timeline
+0–0.3s
+Pure black space.
+
+0.3–2s
+The trapezoid screens of the city sidewalk appear from near to far, keeping the reference's block-by-block assembly rhythm.
+
+2–4.7s
+Rectangular city screens appear one after another on both sides, showing shops, trees, curbs, and walking pedestrians. The camera pushes forward along the curve.
+
+4.7–6.9s
+The upper screens gradually enclose into an incomplete vault; black seams and grids visible.
+
+6.9–10s
+The camera keeps moving through the city-screen tunnel, keeping the original's slight turn but gradually returning to level view. The screens already hold a coherent ground-level streetscape with pedestrians — not an empty city.
+
+10–10.9s
+A soft white-gold bloom spreads along the screen borders, swallowing the black seams; the dividing frames begin to dissolve.
+
+10.9–11.8s
+As the bloom recedes, all grids, frames, tunnel shell, and the central black hole vanish completely; the screen floor seamlessly becomes a real continuous sidewalk, and the image opens into a complete, undivided city streetscape.
+
+Keep the same street, the same people, and the same light as before the transition. No hard cut.
+
+11.8–18s
+The camera sits on the sidewalk at an average adult eye height about 1.5 m above ground, dollying forward at walking pace over the flat pavement. Fixed rig height, level lens, stable horizon.
+
+The near pavement and crisp curb stay visible along the bottom; shops and pedestrians to both sides; extended streets and buildings in mid-to-far view.
+
+2–3 near-to-mid pedestrians fully in frame with feet clearly grounded; other passersby walking, chatting, waiting to cross at the sides. Normal parallax between foreground pedestrians and the street; people must not suddenly enlarge or float.
+
+Show the full streetscape for at least 6 seconds and end on a lively city at ground level — no fade to black.
+
+Final Scene Requirements
+"Complete scene" means an undivided, grid-free, continuous street space — not an aerial panorama looking down over the whole city.
+
+The ending absolutely must not rise up, pull to rooftop height, cross over roofs, or fly out to the river or mid-air. Always at sidewalk height.
+
+Feet-on-ground contact, stable contact shadows, and natural gait are the highest priority.
+
+Forbidden
+Forests, live-action photographic style, floating people, airborne feet, lost contact shadows, foot-sliding, limb deformation, empty uninhabited cities, huge empty lots, aerial cameras, rooftop overviews, camera rising or descending, residual black grid or tunnel after the bloom, overexposed white ending, subtitles, logos, watermarks.
+```
+
+</details>
+
+[单页 · Case page](./x-2125811634476306885.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811634476306885)
+
+### 5. [万米高空的自拍拍摄 · A selfie shoot at 40,000 feet](./x-2127813168533762239.md)
+
+`15s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @hubert_adjetey · 2 赞 · 0 收藏 · 294 浏览（2026-12-07 查看）
+
+太长，作者拆成 Part 1（参考图与前 3 秒）和 Part 2（机舱、姿势、风格）两条回复；这里按顺序拼接。开头先按图写规则，例如女主必须与 Image1 完全一致。
+
+<sub>Too long for one post, so the author split it into Part 1 (references and the first 3 seconds) and Part 2 (cabin, pose, style); the two replies are joined here in order. It opens with per-image rules, for example that the woman must exactly match Image1.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,109 字符）</summary>
+
+```text
+Part 1: references and the first 3 seconds
+
+Character and reference instructions:
+
+Image1: The woman hanging from the airplane must be an exact visual match to the woman in Image1. Preserve her facial features, face shape, hairstyle, hair colour, makeup, body proportions and overall appearance exactly. Do not reinterpret or redesign her appearance.
+Image1: The hanging woman's outfit must be an exact match to the clothing shown in Image1. Reproduce every garment, its silhouette, cut, fabric, colour, fit and details precisely. Do not add, remove or modify any clothing elements.
+Image2: The man sitting inside the airplane cabin must be an exact visual match to the man in Image2. Preserve his facial features, hairstyle, hair colour, facial hair and overall appearance.
+Image2: The seated man's outfit must be an exact match to the clothing shown in Image2. Preserve all clothing details, colours, textures and proportions.
+Image3: The object held by the woman hanging from the airplane must be an exact replica of the object shown in Image3. Preserve its shape, design, colours, materials, proportions and every visible detail. Do not substitute it with a generic shopping bag or redesign it.
+
+0 to 1s: Extreme close up, camera looking up at the glamorous woman from Image1. She screams in terror, mouth wide open, eyes squeezed shut, her hair whipping violently in the high altitude wind. One arm stretches up out of frame, and the object from Image3 is partially visible at the bottom of the frame.
+
+1 to 3s: The camera pulls back fast and smoothly. The woman from Image1 is hanging from the underside of a silver private jet's wing by one hand, high above a bright sea of white clouds under a clear blue sky. A jet engine sits just behind her. She holds the exact object from Image3 tightly with her other arm. She wears the exact outfit from Image1. All clothing details must remain identical to the reference, while the fabric moves naturally and dramatically in the wind. She keeps screaming, and her legs dangle beneath her
+
+Part 2: the cabin, the pose and the style
+
+3 to 4s: Hard cut inside the cabin. In a side profile, the man from Image2 sits by the oval window, casually scrolling his phone with a bored expression. He wears the exact outfit from Image2. Through the window behind him, the screaming woman from Image1 is visible hanging from the wing.
+
+4 to 5s: Cut to a close up of the seated man's face, framed by the airplane window. His eyes widen and his lips part in quiet disbelief. Without saying a word, he raises his phone in front of his face to take a picture.
+
+5 to 6s: Cut back outside to the woman hanging from the wing. The moment she notices the camera, she instantly switches from screaming to a confident high fashion model expression. She tilts her chin, gives a soft, knowing gaze, bends her knees elegantly to one side and points her heels. Her outfit from Image1 moves dramatically in the wind as she poses effortlessly, holding the exact object from Image3 like a luxury campaign prop.
+
+6 to 7s: Over the shoulder shot from inside the cabin, with the seated man's hands holding the phone up to the window in camera mode. The phone screen shows a perfectly framed shot of the woman from Image1 posing beneath the airplane wing above the clouds. The real scene outside the window is softly out of focus behind the phone.
+
+Visual style and direction: High fashion luxury commercial with a strong comedic contrast. Crisp, sunlit lighting, clean and saturated colours, realistic skin texture and premium editorial aesthetics. Handheld energy on the exterior shots, steady cinematic close ups inside the cabin, and a punchy rhythm with quick cuts.
+
+Strict consistency rules: Never mix the identities of the woman and the man. Image1 always belongs to the woman hanging from the airplane. Image2 always belongs to the man sitting inside the airplane. Image3 is exclusively the object held by the hanging woman. Do not invent alternative faces, hairstyles, outfits or accessories. Maintain exact visual consistency with all three reference images throughout the entire video
+```
+
+</details>
+
+[单页 · Case page](./x-2127813168533762239.md) · [原帖 · Source](https://x.com/hubert_adjetey/status/2127813168533762239)
+
+### 6. [用图片参考做产品片 · Product With Image References](./higgsfield-guide-04.md)
 
 `10s · 16:9 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -55,7 +442,7 @@ POSITIVE LOCKS: the same SOLARIO bottle, glass, liquid level, cap and label in e
 
 [单页 · Case page](./higgsfield-guide-04.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 2. [复刻运镜 + 上传音乐 · Copied Camera Move With Uploaded Music](./higgsfield-guide-06.md)
+### 7. [复刻运镜 + 上传音乐 · Copied Camera Move With Uploaded Music](./higgsfield-guide-06.md)
 
 `10s · 16:9 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -84,7 +471,7 @@ POSITIVE LOCKS: one continuous take; the path goes straight ahead without turnin
 
 [单页 · Case page](./higgsfield-guide-06.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 3. [用三张参考图拼出旅行 vlog · A travel vlog assembled from three references](./runware-reference-24.md)
+### 8. [用三张参考图拼出旅行 vlog · A travel vlog assembled from three references](./runware-reference-24.md)
 
 `10s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -103,7 +490,7 @@ The woman in Image 1 wears the backpack in Image 2 and walks through the night m
 
 [单页 · Case page](./runware-reference-24.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/reference-images)
 
-### 4. [沿用视频里的动作，换人换地点 · The routine from the video, a new person, a new place](./runware-video-36.md)
+### 9. [沿用视频里的动作，换人换地点 · The routine from the video, a new person, a new place](./runware-video-36.md)
 
 `6s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -122,7 +509,7 @@ Take the routine, its timing and the full-body framing from Video 1. The person 
 
 [单页 · Case page](./runware-video-36.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/video-and-audio-references)
 
-### 5. [用人物参考保持主持人一致 · Consistent Presenter From Person References](./higgsfield-guide-05.md)
+### 10. [用人物参考保持主持人一致 · Consistent Presenter From Person References](./higgsfield-guide-05.md)
 
 `10s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -156,7 +543,7 @@ POSITIVE LOCKS: the same face, hair, makeup and outfit as in the references for 
 
 [单页 · Case page](./higgsfield-guide-05.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 6. [参考视频复刻运镜：香水商业摄影（15s 竖屏） · Clone a reference video's camera move: perfume commercial (15s vertical)](./woshipm-perfume-camera-move-clone.md)
+### 11. [参考视频复刻运镜：香水商业摄影（15s 竖屏） · Clone a reference video's camera move: perfume commercial (15s vertical)](./woshipm-perfume-camera-move-clone.md)
 
 `15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 

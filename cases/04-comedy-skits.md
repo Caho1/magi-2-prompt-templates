@@ -6,26 +6,135 @@
 
 Physical comedy, sketches and multi-location gag sequences.
 
-> **7** 条案例（5 条有预览）· **0** 套起始模板 · 7 cases (5 with preview), 0 starter templates.  
+> **13** 条案例（11 条有预览）· **0** 套起始模板 · 13 cases (11 with preview), 0 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
 
 <table>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126127498358649073.md"><img src="../previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="../cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126304231179309362.md"><img src="../previews/x-2126304231179309362.webp" width="260" alt="里斯本老电车上的猫"></a><br><a href="../cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125909905882415605.md"><img src="../previews/x-2125909905882415605.webp" width="260" alt="三兄弟遇上醉拳师父"></a><br><a href="../cases/x-2125909905882415605.md"><b>三兄弟遇上醉拳师父</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125945816229859418.md"><img src="../previews/x-2125945816229859418.webp" width="260" alt="伦敦的一天"></a><br><a href="../cases/x-2125945816229859418.md"><b>伦敦的一天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125945816229859418.md"><img src="../previews/x-2125945816229859418.webp" width="260" alt="伦敦的一天"></a><br><a href="../cases/x-2125945816229859418.md"><b>伦敦的一天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125929153639936164.md"><img src="../previews/x-2125929153639936164.webp" width="260" alt="集市里的求婚"></a><br><a href="../cases/x-2125929153639936164.md"><b>集市里的求婚</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125863211102802157.md"><img src="../previews/x-2125863211102802157.webp" width="260" alt="从卧室一路赶到出租车"></a><br><a href="../cases/x-2125863211102802157.md"><b>从卧室一路赶到出租车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125873134322733507.md"><img src="../previews/x-2125873134322733507.webp" width="260" alt="执法记录仪视角的例行盘查"></a><br><a href="../cases/x-2125873134322733507.md"><b>执法记录仪视角的例行盘查</b></a><br><sub>12s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128088641042043112.md"><img src="../previews/x-2128088641042043112.webp" width="260" alt="第三人称开放世界犯罪游戏喜剧短片"></a><br><a href="../cases/x-2128088641042043112.md"><b>第三人称开放世界犯罪游戏喜剧短片</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126931669081112858.md"><img src="../previews/x-2126931669081112858.webp" width="260" alt="伦敦集市里的冷面喜剧"></a><br><a href="../cases/x-2126931669081112858.md"><b>伦敦集市里的冷面喜剧</b></a><br><sub>5s · 4:3 · 参考驱动 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127559539738415615.md"><img src="../previews/x-2127559539738415615.webp" width="82" height="146" alt="洗衣店里的染色误会变成晚餐邀约"></a><br><a href="../cases/x-2127559539738415615.md"><b>洗衣店里的染色误会变成晚餐邀约</b></a><br><sub>30s · 9:16 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2129523749208621212.md"><img src="../previews/x-2129523749208621212.webp" width="82" height="146" alt="卧室惊吓与好笑的结尾"></a><br><a href="../cases/x-2129523749208621212.md"><b>卧室惊吓与好笑的结尾</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [里斯本老电车上的猫 · A cat on a vintage Lisbon tram](./x-2126304231179309362.md)
+### 1. [婚宴大厅里的飞镖与箭一镜到底 · Dart and arrow trend at a wedding banquet](./x-2126127498358649073.md)
+
+`30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @VeraVCreates · 171 赞 · 30 收藏 · 65,472 浏览（2026-12-07 查看）
+
+先写 SCENE CONTEXT，再用 12 个时间戳写一条穿过婚宴大厅的 30 秒一镜到底追逐，带参考图和声音。
+
+<sub>SCENE CONTEXT first, then one continuous 30 s chase shot through a banquet hall with 12 timestamps, reference images and sound.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（9,838 字符）</summary>
+
+```text
+SCENE CONTEXT
+One continuous 30-second chase shot through a wedding banquet hall at , running from the head table, down the 2.5-meter aisle between the round tables, past the stage, to the dessert table at the far end where a bullseye cake stands 1.15 meters off the floor. The bride in @Image1 stands at the aisle mouth. The flight line runs along the aisle's center axis at 1.15 meters.
+
+ACTIVE REFERENCES
+@Image1 (thrower) = The bride — face, hair and build 100% match the reference. She wears an ivory silk gown; the gown replaces the outfit in the reference. Reference pose, background and lighting are not inherited.
+
+LOCATION MAP
+Foreground: dark parquet dance floor with an ivory aisle runner.
+Midground: eight round tables per side in ivory linen with gold chargers, wine-red napkins and tall floral centrepieces; a champagne tower on the left; crystal chandeliers hanging at 4 meters.
+Background: the stage with a red-and-ivory floral arch, the dessert table with the bullseye cake, and 300 guests falling away into warm bokeh.
+The camera runs on the aisle's center axis at 1.15 meters. Chandeliers at 2800K, stage wash at 3200K, a 5600K rim from the hall's rear windows for separation.
+
+FIRST FRAME / BLOCKING
+A stable shot from behind and just over the left shoulder of @Image1 standing at the aisle mouth, her veil and the back of her head filling the left third of the frame. Her right hand is raised beside her head with a small silver dart between two fingers, tip pointing down the aisle. Ahead on the right, a waiter in a black waistcoat walks away from camera with a tray. A flower girl is already running across the aisle 20 meters ahead. 300 guests are already moving, toasting and turning in their seats from frame one.
+
+FORMAT MODE
+One continuous shot, the camera does not cut on its own. Real-time speed throughout.
+
+OPTICS
+Rectilinear lens. FOV per segment, no drift mid-segment: 0–3s at 47°, 3–30s at 63°. The dart stays in sharp focus; background focus pulls to the next target as the dart nears it. Natural motion blur.
+
+CAMERA
+At the release the camera swings forward past her hand and settles 45 centimeters behind the dart's tail and 10 centimeters above its line, matching its speed within 5%. The dart is a 12-centimeter silver dart with a star-shaped cross at the tail; it sits in the lower center of the frame, pointing away from the lens, filling about one fifth of the frame width. The camera travels a straight line with the dart, carrying a 1-centimeter handheld tremor, with no banking and no sideways drift. It passes between the tables on the same line the dart passes. Everything ahead of the dart stays in clear view above it.
+
+ACTION
+0–3s — She winds her right arm back 40 centimeters and snaps her wrist forward; the dart leaves her fingers with a metallic tsk. Her veil lifts in the pressure wave. The camera pushes past her hand and locks in behind the dart. The dart accelerates from 0 to 70 km/h, then eases to 25 km/h.
+END STATE: the dart is 4 meters up the aisle at chest height; the veil is still rising; the waiter's shoulder is starting to turn.
+
+3–6s — A champagne tower stands on the left at 1.15 meters, its coupes filled. At 5s the dart takes the top glass; champagne bursts in a gold ribbon across the lens. The waiter 40 centimeters to the left freezes with his mouth open and his tray still level.
+END STATE: gold spray hangs across the lens; the top coupe tips over; the waiter's tray stays level.
+
+6–9s — A bridesmaid tosses the bouquet above the aisle; it spins and lands on the line at 1.15 meters. At 8s the dart passes through the bouquet's center; rose petals explode outward and tumble past the lens as streamers. The bridesmaids freeze mid-pose, eyes first, then mouths, then shoulders.
+END STATE: petals fall in a slow spiral; six bridesmaids hold a frozen pose with open mouths.
+
+9–12s — A flower boy of nine in a tiny waistcoat holds a party confetti popper straight up at 1.15 meters. The dart passes 25 centimeters from his cheek and fires the cartridge at 11s; paper confetti bursts past the lens. His eyes go from half to full over six frames, then he bursts into delighted laughter and jumps once.
+END STATE: confetti falls past his shoulders; his mouth is wide open in laughter.
+
+12–15s — A dessert cart rolls across the aisle left to right at 15 km/h, side-on to the dart, carrying a stacked tower of ring donuts. The dart flies straight through the center hole of the donut at 1.15 meters and out the far side, passing 30 centimeters from the server's chest. He throws both arms up in a frozen whoa pose while the cart keeps rolling.
+END STATE: one donut spins on its ring; the server's elbows are pinned at his ears; the cart rolls on.
+
+15–18s — At the head table an older couple is being teased into a kiss, a red heart balloon on a ribbon between them at 1.15 meters. The dart passes 30 centimeters from the woman's face and pops the balloon at 17s; the shredded rubber curls and drops. They freeze an inch apart, then jump back laughing with their hands over their mouths.
+END STATE: curled red shreds drop between two laughing faces held an inch apart.
+
+18–21s — A guest along the aisle raises a champagne flute in a toast wave. The dart passes 25 centimeters from his face and punches through the flute at 20s; champagne sprays in a slow arc past the lens. The guests beside him raise their glasses in sequence, a ripple that follows the camera down the line.
+END STATE: champagne hangs in an arc; the broken flute swings; a wave of raised glasses runs down the aisle.
+
+21–24s — The picture ramps to half speed at 21s and returns to full speed at 23.5s. Two groomsmen are mid-high-five across the aisle, palms about 10 centimeters apart on the line. The dart threads the gap with 5 centimeters of clearance on each side. Both turn their heads in sync and their eyes follow the dart past them.
+END STATE: two open palms still hang apart on the line; both faces are turned after the dart.
+
+24–27s — The flower girl stands in the aisle holding a circular floral hoop upright, its open centre on the line at 1.15 meters. The dart passes through the hoop's centre at 26s without touching the flowers; the hoop shivers and loose petals let go.
+END STATE: the hoop still stands upright with its centre exactly on the line.
+
+27–30s — A bullseye cake stands on the dessert table 15 meters ahead, black and white rings on ivory fondant with a red center. The hall sound drops away. The dart accelerates to 30 km/h. At 28s it sinks into the red fondant center. The camera brakes hard and stops 45 centimeters behind the tail. The cake shudders, the bride-and-groom topper sways and stays standing. One heartbeat of near-silence, then the whole hall erupts and glasses go up.
+END STATE: the camera is locked 45 centimeters behind a dart standing in the red center of the cake; the topper is upright; nobody in frame is harmed.
+
+PERFORMANCE
+Faces carry real skin texture, visible pores, living eyes and catch-lights from the chandeliers. Every person the dart passes reacts in order: eyes widen first, then the mouth, then the shoulders pull back. The flower boy's reaction turns from shock into laughter.
+
+PHYSICS
+Petals and confetti tumble with air drag. Champagne sprays forward in the dart's direction, breaks into droplets and catches the light. The donut spins on its ring. The balloon rubber stretches taut then curls into shreds. The fondant takes the dart and the cake settles. The hoop shivers on its stems.
+
+LIGHTING
+Warm crystal chandeliers at 2800K from overhead as key, a 3200K stage wash raking from the left, a cool 5600K rim from the rear windows separating the silhouettes; candle flames on every table as a third, flickering source. Haze at 30% density visible 20 meters down the aisle.
+
+COLOR GRADE
+Rich and controlled at about 40% saturation. Deep wine-red shadows, ivory mid-tones, gold highlights. Saturated accents punch out: the red heart balloon, the gold champagne, the wine-red napkins, the red bullseye center. Lifted blacks near 4%, soft highlight roll-off, fine natural grain.
+
+WARDROBE
+Ivory silk gown on the bride with matte tulle veil. Groomsmen in navy suits with wine-red ties, bridesmaids in wine-red satin, staff in black waistcoats. Fabrics are matte and natural; satin catches the chandeliers.
+
+AUDIO
+No music of any kind — no band, no DJ track, no strings. <silk flick and a rising whoosh at the release; the room tone of 300 guests talking and laughing; glass ring and champagne splash; petal rustle; confetti pop; cart wheels on parquet; balloon pop; champagne splash; hoop stems rustle; a soft fondant thud and one china clink at 28s>. From 27s the hall drops to near-silence with only the air over the dart, then the room erupts into cheers, applause and a single champagne cork.
+
+STYLE
+Photoreal cinematic commercial film look, shallow depth of field, fine grain, natural motion blur, true-to-life skin, satin and fondant texture.
+
+OUTPUT SETTINGS
+ vertical, 24 fps, 30 seconds, one take, real-time speed throughout.
+
+POSITIVE LOCKS
+The dart flies one dead-straight line along the aisle's center axis at a constant 1.15 meters from the release to the cake. The camera stays 45 centimeters behind the dart's tail the whole time and the dart stays in the lower center of frame at about one fifth of the frame width. The dessert cart crosses side-on and the dart passes straight through the donut's centre hole. The dart passes every person with 20 to 40 centimeters of clearance and every person stays unharmed and visibly shocked or delighted. The floral hoop is passed through without contact. The thrower is the bride and her face and hair match @Image1 exactly. The champagne tower, the confetti popper, the dessert cart and the cake stay identical throughout. One continuous take, the camera cuts on its own never.
+```
+
+</details>
+
+[单页 · Case page](./x-2126127498358649073.md) · [原帖 · Source](https://x.com/VeraVCreates/status/2126127498358649073)
+
+### 2. [里斯本老电车上的猫 · A cat on a vintage Lisbon tram](./x-2126304231179309362.md)
 
 `时长未写 · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @doctorwasif · 274 赞 · 15 收藏 · 71,357 浏览（2026-12-07 查看）
 
@@ -54,7 +163,7 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 
 [单页 · Case page](./x-2126304231179309362.md) · [原帖 · Source](https://x.com/doctorwasif/status/2126304231179309362)
 
-### 2. [三兄弟遇上醉拳师父 · Three brothers meet a drunken master](./x-2125909905882415605.md)
+### 3. [三兄弟遇上醉拳师父 · Three brothers meet a drunken master](./x-2125909905882415605.md)
 
 `30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 172 赞 · 121 收藏 · 25,334 浏览（2026-12-07 查看）
 
@@ -261,7 +370,7 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 [单页 · Case page](./x-2125909905882415605.md) · [原帖 · Source](https://x.com/abulu8/status/2125909905882415605)
 
-### 3. [伦敦的一天 · A day in London](./x-2125945816229859418.md)
+### 4. [伦敦的一天 · A day in London](./x-2125945816229859418.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 137 赞 · 57 收藏 · 28,664 浏览（2026-12-07 查看）
 
@@ -284,7 +393,226 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 
 [单页 · Case page](./x-2125945816229859418.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125945816229859418)
 
-### 4. [从卧室一路赶到出租车 · In a hurry from bedroom to taxi](./x-2125863211102802157.md)
+### 5. [集市里的求婚 · A marriage proposal at the market](./x-2125929153639936164.md)
+
+`时长未写 · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 127 赞 · 57 收藏 · 12,032 浏览（2026-12-07 查看）
+
+沿用上一条港式武侠案例的 70 年代全局画质块，用在集市喜剧上；七个时间戳。
+
+<sub>The same 1970s Hong Kong global look block as the kung-fu case, applied to a market comedy; seven timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,156 字符）</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影中的生活喜剧段落质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与边缘暗角。
+
+那个年代的外景拍法：明亮的清晨阳光，饱满的暖黄色调，人物脸上有油彩妆感与清晰的轮廓光。摄影棚搭建的古镇街市布景，色彩鲜亮热闹。
+
+全片没有任何打斗、没有兵器出鞘、没有特效。
+
+声音：轻快俏皮的笛子与锣鼓配乐，市集里此起彼伏的吆喝声与讨价还价声（听不清具体内容）、鸡鸭叫声、扁担吱呀声、车轮声。对白是那个年代的国语配音质感，清晰、略带回响。
+
+【韩子墨·书生剑客】
+
+成年东亚男性，约二十六岁，身高 5 英尺 10 寸，身形修长匀称，比例正常的成年男性体型。黑色头发在头顶束成发髻，用一根青色发带系住；一双认真的眼睛，眉毛一急就皱起来，脸上有那个年代的油彩妆感。身穿浅青色长衫，腰系白色腰带，黑色布鞋。手里提着一只空的竹编菜篮。
+
+他稳重、老实、心急。他已经求过亲，她也答应了，现在他只想快点把日子定下来。被她逗的时候，他会皱眉、撇嘴、耳朵发红。
+
+【柳莺莺·俏姑娘】
+
+成年东亚女性，约二十二岁，身高 5 英尺 3 寸，身形娇小轻快，比例正常的成年女性体型。黑色长发编成一条长辫垂在肩前，辫梢系着一条红头绳，额前留着齐眉的刘海；一双灵动的大眼睛，笑起来两个酒窝，脸上有那个年代的油彩妆感与淡淡的胭脂。身穿桃红色的碎花短袄，配一条靛蓝色长裤，腰系一条白色围裙，黑色布鞋。
+
+她心里比谁都想嫁他，但她就是喜欢看他着急。她逗他的时候总是在挑菜——眼睛盯着菜，嘴角却在偷笑，时不时用眼角瞟他一眼。
+
+【体型比例·必须严格遵守】
+
+韩子墨 5 英尺 10 寸，柳莺莺 5 英尺 3 寸。两人并肩走时，她的头顶到他的肩膀。全程严格保持。
+
+【人体完整性·防变形·必须严格遵守】
+
+韩子墨与柳莺莺每人始终是两条手臂、两条腿、一个头，每只手五根手指。两人的面孔在任何角度下都保持稳定，五官不得拉伸、融化或互换。
+
+所有蔬菜保持原本的形状与颜色，不得变形、融化、变成别的东西。菜篮里的菜只会越来越多，不会凭空消失。
+
+【场景：清晨的古镇菜市】
+
+一条热闹的古镇街市，清晨。
+
+青石板路两旁挤满了菜摊：竹筐里堆着翠绿的白菜、红艳艳的番茄、白胖的萝卜、一串串红辣椒、一捆捆青葱、紫亮的茄子、金黄的玉米。头顶撑着一顶顶灰白色的布棚，棚下挂着成串的干辣椒与大蒜。
+
+一个卖鸡鸭的摊子上，几只鸡在竹笼里咕咕叫。一个卖豆腐的担子冒着热气。路边有一辆装满南瓜的木板车。
+
+街两侧是白墙黑瓦的店铺，招牌旗子在晨风中飘。阳光从街口斜射进来，穿过布棚的缝隙，在石板路上投下一道道明暗交错的光斑。
+
+【市集里的人·背景层·必须严格遵守】
+
+街市里有来来往往的赶集百姓与守着摊子的菜贩，他们是热闹的背景：挑着担子走过的、提着篮子讨价还价的、坐在小凳上剥豆子的。
+
+他们始终在背景与中景，比两名主角更远、更小，绝不进入两人的近景，绝不挡住两人的脸，不给单独的特写，不说可听清的台词。菜贩始终站在自己的摊子后面。
+
+只有一个例外：26 秒番茄滚落时，旁边番茄摊的胖大婶会出现在中景，捂着嘴笑。
+
+所有背景人物的面孔与身体同样保持稳定，不得变形、融合、复制。
+
+【刚性空间锚点】青石板街的走向、两侧菜摊的排列、装满南瓜的木板车、街口的阳光方向，全片绝不漂移。
+
+【对白规则·必须严格遵守】
+
+本片共有九句台词，全部在下方时间码中以「」标出。只有「」内的中文是被说出来的。其余所有文字——动作描述、表情描述、运镜说明——全部是画面说明，绝对不得念出、不得配音、不得作为旁白。
+
+全片主角台词不得超过九句。背景人群只有听不清的嘈杂声，不得出现清晰的台词。不得出现旁白、内心独白。
+
+韩子墨为年轻男声，认真、心急、越说越委屈。柳莺莺为年轻女声，清脆、俏皮、漫不经心，最后一句压低了声音，又软又甜。唇形自然同步。
+
+【运镜·七十年代生活段落语法】
+
+以两人并肩行走时的横移跟拍为主，镜头始终与他们同速，保持两人在画面中央；两人之间的过肩正反打；每一次她拿起一样菜时，一次快速的变焦推近到那样菜。镜头稳定，绝不晃动。
+
+【表演的铁律】
+
+两人一直在走、在挑菜、在把菜往篮子里放。每一句台词之前与之后都有一个具体的动作。不得出现两个人站着不动念台词的画面。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—4.0 秒｜赶集】
+
+缓慢横移的广角：清晨热闹的街市，阳光穿过布棚洒在青石板上，菜摊上的蔬菜颜色鲜亮，赶集的人来来往往，鸡在笼子里咕咕叫。
+
+镜头穿过人群，找到并肩走着的两人：柳莺莺走在前面半步，一边走一边东张西望地看菜；韩子墨跟在旁边，提着空菜篮，眼睛一直看着她。
+
+韩子墨清了清嗓子，凑近她一点。
+
+韩子墨：「莺莺，我们早点成亲吧。」
+
+运镜：横移跟拍，与两人同速，他开口时稳定在两人的中景。
+
+【4.0—8.0 秒｜挑白菜】
+
+柳莺莺在一个菜摊前停下，拿起一棵大白菜，翻来覆去地看，捏捏菜帮子，又凑近闻了闻。
+
+运镜：快速变焦推近白菜，再拉回。
+
+柳莺莺：「急什么？我还没挑好呢。」
+
+她眼睛盯着白菜，嘴角却偷偷往上翘，用眼角瞟了他一眼。说完，她把白菜往他的菜篮里一放。
+
+反打近景：韩子墨低头看看篮子里的白菜，又抬头看她，眉头皱了起来——他不确定她说的是白菜还是他。
+
+【8.0—12.0 秒｜考虑考虑】
+
+两人继续往前走。韩子墨快走两步追上她，跟她并肩。
+
+韩子墨：「你都已经答应我了。」
+
+柳莺莺走到番茄摊前，拿起一个红番茄对着阳光照了照，又放下，换了一个更红的。
+
+柳莺莺：「我答应的是，考虑考虑。」
+
+她把番茄放进他的篮子，自己背着手往前走了，辫梢的红头绳一甩一甩。
+
+反打近景：韩子墨站在原地张着嘴，愣了一秒，赶紧提着篮子追上去。
+
+【12.0—16.5 秒｜初八】
+
+横移跟拍，两人走过挂满干辣椒的布棚下。
+
+韩子墨从袖子里掏出一张折好的红纸，展开给她看，上面写着一个日子。他指着那个日子，满脸认真。
+
+韩子墨：「我算过了，下个月初八，是好日子。」
+
+柳莺莺看都没看那张红纸，从旁边摊子上抓起一根又白又胖的大萝卜，举到他面前晃了晃。
+
+运镜：快速变焦推近萝卜，再拉回到她一本正经的脸。
+
+柳莺莺：「下个月初八，我要来买萝卜。」
+
+她把萝卜塞进他的篮子里。篮子已经满了一半，沉甸甸地往下坠。
+
+【16.5—21.0 秒｜他生气了】
+
+韩子墨停住了脚步。
+
+他把红纸攥回手里，嘴唇抿成一条线，耳朵根红了。他低头看看那一篮子菜，又看看她，眉头紧锁，把脸扭到一边，像个赌气的孩子。
+
+韩子墨：「那你就跟萝卜过日子吧。」
+
+他把菜篮往她手里一塞，转身就要往回走。
+
+运镜：近景跟着他转身，他的背影在热闹的人群前显得有点委屈。
+
+柳莺莺抱着沉甸甸的菜篮，看着他的背影，愣了一下——然后忍不住"噗"地笑出声来，两个酒窝都露了出来。
+
+【21.0—26.0 秒｜几个孩子】
+
+柳莺莺把菜篮往旁边的南瓜车上一搁，小跑两步追上他，一把挽住他的胳膊，把他拉住。
+
+他别着脸不看她。她踮起脚，凑到他的耳边，声音压得很低、很软，眼睛亮晶晶地看着他的侧脸。
+
+柳莺莺：「那你说……想要几个孩子？」
+
+运镜：缓慢推近两人的侧脸，她贴着他耳边说话，他的耳朵在阳光里红透了。
+
+韩子墨整个人僵住了。他慢慢转过头来看着她，眼睛越睁越大，嘴巴半张着，脸从耳根一路红到脖子。他的嘴角一点一点地咧开，抬起一只手，手指张开又合上，好像在数数。
+
+韩子墨：「三……不，五个！」
+
+【26.0—30.0 秒｜回家】
+
+柳莺莺笑得弯下了腰，两个酒窝深深的。她直起身，拉起他的手。
+
+柳莺莺：「那还不快回家准备彩礼！」
+
+她拉着他就往街口跑。韩子墨被拉得一个踉跄，回头一把抓起南瓜车上的菜篮——篮子一歪，几个红番茄骨碌碌滚了出来，滚过青石板路，一路滚到番茄摊前。番茄摊后面的胖大婶捂着嘴笑。
+
+两人手拉着手，在热闹的街市里一路小跑，韩子墨一只手被她拉着，另一只手抱着菜篮，篮子里的白菜叶子一颠一颠；柳莺莺的长辫子在身后甩着，红头绳在阳光里一闪一闪。
+
+最后一帧：阳光洒满的街市，两人手拉着手跑向明亮的街口，背影越来越小，身后是滚了一地的红番茄、笑着的胖大婶与热闹的人群。运镜：横移跟拍随两人奔跑，随后缓慢升起拉远，把整条街市与两人的背影一同纳入画面，画面在运动中自然收束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片生活段落质感。
+
+韩子墨始终是浅青长衫白腰带青发带；柳莺莺始终是桃红碎花短袄靛蓝长裤白围裙、单辫红头绳。
+
+全片共九句主角台词，绝不增减。柳莺莺每一次逗他时，她的眼睛或嘴角必须泄露她在笑。
+
+菜篮里的菜依次增加：白菜、番茄、萝卜，只增不减，直到 26 秒几个番茄滚出。
+
+两名主角的面孔与肢体全程结构稳定，绝不变形。背景人群始终在远处，绝不进入两人的近景。
+
+【负面提示词】
+
+主角台词超过九句，背景人物说出清晰台词，旁白，内心独白，念出动作描述文字，念出运镜说明，字幕，人名字幕，Logo，水印，英文对白；
+
+柳莺莺真的冷淡，柳莺莺真的拒绝，柳莺莺逗他时面无表情，柳莺莺生气，韩子墨发怒吼叫，争吵，悲伤，哭泣；
+
+两人站着不动念台词，表情僵硬，蜡像脸，空洞的凝视；
+
+面部变形，五官错位，换脸，肢体变形，多手，多指，身体融合，手臂穿过身体；
+
+背景人物进入近景，背景人物挡住主角的脸，背景人物特写，背景人物面部变形，背景人物融合，背景人物复制，人群拥挤遮挡主角，菜贩离开摊子，路人加入对话；
+
+蔬菜变形，蔬菜变色，蔬菜变成别的东西，菜篮里的菜凭空消失，菜篮消失；
+
+打斗，兵器，亲吻，过度亲密；
+
+体型差消失，柳莺莺比韩子墨高；
+
+夜景，雨天，冬天，现代市场，超市，现代建筑，街市消失，光照突变；
+
+能量光效，数字特效，CGI 质感，现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，快速剪辑，定格帧，结尾静止，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+```
+
+</details>
+
+[单页 · Case page](./x-2125929153639936164.md) · [原帖 · Source](https://x.com/abulu8/status/2125929153639936164)
+
+### 6. [从卧室一路赶到出租车 · In a hurry from bedroom to taxi](./x-2125863211102802157.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 105 赞 · 27 收藏 · 34,818 浏览（2026-12-07 查看）
 
@@ -341,7 +669,7 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 [单页 · Case page](./x-2125863211102802157.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125863211102802157)
 
-### 5. [执法记录仪视角的例行盘查 · A routine stop through a body camera](./x-2125873134322733507.md)
+### 7. [执法记录仪视角的例行盘查 · A routine stop through a body camera](./x-2125873134322733507.md)
 
 `12s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @weiinberg · 60 赞 · 4 收藏 · 3,607 浏览（2026-12-07 查看）
 
@@ -360,7 +688,365 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 [单页 · Case page](./x-2125873134322733507.md) · [原帖 · Source](https://x.com/weiinberg/status/2125873134322733507)
 
-### 6. [便利店喜剧（官方指南，15 秒） · Convenience-store comedy (official guide, 15s)](./sandai-guide-convenience-store.md)
+### 8. [第三人称开放世界犯罪游戏喜剧短片 · Third-person open-world crime game comedy short](./x-2128088641042043112.md)
+
+`时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @auqibhabib · 58 赞 · 1 收藏 · 2,279 浏览（2026-12-07 查看）
+
+整个画面是虚构的第三人称开放世界游戏录屏；15 个时间戳、16 句引号台词。
+
+<sub>The full frame is fictional third-person open-world game footage; 15 timestamps and 16 quoted lines of dialogue.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,832 字符）</summary>
+
+```text
+Photorealistic comedy short, 16:9. The full frame shows third-person open-world video game footage of a fictional sun-soaked coastal crime city at golden hour ("Neon Coast"), with high-end realistic game graphics, pastel art-deco buildings, hot-pink and cyan neon, palm-lined boulevards, glossy wet asphalt, natural game camera motion and a clean generic HUD (a small circular minimap and a health bar, no readable text). No real game names, logos, brands, plates or music. A small rounded-corner facecam window sits in the bottom-right corner, about 22% of the screen width, fixed in size and position for the whole video. > > GAME CHARACTER LOCK: the in-game crook is a lanky man in a mustard tracksuit, gold chain, mirrored sunglasses and a bright pink flamingo pool float worn like a belt. He drives a tiny cream three-wheeler delivery van with a giant cartoonish hot dog sculpture bolted to the roof. He stays identical in every game shot. Police are generic patrol cars with no insignia text. > > STREAMER LOCK (facecam): Mika is a moody woman in her early 20s with a blunt dark bob and heavy bangs, smudged black eyeliner, silver hoop earring, a black over-ear gaming headset with a boom mic and an oversized charcoal hoodie. She sits in a dim room with purple LED strips, a glowing monitor on her face and a stuffed black cat on the shelf behind her. Same face, hair, headset and hoodie in every facecam moment. The facecam is a static medium close-up with a slight webcam look. Her mood is flat, unimpressed, sarcastic. > > AUDIO: game sound (engine, horns, sirens, crashes) under Mika's dry English deadpan reactions, plus an original upbeat synth-trap score that cuts to silence for the final beat. No gore, no blood, no guns fired at anyone. No text overlay. No watermark. > > [0-2s] Game: hard cut, the crook's tiny van fishtails onto a palm-lined boulevard, hot dog sculpture wobbling on the roof, neon streaking past. Facecam: Mika slumps in her chair, chin on her fist, deadpan: "Great. Stealing a hot dog. My life's work." > [2-4s] Game: two patrol cars swing in behind him, sirens blazing. Facecam: she doesn't move: "Oh no. Police. How unexpected." > [4-6s] Game: he swerves through a beach market and the van's roof hot dog clips a fruit stand, sending oranges flying. Facecam: one eyebrow lifts: "Subtle." > [6-8s] Game: he slams through a row of beach umbrellas, one snagging on the van roof and spinning like a helicopter blade. Facecam: she leans in slightly: "Okay, that's kind of cool." > [8-10s] Game: a flock of seagulls bursts up around the van and he panics, the van drifting sideways. Facecam: she flatly reads the chat: "Chat says seagulls are the real boss. I agree." > [10-12s] Game: he cuts through a wedding on the boardwalk, guests diving aside, the bride's bouquet landing on the hot dog. Facecam: she rolls her eyes: "Every game has a wedding. Every wedding has a problem." > [12-14s] Game: a third patrol car appears ahead and he U-turns on two wheels, the flamingo float flapping off his belt. Facecam: she looks away from the screen at nothing, sighs: "I'm so tired." > [14-16s] Game: wide shot, a long drawbridge ahead starts rising and he floors it. Facecam: she sits up, eyes narrowing: "No. No, you're not going to..." > [16-18s] Game: the van launches off the raised bridge, the flamingo float inflating in mid-air like a parachute. Facecam: her mouth falls open: "WHAT?!" > [18-20s] Game: slow floating shot over the bay, hot dog sculpture silhouetted against the sunset, the van drifting like a balloon. Facecam: she covers her mouth, trying not to laugh: "That is so dumb." > [20-22s] Game: the van drops, landing hard on the far side, tires bouncing, and the patrol cars pile up behind the open bridge. Facecam: she shoots both hands in the air: "Yes!" then freezes, embarrassed, and quickly drops them. > [22-24s] Game: he parks on the pier, hops out and bows to the camera with the flamingo float. Facecam: she hides her smile behind her hoodie sleeve: "I'm not impressed. Stop clapping." > [24-26s] Game: a pelican swoops down and snatches the hot dog sculpture off the roof, flying off with it. Facecam: she stares, then bursts into real laughter, slapping the desk: "No way. The pelican!" > [26-28s] Game: the crook stands stunned on the pier, arms out. Facecam: still laughing, wiping her eye with her sleeve: "Okay, fine. That was good." > [28-30s] Game: freeze on the crook's mirrored sunglasses reflecting the sunset. Facecam: her laugh stops and she snaps back to deadpan, looks into the lens: "Don't tell anyone I laughed." The stuffed cat tips off the shelf. Cut to black. > > Camera: game shots use a third-person chase cam, low-angle ride-alongs, wide drone-style bay shots and quick whip-pans, all with natural game camera motion. The facecam never moves or resizes.
+```
+
+</details>
+
+[单页 · Case page](./x-2128088641042043112.md) · [原帖 · Source](https://x.com/auqibhabib/status/2128088641042043112)
+
+### 9. [伦敦集市里的冷面喜剧 · Deadpan comedy in a busy London market](./x-2126931669081112858.md)
+
+`5s · 4:3 · 参考驱动 · 英文提示词` · 社区 · X · @meng_dagg695 · 51 赞 · 10 收藏 · 2,145 浏览（2026-12-07 查看）
+
+4:3、5 秒一镜到底，用 [HERO] 占位符指代参考角色；时间戳很密，带声音。
+
+<sub>4:3, 5 s, one continuous take with a [HERO] placeholder for the reference character; very dense timestamps and sound.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（9,204 字符）</summary>
+
+```text
+SCENE: Photoreal deadpan comedy in a busy London market, 4:3, 5 seconds, one continuous take. [HERO] walks through the aisle, casually nudging a banana peel into [PORTER]'s path with the tip of his closed umbrella. The porter slips and falls harmlessly onto his backside, knocking over wooden apple crates. Apples bounce and roll across the stone floor.
+HERO REFERENCE: @[Image 1] is [HERO]. Preserve his exact face, dark messy curls, stubble, thin moustache, heavy-lidded eyes, long open black coat, white shirt, thin black tie, black cuffed trousers and brown Chelsea boots. Closed black umbrella with wooden crook in LEFT hand; white coffee cup with black lid in RIGHT. Never copy the reference sheet background or layout.
+ACTION & PERFORMANCE: 0–1s: walking frame-RIGHT to frame-LEFT, casually nudges peel with umbrella tip. 1–2s: continues walking and exits frame-LEFT. 2–3s: [PORTER] slips and lands on his backside, unhurt. 3–5s: wooden crates fall and apples spill, bounce and roll naturally. [HERO] never looks back, never reacts, never changes expression. Pure bored indifference, no smirk.
+CAMERA: Low camera, 30 cm above the stone floor, fixed in the middle of the aisle, looking down the market. One continuous take, no cuts, real-time speed, no slow motion.
+ENVIRONMENT: Busy market with stalls, shoppers and vendors independently moving, breathing and blinking. Light breeze lifts [HERO]'s curls and coat hem. Nobody else reacts.
+PHYSICS: Slippery peel, realistic fall. Wooden crates weighing approximately 10 kg fall and crack against the stones without breaking apart; apples have realistic weight and bounce. Umbrella stays closed; coffee never spills.
+LIGHT & STYLE: Soft diffuse daylight through glass roof, warm stall lighting, muted greens, greys and wood, red apples as visual accents. Photoreal London footage, natural film grain, authentic skin texture, no beauty smoothing.
+AUDIO: Market ambience, footsteps, umbrella-tip scrape, hurried porter footsteps, squeak, heavy fall, wooden crate crash and apples rolling. No dialogue, no subtitles, no BGM.
+LOCKS: Exactly two featured people: [HERO] and [PORTER]. HERO crosses RIGHT to LEFT, umbrella in LEFT hand and coffee in RIGHT throughout. Peel nudged at 0–1s, HERO exits at 1–2s, porter falls at 2–3s, apples spill at 3–5s. Fixed camera, one take, no cuts, no slow motion, no text or logos.
+
+SCENE: Photoreal deadpan comedy on a narrow Soho street in London, dry overcast day. A man walks past a pavement café without looking, casually piercing the hanging corner of a white tablecloth with the metal tip of his closed umbrella. As he walks, the cloth pulls everything off the table in a disastrous cascade. He keeps walking, coffee in hand, while the couple sit stunned.
+HERO REFERENCE: @[Image 1] = [HERO]. Preserve exact facial identity, curls, stubble, moustache, heavy-lidded eyes, long open black coat, white shirt, thin black tie, black cuffed trousers and brown Chelsea boots. Closed black umbrella held by its wooden crook in LEFT hand; white coffee cup with black lid in RIGHT. Do not copy reference sheet background or layout.
+LOCATION: Bottle-green café storefront, striped awning without lettering, marble bistro tables, wicker chairs and a narrow pavement. [TABLE] has a white cotton cloth with two plates, cutlery, teapot, cups, saucers and two wine glasses filled with red wine. [WOMAN], around 30, mustard coat and dark bob, sits frame-LEFT; [MAN], around 35, grey jumper, sits frame-RIGHT. Both are eating with forks raised. Other diners and pedestrians remain distant.
+ACTION: 0–1.5s: [HERO] walks frame-LEFT to frame-RIGHT in full profile, camera tracks at his pace. The couple eat and laugh. 1.4s: without looking or slowing, he pierces the hanging cloth corner with the umbrella tip. 2–3s: cloth drags sideways, pulling plates, cups, teapot and wine glasses off the table; everything crashes onto the pavement, crockery breaks and wine spills. The couple freeze. 3–4s: [HERO] walks away, cloth trailing from umbrella tip, takes one small sip; cloth slips off. 4–5s: camera holds on the bare table, frozen couple, broken crockery, spilled wine and a waiter frozen in the doorway.
+PERFORMANCE: [HERO] maintains constant neutral expression, heavy eyelids, relaxed mouth, no smirk, no reaction and never looks back. [WOMAN] laughs until 1.8s, then eyes widen and mouth opens in shock, frozen with fork raised. [MAN] stops chewing, looks shocked, then slowly turns toward [HERO]. No cartoon expressions.
+CAMERA: Handheld at chest height, approximately 4 m from café. Tracks sideways RIGHT at HERO's pace from 0–1.5s, then stops completely and holds on the table and couple. No pan, tilt or zoom after stopping. 4:3, 5 seconds, one continuous take, no cuts.
+PHYSICS & LIFE: Cloth pulls steadily at walking speed, not magically. Objects slide, tip and fall with realistic weight; plates and glasses shatter, teapot cracks, liquids splash. Table and chairs remain stationary. Breeze lifts HERO's curls and coat. Other diners, pedestrians, cyclist and pigeon move naturally; only the couple and waiter freeze. Dry pavement, no rain.
+LIGHT & STYLE: Soft overcast daylight, warm café windows, muted brick, green and grey, white cloth and red wine as accents. Photoreal London footage, natural grain and authentic skin texture.
+AUDIO: Footsteps, café chatter, cutlery, fabric rip, cloth sliding, cascading crockery and glass breaking, wine splashing, small sip, sudden hush, pigeon wings and distant taxi. No dialogue, subtitles or BGM.
+LOCKS: Exactly three featured people: [HERO], [WOMAN] and [MAN]. HERO walks LEFT to RIGHT between camera and table. Umbrella in LEFT hand, coffee in RIGHT; umbrella stays closed. Cloth pierced at 1.4s, crash at 2–3s, sip and exit at 3–4s. No looking back, no expression change, no cuts, no slow motion, no text or logos.
+
+SCENE: Photoreal deadpan comedy on a wide pavement beside the Thames near the Palace of Westminster on a grey London morning. A man walks calmly along a kerb beside a deep muddy puddle. A black London cab speeds through it, throwing a huge wave of muddy water over him. He remains holding his closed umbrella, soaked, then takes a sip from a coffee cup now filled with puddle water. For one brief moment, his expression shows disgust before returning to blank indifference.
+HERO REFERENCE: @[Image 1] = [HERO]. Preserve exact facial identity, dark messy curls, stubble, moustache, heavy-lidded eyes, long open black coat, white shirt, thin black tie, black cuffed trousers and brown Chelsea boots. Closed black umbrella held by its wooden crook in LEFT hand; white paper coffee cup in RIGHT. Do not copy the reference background or layout.
+LOCATION: Wet grey stone pavement beside the Thames, long muddy puddle along the kerb, road behind, river wall and distant Palace of Westminster and Elizabeth Tower. [CAB] is a classic black London taxi without readable markings. No other featured people near HERO.
+ACTION: 0–1.7s: HERO walks frame-RIGHT to frame-LEFT in profile along the kerb, umbrella in camera-side LEFT hand and coffee in RIGHT. Cab approaches behind him. 1.7–2s: cab hits puddle at speed, throwing a huge sheet of muddy water over HERO from boots to head. 2–3s: water falls; HERO stands completely soaked, mud streaking face and clothes, umbrella still closed. 3–4s: he remains still and dripping. 4–5s: raises the cup, now missing its lid and filled with puddle water, and takes a small sip. 5.2–5.5s: brief disgust expression, nose wrinkling and upper lip lifting. 5.5–6s: face returns to neutral; he swallows and lowers the cup.
+PERFORMANCE: Deadpan throughout except the single 0.3-second disgust flash. Never jumps back, wipes his face, opens umbrella, looks at cab or camera, shrugs or smirks. Facial identity remains unchanged despite wetness.
+CAMERA: Handheld at shoulder height, about 4 m away, level side view. Tracks frame-LEFT at HERO's walking pace from 0–2s, then stops as the splash hits and remains stationary, breathing slightly handheld. No pan, tilt or zoom. Deep focus. 4:3, 6 seconds, one continuous take.
+PHYSICS & LIFE: Cab travels around 40 km/h and throws a realistic heavy sheet of muddy water about 2 m high. HERO is completely soaked; water streams, drips and pools on the pavement. Cup lid is knocked off and cup fills with muddy water but stays in his hand. Umbrella remains closed and hangs at his side. No rain. Distant buses, cars, tourists, cyclist and gulls move naturally without reacting to HERO.
+LIGHT & STYLE: Soft diffuse grey daylight, wet reflective paving, muted cool palette, muddy water and red bus as accents. Photoreal London footage, natural film grain, authentic wet skin texture, no beauty smoothing.
+AUDIO: Footsteps, cab engine and tyre hiss, huge splash, water hitting and dripping, engine fading, small sip, swallow, distant traffic and gulls. No dialogue, subtitles, BGM or Big Ben chime.
+LOCKS: Exactly one featured person, HERO. Walks RIGHT to LEFT along kerb; umbrella in LEFT hand and coffee in RIGHT. Cab passes behind him at 1.7s. Stops when splashed. Umbrella never opens or lifts. Sip at 4–5s, disgust only at 5.2–5.5s. One continuous take, no cuts, no slow motion, no text or logos.
+```
+
+</details>
+
+[单页 · Case page](./x-2126931669081112858.md) · [原帖 · Source](https://x.com/meng_dagg695/status/2126931669081112858)
+
+### 10. [洗衣店里的染色误会变成晚餐邀约 · A laundromat mix-up turns into a dinner date](./x-2127559539738415615.md)
+
+`30s · 9:16 · 文生视频 · 中文提示词` · 社区 · X · @Kiber_Alla · 22 赞 · 2 收藏 · 881 浏览（2026-12-07 查看）
+
+中文提示词，用命名分段（global_caption、core_caption、format_and_structure、narrative_and_emotional_design）：六个镜头，切点在 5.0 到 23.0 秒，1994 年浪漫喜剧质感。
+
+<sub>A Chinese prompt with named sections (global_caption, core_caption, format_and_structure, narrative_and_emotional_design): six shots with cut points at 5.0 to 23.0 s, in a 1994 romantic-comedy look.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（8,453 字符）</summary>
+
+```text
+# global_caption
+
+core_caption:一段30秒的1990年代浪漫喜剧场景，共六个镜头：在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中，穿褪色牛仔夹克、深棕色短发的男人从洗衣机里取出自己的白衬衫，发现它们被穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的红色短裤染成了粉色，并把这次意外变成了和她的一次晚餐约会，情绪从沮丧转为俏皮的调情。
+format_and_structure:30秒，9:16，实时运动。六个镜头以硬切连接，切点在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒。
+narrative_and_emotional_design:他打开洗衣机，以为会拿到干净的白衬衫，却发现每一件都变成了粉色，女人的红色短裤缠在里面；他转身质问她；她用一句俏皮的夸奖回应，并提出用一顿晚餐代替新衬衫；他讨价还价要两顿晚餐，两人最后相视而笑；情绪由两人的表情、短暂的停顿和他手里的粉色衬衫传达。
+visual_design:1990年代好莱坞浪漫喜剧，35毫米彩色负片胶片拍摄；暖金色调，暗部柔和、呈奶油色，每个光源周围有柔和的光晕，整个画面带有细腻的有机胶片颗粒，饱和度克制，粉色衬衫和红色短裤是画面中唯一的强烈色彩；光线只来自天花板上的长条日光灯管发出的柔和均匀的白光，以及后墙自动售货机发出的暖琥珀色光；中景使用50mm焦距效果，特写使用85mm焦距效果，浅景深，背景高光虚化成柔和的椭圆形光斑；空气中飘着一层烘干机散出的淡淡暖色水汽。
+audio_design:烘干机持续运转的嗡嗡声和滚筒有节奏的翻转声；洗衣机门的咔哒声和湿布料柔和的啪嗒声；无音乐；男人和女人之间的英语对白，共五句台词，每次只有一个人说话。
+
+continuity_requirements:穿褪色牛仔夹克、深棕色短发的男人和穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在每个镜头中保持相同的面孔、发型和服装 | 洗衣店始终保持左侧一排前开式洗衣机、右侧折叠台、后方昏暗临街窗户的布局 | 五件被染成淡粉色的男式衬衫从出现起始终是粉色，一条带白色滚边的鲜红色棉质跑步短裤始终是红色；男人一直拿着短裤，直到在shot_04_five_shirts中递给女人 | 手、手指、面孔和四肢在每个动作和剪切中保持形状
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_man
+reference_type:character
+label:男人
+role:洗衣店里白衬衫被染成粉色的顾客；他说三句台词。
+description:穿褪色牛仔夹克、深棕色短发的男人
+appearance_or_design:约28岁的美国男人，身材偏瘦，深棕色短发头顶略显凌乱，淡淡的胡茬，温暖的棕色眼睛，浅蓝色褪色牛仔夹克里面是一件纯白圆领T恤，深色直筒牛仔裤，一双旧白色帆布鞋。
+
+## reference_bank2
+
+reference_identifier:ref_woman
+reference_type:character
+label:女人
+role:在旁边折叠台叠衣服的女人，红色短裤的主人；她说两句台词。
+description:穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人
+appearance_or_design:约27岁的美国女人，身材纤细，栗棕色头发用玳瑁色鲨鱼夹盘起，几缕散发垂在脸旁，自然妆容，柔和的棕色唇色，小巧的金色圈形耳环，宽大的奶油色麻花针织开衫里面是一件纯白上衣，高腰浅色水洗牛仔裤。
+
+## reference_bank3
+
+reference_identifier:ref_laundromat
+reference_type:setting
+label:洗衣店
+role:整个场景发生的地点。
+description:1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台
+appearance_or_design:狭长的房间；左墙一排白色前开式洗衣机，带圆形玻璃门，后面是叠放着正在转动的烘干机；右侧一张长木折叠台，上面放着塑料洗衣篮和叠好的衣服；后墙边一台发出琥珀色光的自动售货机；后方一扇大而昏暗的临街窗户，窗外有模糊的过往车灯；磨旧的棋盘格油毡地面；天花板上是长条日光灯管。
+
+## reference_bank4
+
+reference_identifier:ref_pink_shirts
+reference_type:object
+label:粉色衬衫
+role:被染色的衬衫，男人的损失。
+description:五件被染成淡粉色的男式衬衫
+appearance_or_design:五件湿透的棉质男式正装衬衫，有领子和纽扣，全部均匀地染成柔和的淡粉色，缠在一起。
+
+## reference_bank5
+
+reference_identifier:ref_red_shorts
+reference_type:object
+label:红色短裤
+role:把衬衫染成粉色的罪魁祸首，属于女人。
+description:一条带白色滚边的鲜红色棉质跑步短裤
+appearance_or_design:女式鲜红色棉质跑步短裤，侧缝有细白色滚边，松紧腰头，湿漉漉、皱成一团。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_pink_reveal
+
+time_range_seconds:0.0 | 5.0
+scene_reference_identifier:ref_laundromat
+shot_caption:穿褪色牛仔夹克、深棕色短发的男人蹲在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中一台打开的洗衣机前，把五件被染成淡粉色的男式衬衫一件接一件取出来；他举起第一件，盯着它看，再取出下一件，每一件都和第一件一样粉；他的肩膀垂了下来。
+camera_lighting_and_composition:中景，右前方，低角度，位于洗衣机旁，50mm焦距效果；镜头缓慢推轨前推，从中景推到中近景，结束在他越过粉色衬衫的脸上；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在右侧背景的折叠台旁，虚焦柔和；日光灯的光均匀地照在他脸上，洗衣机玻璃门上有一道柔和的高光。
+motion_and_physical_logic:0.3秒时他用双手把第一件衬衫拉出来，湿衬衫沉甸甸地展开，滴着水。1.8秒时他把它举到一臂远。3.0秒时他把它丢在膝盖上，把其余衬衫缠成一团粉色地拉出来。4.2秒时他的肩膀一沉，呼出一口气。
+
+reference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_washer_fabric
+
+## shot_timeline2
+
+shot_identifier:shot_02_red_shorts
+
+time_range_seconds:5.0 | 9.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的中近景，他仍蹲在洗衣机前；他把那团五件被染成淡粉色的男式衬衫扯开，从里面拉出一条带白色滚边的鲜红色棉质跑步短裤；他用两根手指拎着腰头把它举起来，看了一眼，然后转头看向折叠台旁的女人，说出他的台词。
+camera_lighting_and_composition:中近景，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；红色短裤举在画面左侧，他的脸在右三分之一处；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在他肩后的折叠台旁，虚焦柔和；日光灯的白光从上方均匀照下。
+motion_and_physical_logic:5.3秒时他的手指在粉色衣团里摸到红色短裤。6.0秒时他拎着腰头把它提起来，短裤垂着，滴着水。6.8秒时他把头转向折叠台。7.2秒时他的嘴唇张开，8.2秒时合上。8.3秒时他的眉毛扬起并保持扬起。
+
+reference_identifiers:ref_man | ref_red_shorts | ref_pink_shirts | ref_woman | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_01
+
+## shot_timeline3
+
+shot_identifier:shot_03_her_comeback
+
+time_range_seconds:9.0 | 14.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写，她站在折叠台旁，手里拿着一条叠了一半的毛巾；她看到红色短裤，愣了一拍，脸颊微微泛红；接着她抿了抿嘴唇，歪了歪头，带着狡黠的半笑说出她的台词。
+camera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；她的脸位于左三分之一处；自动售货机的暖琥珀色光从后方勾勒出她的发丝，日光灯的柔和白光从前方照亮她的脸；背景的洗衣机虚化成柔和的光斑。
+motion_and_physical_logic:9.2秒时她叠毛巾的手停住。9.8秒时她的眼睛微微睁大，目光扫向短裤又回到他身上。10.6秒时她抿起嘴唇，头微微一歪。11.0秒时她的嘴唇张开，12.8秒时合上。13.0秒时一个半笑在她脸上停留下来。
+
+reference_identifiers:ref_woman | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_02
+
+## shot_timeline4
+
+shot_identifier:shot_04_five_shirts
+
+time_range_seconds:14.0 | 18.5
+scene_reference_identifier:ref_laundromat
+shot_caption:切到过肩中景：穿褪色牛仔夹克、深棕色短发的男人已经走到折叠台前，隔着台子站在穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人对面，一手拿着一件五件被染成淡粉色的男式衬衫中的衬衫，一手拿着一条带白色滚边的鲜红色棉质跑步短裤；他语气平淡地说出他的台词，把红色短裤递给她；她接过短裤。
+camera_lighting_and_composition:中景，从女人的左后方越过她的肩膀拍摄，平视，50mm焦距效果；她的肩膀和鲨鱼夹在左侧前景中虚焦；他以四分之三侧脸朝向镜头；固定机位，带轻微漂移；日光灯的白光均匀照亮两人，后方窗户昏暗。
+motion_and_physical_logic:14.3秒时他把粉色衬衫放在折叠台上。15.0秒时他的嘴唇张开，16.6秒时合上。16.8秒时他把红色短裤递过去。17.4秒时她的手抓住短裤的腰头，他在她抓牢之后才松手。17.9秒时她把短裤收到身侧。
+
+reference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_red_shorts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_03
+
+## shot_timeline5
+
+shot_identifier:shot_05_dinner_offer
+
+time_range_seconds:18.5 | 23.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写；她把红色短裤藏到身后，身体微微前倾靠近他，挑起一边眉毛，说出她的台词。
+camera_lighting_and_composition:特写，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；她的脸位于右三分之一处；自动售货机的琥珀色光从后方照亮她的发丝，日光灯的柔和白光照亮她的脸。
+motion_and_physical_logic:18.8秒时她把短裤藏到身后。19.2秒时她身体微微前倾。19.6秒时她的嘴唇张开，21.2秒时合上。21.4秒时她的一边眉毛扬起，嘴角上扬并保持。
+
+reference_identifiers:ref_woman | ref_red_shorts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_04
+
+## shot_timeline6
+
+shot_identifier:shot_06_two_dinners
+
+time_range_seconds:23.0 | 30.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的特写；他拿起一件五件被染成淡粉色的男式衬衫中的衬衫贴在胸前，低头看了看颜色，又抬眼看她，停顿片刻，说出他的台词；笑容在他脸上慢慢展开，他轻轻摇了摇头，把粉色衬衫在胸前抚平，动作一直持续到最后一帧。
+camera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；他的脸位于左三分之一处，粉色衬衫在画面下方；日光灯的柔和白光照亮他的脸，背景的自动售货机虚化成暖琥珀色的椭圆光斑。
+motion_and_physical_logic:23.4秒时他举起衬衫贴在胸前，低头看它。24.6秒时他抬眼看向她。25.6秒时他的嘴唇张开，26.8秒时合上。27.0秒时笑容在他脸上展开。28.0秒时他轻轻摇头，用一只手把粉色衬衫在胸前抚平，笑容不变，动作一直延续到最后一帧。
+
+reference_identifiers:ref_man | ref_pink_shirts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_05
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_laundromat_bed
+event_type:ambient
+
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_laundromat
+audio_caption:烘干机持续运转的低沉嗡嗡声和滚筒有节奏的翻转声，音量低而稳定，在整个场景中保持不变。
+synchronization_note:贯穿所有镜头，在每次硬切时保持连续。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_washer_fabric
+event_type:foley
+
+time_range_seconds:0.0 | 5.0
+source_reference_identifier:ref_pink_shirts
+audio_caption:洗衣机门的一声咔哒，随后是湿棉布被拉出时沉重柔和的啪嗒声和滴水声。
+synchronization_note:与shot_01_pink_reveal中男人从洗衣机里拉出每件衬衫的动作同步。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_line_01
+event_type:dialogue
+
+time_range_seconds:7.2 | 8.2
+source_reference_identifier:ref_man
+audio_caption:约28岁的男声，温暖的中音，语气困惑又有点无奈，近距离收音；用英语说出。
+spoken_text:Is that yours?
+synchronization_note:ref_man的唇形与shot_02_red_shorts中的每个词完全吻合；7.2秒前和8.2秒后嘴唇闭合；每次只有一个人说话。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_line_02
+event_type:dialogue
+
+time_range_seconds:11.0 | 12.8
+source_reference_identifier:ref_woman
+audio_caption:约27岁的女声，略带沙哑的温暖嗓音，俏皮、自信，带着压住的笑意，近距离收音；用英语说出。
+spoken_text:Pink's a strong color on you.
+synchronization_note:ref_woman的唇形与shot_03_her_comeback中的每个词完全吻合；11.0秒前和12.8秒后嘴唇保持不动；每次只有一个人说话。
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_line_03
+event_type:dialogue
+
+time_range_seconds:15.0 | 16.6
+source_reference_identifier:ref_man
+audio_caption:同一个男声，语气平淡、故作严肃，近距离收音；用英语说出。
+spoken_text:You owe me five shirts.
+synchronization_note:ref_man的唇形与shot_04_five_shirts中的每个词完全吻合；15.0秒前和16.6秒后嘴唇闭合；每次只有一个人说话。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_line_04
+event_type:dialogue
+
+time_range_seconds:19.6 | 21.2
+source_reference_identifier:ref_woman
+audio_caption:同一个女声，轻柔、调皮，语调上扬，近距离收音；用英语说出。
+spoken_text:How about one dinner?
+synchronization_note:ref_woman的唇形与shot_05_dinner_offer中的每个词完全吻合；19.6秒前和21.2秒后嘴唇保持不动；每次只有一个人说话。
+
+## audio_event_timeline7
+
+audio_event_identifier:audio_line_05
+event_type:dialogue
+
+time_range_seconds:25.6 | 26.8
+source_reference_identifier:ref_man
+audio_caption:同一个男声，停顿之后慢慢说出，带着刚刚浮现的笑意，近距离收音；用英语说出。
+spoken_text:Two dinners.
+synchronization_note:ref_man的唇形与shot_06_two_dinners中的每个词完全吻合；25.6秒前和26.8秒后嘴唇保持不动；每次只有一个人说话。
+
+generation_requirements:纯文本生成，无输入图像 | 剪切：五次，在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒 | 台词：五句，全部用英语说出；音乐：无 | 1990年代35毫米彩色负片浪漫喜剧画面风格 | 可见文字数量：0；画面中没有字幕、没有水印；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏
+```
+
+</details>
+
+[单页 · Case page](./x-2127559539738415615.md) · [原帖 · Source](https://x.com/Kiber_Alla/status/2127559539738415615)
+
+### 11. [卧室惊吓与好笑的结尾 · A bedroom scare with a funny ending](./x-2129523749208621212.md)
+
+`30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @anditiarizki · 0 赞 · 0 收藏 · 112 浏览（2026-12-07 查看）
+
+9:16 手持，九个场景，切点列在 4 到 27.5 秒；先写 PACE 规则（不急不躁、真实生活速度），再把 @Image1 设为角色并锁定脸、发型和服装。
+
+<sub>9:16 handheld, nine scenes with cuts listed at 4 to 27.5 s; a PACE rule (unhurried, normal real-life speed) comes first, then @Image1 is named as a character with face, hair and outfit locked.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（6,081 字符）</summary>
+
+```text
+9:16 vertical, 30 seconds, nine scenes with straight cuts at 4, 8, 11, 14.5, 17, 21.5, 26 and 27.5 seconds. No speech. No music, only natural room sounds. Realistic handheld footage in the evening in a small, softly lit bedroom, with a quiet, tense mood and a funny ending.
+
+PACE: unhurried. Every movement happens at normal real-life speed, calm and natural, never rushed. Each moment has time to land before the next one starts, with short pauses of stillness between actions.
+
+References: @Image1 is Jeff: keep his exact face, hair and outfit (grey jacket, grey-and-white striped polo, grey shorts with white side stripes, white socks, red-grey shoes); ignore the grey backdrop and the three-panel layout. @Image2 is the woman in white: keep her exact face, long black hair and long off-white dress; ignore the white background. @Image3 is the room: keep it exactly, with its deep navy blue walls and burnt orange accents (blanket, cushion, desk chair, backpack, desk lamp), the off-white door on the left wall, the tall brown wooden wardrobe on the right wall facing the door, the bed against the far wall with a dark space under it, the warm desk lamp switched on and the soft striped light from the window blinds.
+
+The woman in white sits hunched on top of the wardrobe for the whole video, very still, her head bowed close to the ceiling. Only Jeff, the woman in white and one tarantula appear.
+
+Scene 1 (0-4s): high angle from the top of the wardrobe, looking down at the door. A few strands of her black hair fall softly at the right edge of the frame. The door opens, warm hallway light spills in. Jeff walks in calmly, looking at his phone, scrolling with his thumb. He turns, closes the door with his free hand, and the latch clicks. The room is back to its soft evening light.
+
+Scene 2 (4-8s): medium close-up of Jeff at the door, seen slightly from above, from his head to his chest. THIS IS HIS FIRST BIG REACTION AND IT MUST BE CLEARLY SEEN. 4-5.5s: he turns around, still looking at his phone, relaxed. 5.5-6.5s: he glances up casually, then his eyes stop on something high across the room. 6.5-8s: he is clearly startled: a sharp gasp, his shoulders jump, his back bumps flat against the door, his eyes go wide, his mouth falls open, the phone stops in his hand. Then he stays completely still, staring up, not blinking.
+
+Scene 3 (8-11s): from the door, looking up at the wardrobe: the woman in white sits hunched on top, her long hair falling over the wardrobe doors, looking down at him without moving. The camera tilts up slowly from the wardrobe doors to her face and stays on her. Nothing moves except one strand of her hair.
+
+Scene 4 (11-14.5s): low angle, camera on the floor near the wardrobe, looking at the dark space under the bed. Two hairy legs reach out first, then a large brown hairy tarantula walks out slowly into the striped light and stops. At the same moment her pale hand comes slowly down from the top of the frame and points at the tarantula, and stays pointing.
+
+Scene 5 (14.5-17s): same framing as scene 2. 14.5-15.5s: Jeff's eyes slowly follow her hand down to the floor and find the tarantula. 15.5-17s: his second reaction is even bigger than the first: his face crumples, his eyes go huge and watery, his chin shakes, he makes a small high whine, presses harder against the door and lifts one foot off the floor.
+
+Scene 6 (17-21.5s): wide view of the room like @Image3. 17-18.5s: Jeff runs across the room, making a wide circle around the tarantula, to the wardrobe. 18.5-20.5s: he pulls the bottom drawer open, steps on it, grabs the top edge and climbs up, the wardrobe wobbling a little. 20.5-21.5s: he sits hunched right next to the woman in white, shoulder to shoulder, both looking down at the floor.
+
+Scene 7 (21.5-26s): from the front, at the height of the wardrobe top: the woman in white on the left, Jeff on the right, sitting hunched side by side under the ceiling. 21.5-23.5s: the camera moves slowly closer until only their two faces fill the frame. 23.5-24.5s: a moment of stillness. 24.5-26s: at the same moment, her eyes move sideways to look at him and his eyes move sideways to look at her. Their heads stay still. They hold the look in silence.
+
+Scene 8 (26-27.5s): low angle, camera on the floor close to the tarantula in the middle of the room, the wardrobe tall in the background with the two of them small on top. The tarantula crouches for a moment, then suddenly leaps upward, high into the air, straight toward the top of the wardrobe, legs spread wide.
+
+Scene 9 (27.5-30s): the same close-up of their two faces as the end of scene 7. The tarantula flies up into the frame from the bottom edge, between them, legs spread. At that instant Jeff and the woman in white both scream as loud as they possibly can, mouths wide open, eyes wide, heads jerking back against the ceiling, grabbing each other's arm. They keep screaming until the last frame.
+
+Acting: natural and serious, no cartoon faces. Jeff's first reaction is a sudden startle, his second reaction is bigger, and the final scream is the biggest of all, for both of them. The woman in white never moves except her hand in scene 4, her eyes in scene 7 and her scream in scene 9.
+
+Light: only the light already in @Image3: the warm desk lamp, the cool striped light from the blinds, plus the warm hallway light while the door is open and the phone screen on Jeff's face. Soft, moody evening light, but the room is clearly visible and the navy walls stay deep blue, never black. No studio lights.
+
+Sound: door creak and click, footsteps, quiet room tone, Jeff's sharp gasp in scene 2, a soft creak of the wardrobe, tiny ticking of the tarantula's legs on the floor, his small high whine, quick footsteps, the drawer sliding, near silence during the look, a tiny scratch of the tarantula's leap, then both of them screaming at full volume.
+
+Avoid: a dark room, army green walls, rushed movement, fast motion, skipped reactions, music, speech, text, logos, subtitles, extra people, extra hands, zoom, slow motion, cartoon look, CGI look, changing faces.
+```
+
+</details>
+
+[单页 · Case page](./x-2129523749208621212.md) · [原帖 · Source](https://x.com/anditiarizki/status/2129523749208621212)
+
+### 12. [便利店喜剧（官方指南，15 秒） · Convenience-store comedy (official guide, 15s)](./sandai-guide-convenience-store.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 官方 · Sand.ai · Sand.ai (prompt guide) · 无预览
 
@@ -429,7 +1115,7 @@ with the action. No background music, dialogue, or subtitles.
 
 [单页 · Case page](./sandai-guide-convenience-store.md) · [原帖 · Source](https://sand.ai/resource/magi-2-prompt-guide/)
 
-### 7. [修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） · Xianxia light comedy by the stream (15s, reference + style images)](./woshipm-xianxia-monkey-skit-15s.md)
+### 13. [修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） · Xianxia light comedy by the stream (15s, reference + style images)](./woshipm-xianxia-monkey-skit-15s.md)
 
 `15s · 16:9 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 

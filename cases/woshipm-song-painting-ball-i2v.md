@@ -54,7 +54,7 @@ Chinese image-to-video prompt, 15 s, 1:1.
 | 时长 · Duration | 15 s |
 | 画幅 · Aspect ratio | 1:1 |
 | 音频 · Audio | 来源未写 · not stated |
-| 提示词语言 · Prompt language | zh |
+| 提示词语言 · Prompt language | 中文提示词 / Chinese prompt |
 | 核对方式 · Verification | copied from the woshipm.com article page (fetched 2026-12-07) by line range; headings inside the prompt kept |
 | 案例 ID | `woshipm-song-painting-ball-i2v` |
 

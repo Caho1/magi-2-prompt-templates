@@ -6,22 +6,269 @@
 
 Myth, magic realism, impossible transitions and reference-driven set pieces.
 
-> **5** 条案例（3 条有预览）· **1** 套起始模板 · 5 cases (3 with preview), 1 starter templates.  
+> **13** 条案例（11 条有预览）· **1** 套起始模板 · 13 cases (11 with preview), 1 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
 
 <table>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2129055603310125203.md"><img src="../previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="../cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125795267643589086.md"><img src="../previews/x-2125795267643589086.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="../cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128634073547473099.md"><img src="../previews/x-2128634073547473099.webp" width="260" alt="银色飞船俯冲进苏醒的外星机器"></a><br><a href="../cases/x-2128634073547473099.md"><b>银色飞船俯冲进苏醒的外星机器</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125650981350428965.md"><img src="../previews/x-2125650981350428965.webp" width="260" alt="天上的门"></a><br><a href="../cases/x-2125650981350428965.md"><b>天上的门</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125953898360029477.md"><img src="../previews/x-2125953898360029477.webp" width="260" alt="沉入浅水的石之城"></a><br><a href="../cases/x-2125953898360029477.md"><b>沉入浅水的石之城</b></a><br><sub>30s · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127854969743352141.md"><img src="../previews/x-2127854969743352141.webp" width="260" alt="暮色草地上的法师对红色幽灵"></a><br><a href="../cases/x-2127854969743352141.md"><b>暮色草地上的法师对红色幽灵</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125709346759929957.md"><img src="../previews/x-2125709346759929957.webp" width="260" alt="黎明林间的木质精灵女王"></a><br><a href="../cases/x-2125709346759929957.md"><b>黎明林间的木质精灵女王</b></a><br><sub>时长未写 · 4:3 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125658296052813844.md"><img src="../previews/x-2125658296052813844.webp" width="260" alt="一镜到底的五种画风"></a><br><a href="../cases/x-2125658296052813844.md"><b>一镜到底的五种画风</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125765023653843175.md"><img src="../previews/x-2125765023653843175.webp" width="260" alt="Skyfall Protocol：十镜头 21:9 科幻动作"></a><br><a href="../cases/x-2125765023653843175.md"><b>Skyfall Protocol：十镜头 21:9 科幻动作</b></a><br><sub>30s · 21:9 · 文生视频 · 中文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125963692999328074.md"><img src="../previews/x-2125963692999328074.webp" width="260" alt="观景台上的巨大黑鸟"></a><br><a href="../cases/x-2125963692999328074.md"><b>观景台上的巨大黑鸟</b></a><br><sub>15s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127860449534202061.md"><img src="../previews/x-2127860449534202061.webp" width="82" height="146" alt="目击者手机拍下的纽约上空巨舰"></a><br><a href="../cases/x-2127860449534202061.md"><b>目击者手机拍下的纽约上空巨舰</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./x-2125795267643589086.md)
+### 1. [神乐祭里的剑士对战黑面舞者（25 个切镜） · A shrine-festival swordswoman against a masked dancer in 25 cuts](./x-2129055603310125203.md)
+
+`30s · 1:1 · 参考驱动 · 日文提示词` · 社区 · X · @ai_lifehack55 · 126 赞 · 6 收藏 · 1,981 浏览（2026-12-07 查看）
+
+分为 [DECLARATION]、[REFERENCE]、[CONDITION] 三段；四张图（两张角色卡、一张舞者卡、一张场景范本照）和 25 个硬切，1:1；作者注明图片输入做过替换。
+
+<sub>[DECLARATION], [REFERENCE] and [CONDITION] sections; four images (two character sheets, a dancer sheet, a location photo as model) and 25 hard cuts at 1:1; the author notes the image inputs were swapped.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（7,542 字符）</summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC JAPANESE FOLK ACTION。総尺30秒、アスペクト比1:1。山あいの大きな夏祭りの夜、普通の若い女性が止まった世界で黒い面の舞手に襲われ、屋台通り、石段、回廊、屋根を逃げ抜けて神楽殿の奥で狐の面をつけ、刀を持つ剣士に変わり、神楽舞台で舞手と戦ってとどめを刺し、止まっていた祭りが動き出すまでの実写の短編。25のカットをハードカットでつなぐ。引きの広角を多く使い、人物を画面いっぱいに詰めず、場所の広さと二人の位置関係が分かる画で組み立てる。主人公が場所を移る瞬間は、高い斜め上から見下ろす動かない引きのカメラの中を、主人公が一瞬で駆け抜けて、通り道の物が一直線に噴き上がる跡だけが残る。速く動く瞬間は激しいモーションブラーで一瞬に過ぎ、駆け抜けた跡に突風が巻き起こる。速さは真横からは見せない。ゆっくりになるのは、最初の風の刃が主人公の脇を抜ける一瞬、足踏みの直前の一瞬、とどめの刀が黒い面に届く直前の一瞬の3か所だけ。26.00秒から最後までは切らずに一つの後退と上昇のカメラでつなぎ、最後の約2秒は夜空いっぱいに開き続ける花火の余韻にする。
+
+[REFERENCE]
+image1 は変わる前の主人公のキャラクターシート。顔・肩までの黒髪・体型・衣装（濃紺の羽織、生成りの上衣、朱と濃紺の帯、濃紺のワイドパンツ）・白い編み上げのブーツは、正面・真横・後ろ・顔のどの向きも、このシートに描かれているとおり。image2 は変わった後の主人公のキャラクターシートで、image1 と同じひとり。白い狐の面、肩を出した白い上衣、離れた白い袖、黒い腕カバー、黒と朱の帯、背中の朱の大きな結び、重ねた垂れ布、黒のワイドパンツ、白いブーツは、このシートに描かれているとおり。image3 は舞手のキャラクターシート。黒い漆の卵形の面、黒い頭巾、紫の雲の柄の大きな袖、紫の帯、黒の袴、黒い鉄扇は、このシートに描かれているとおり。面の下の顔は見えない。image4 は、この祭りの神楽殿の前の参道を正面から撮った写真で、この作品の見本。社殿と鳥居の形、屋台の造りと色、提灯と裸電球の暖かい灯り、黒く沈む杉の森と山、夜の空気の色は、この写真のとおり。それぞれのカットは、この写真を写すのではなく、新しいカメラの位置と構図で撮った画にする。
+
+[CONDITION]
+山あいの古い神社の、大きな夏祭りの夜。長い提灯の参道に屋台が密に並び、人波が絶えず流れ、湯気、暖簾、紙飾り、うちわが動き、夜空に花火が上がる。主人公は祭りを楽しむ普通の二十歳の女性で、戦う構えも特別な気配もない。ある瞬間、祭りの時間が止まり、止まった世界で動けるのは主人公と黒い面の舞手、攻撃、そして攻撃や駆け抜けた風が直接当たった物だけになり、当たった物も一時だけ舞って止まる。止まった世界の中では、主人公の体は本人にも分からないほど速く動き、逃げる主人公は場所から場所へ一瞬で駆け抜ける。それでも主人公は恐怖と焦りの中にいて、止まるときは滑り、手をつき、体勢を乱す。両手は逃げることと面を取ることだけに使い、刀は持っていない。舞手は神楽殿の奥から、屋台通り、石段、回廊、屋根、神楽殿の中へと、主人公と同じ道筋を途切れずに追ってくる。狐の面が顔に完全にはまった次の瞬間、主人公は狐の面の装束の剣士に変わり、黒と朱の柄、金の鍔、朱みを帯びた刀身の日本刀を右手に持ち、最後までその刀で戦う。変わった後の主人公は、円を描く足運び、低い踏みこみ、体の反転と回転で舞うように斬る神楽の剣士。舞手は逆向きに回る舞で、鉄扇と長い袖で打ちこむ。主人公の側の光と火花は朱と白金、舞手の側は墨色の煙、濃い紫、鈍い金。舞手は一時は主人公を押しこむが、主人公の神楽舞台での一度の足踏みで力関係が逆転し、とどめの一太刀で舞手は面から崩れて消える。そのあと、止まっていた祭りが動き出し、夜空に大きな花火がいくつも続けて開いて、祭りの全景を照らす。実際にカメラで撮った夜の映像で、色は自然、明るいのは提灯と裸電球の暖かい橙色の灯りの周り、森と山は黒く沈む。
+
+[SHOT FLOW]
+[Shot 1｜0.00~1.20秒]
+[START]
+谷の上空のずっと高い所から、真上に近い角度で見下ろす超俯瞰。黒い山と森に囲まれた谷の真ん中を、提灯の参道と屋台の列が細い光の帯になって通り、その先に神社と山の石段の灯りが続く。花火はカメラより下で開く。
+[MAIN EVENT]
+カメラが高い空をゆっくり前へ進み、光の帯の真上へ向きを合わせる。花火の光が森の上に広がる。
+[END]
+谷の真ん中を通る祭りの光の帯。
+
+[Shot 2｜1.20~2.20秒]
+[START]
+同じ高い空から、参道の真上。
+[MAIN EVENT]
+カメラが参道へ向かって一気に急降下し、屋台の屋根、のぼり、提灯の列、人波がみるみる大きくなる。そのまま前へ鋭く加速し、手前の大きな吊り提灯の脇をすれすれに抜ける。
+[END]
+提灯の脇を抜けた先の、人で埋まった参道。
+
+[Shot 3｜2.20~3.40秒]
+[START]
+参道の人混みを、目の高さより少し上から広角で見通す画。両側の屋台と奥の神楽殿まで入る。主人公は画面の中央の人混みの中にいて、全身が画面の高さの約3分の1。
+[MAIN EVENT]
+カメラは屋台の列、人波、湯気、提灯、暖簾を斜めに横切りながら主人公へ寄り、全身から上半身へ自然に近づく。
+[END]
+にぎわう祭りの中の主人公の上半身、まわりに人波と提灯。
+
+[Shot 4｜3.40~4.20秒]
+[START]
+主人公の上半身、画面の中央。
+[MAIN EVENT]
+主人公が違和感に振り向いた瞬間、人々、湯気、炎、紙飾り、提灯、花火の火花、祭りの音が、最も華やかに動いていた形のまま一斉に止まる。灯りの色は鮮やかなまま。カメラが主人公の周りを短く回りこみながら少し引き、奥の神楽舞台の上に舞手がすでに立っているのが見える。
+[END]
+止まった人混みの中の主人公の腰から上、画面の奥の舞台に小さく舞手。
+
+[Shot 5｜4.20~5.40秒]
+[START]
+主人公の斜め前、腰の高さから撮る膝上の画。主人公は画面の左寄り、舞手は画面の右奥の止まった人混みの向こうに小さく見える。
+[MAIN EVENT]
+舞手が閉じた鉄扇を鋭く振る。扇の軌道から、空気をゆがませる三日月形の風の刃（かまいたち）が墨色の煙と鈍い金の火の粉を引いて、画面の右奥から一直線に主人公へ飛んでくる。主人公は見切れず、体が反射的に傾く。風の刃が頬と髪と衣のすぐ脇を抜ける一瞬だけ、とてもゆっくりになり、抜けた直後に速さが鋭く戻る。主人公の背後の布と紙飾りが一斉に裂け、灯りを受けた布片が大きく広がる。
+[END]
+よろめく主人公と、宙に広がる布片。
+
+[Shot 6｜5.40~6.40秒]
+[START]
+屋台通りを、高い斜め上から見下ろす、動かないカメラの引き。左右に屋台の列が奥まで続き、止まった人々が立つ。画面の手前の右に、小さな主人公。
+[MAIN EVENT]
+主人公が一瞬で屋台通りを画面の左奥へ斜めに駆け抜け、姿が見えなくなる。駆け抜けた跡の石畳から、砂ぼこりと紙飾りと暖簾の切れ端が一直線に高く噴き上がって、通りに沿って奥まで続く一本の筋になる。止まった人々は動かない。
+[END]
+主人公の姿はすでに奥へ消え、屋台通りを斜めに貫く砂ぼこりと紙飾りの筋。
+
+[Shot 7｜6.40~7.40秒]
+[START]
+屋台通りの出口を、斜め前の低い位置から撮る、主人公の全身が入る画。
+[MAIN EVENT]
+画面の奥から主人公が猛烈な速さで駆け込んでくる。その正面へ舞手の扇の風が届き、屋台飾りと紙の旗が横へ一斉になぎ倒されて道をふさぐ。主人公はブーツの底で石畳を長く滑り、砂ぼこり、紙片、小石を扇形に大きく跳ね上げ、片手を地面について横へ向きを変える。
+[END]
+片手を地面について、横へ向きを変えた主人公。
+
+[Shot 8｜7.40~8.40秒]
+[START]
+長い石段を、石段の下の高い斜め横から見上げる、動かないカメラの引き。石段の上まで入り、石段の下に小さな主人公。
+[MAIN EVENT]
+主人公が一瞬で石段を駆け上がり、画面の上の外へ消える。駆け抜けた跡の石段から、砂ぼこりと落ち葉が一直線に噴き上がって、石段に沿って上まで続く一本の筋になり、両側の止まった灯籠の灯りが揺れる。
+[END]
+主人公の姿はすでに画面の外。石段に沿って上まで続く砂ぼこりと落ち葉の筋。
+
+[Shot 9｜8.40~9.40秒]
+[START]
+神社の回廊を、高い斜め上から見下ろす、動かないカメラの引き。磨かれた板の床と柱の列が画面の奥へ続き、止まった提灯が並ぶ。
+[MAIN EVENT]
+画面の奥から、主人公が猛烈な速さで斜めに駆け込んできて、みるみる大きくなる。主人公はブーツの底で板の床を長く滑り、滑った跡の床に、提灯の灯りを映す光の筋が長く引かれる。主人公は体勢を崩し、柱に手をついて止まる。
+[END]
+柱に手をついて止まった主人公の全身と、その後ろの床に長く引かれた光る筋。
+
+[Shot 10｜9.40~10.40秒]
+[START]
+回廊の低い屋根を、斜め上から見下ろす引き。屋根の上に主人公、隣の屋根の縁に舞手。二人とも全身が入る。
+[MAIN EVENT]
+舞手が開いた鉄扇を振り下ろし、主人公の前方の瓦を砕いて道を断つ。瓦と木片が鋭く弾ける。主人公はすぐに屋根の縁から、真下の神楽殿の裏の開口部へ飛び降りる。
+[END]
+屋根の縁から飛び降りる主人公と、砕けた瓦。
+
+[Shot 11｜10.40~11.40秒]
+[START]
+殿の中を、斜め前の高い位置から広く見下ろす画。奥の壁の前に白い覆い布をかけた奉納棚、左右の柱と壁、手前の開口部が一つの画に入り、主人公の全身は画面の高さの約3分の1。
+[MAIN EVENT]
+主人公が床に不安定に着地してよろめき、前へ逃げようとして奉納棚に阻まれ、横は柱と壁にふさがれる。手前の開口部から舞手が入ってくる。
+[END]
+奉納棚の前の主人公と、開口部の舞手。
+
+[Shot 12｜11.40~12.40秒]
+[START]
+奉納棚を斜め横から見る画。棚にかけた神事の白い覆い布と、その前の主人公の腰から上。
+[MAIN EVENT]
+舞手が鉄扇を振り、棚の覆い布を切り裂く。布が大きく開き、灯りを受けた布片と白金の細かな光が一瞬広がり、棚の上に白い狐の面が現れる。主人公は反射的に面へ手を伸ばす。
+[END]
+狐の面へ伸びる主人公の手。
+
+[Shot 13｜12.40~14.00秒]
+[START]
+狐の面をつかむ主人公を正面から撮る膝上の画。
+[MAIN EVENT]
+主人公が面をつかみ、手を止めずに顔へ運ぶ。舞手は待たず、鉄扇を開きながら距離を詰める。面が顔に完全にはまった瞬間、朱と白金の強い光、狐の輪郭を一瞬思わせる流れる線、巻き上がる布片と紙飾りが一気に最大まで立ち上がり、主人公は狐の面の装束で刀を持った剣士の姿に変わる。光が収まる動きの中で、主人公が舞手へ向き直る。
+[END]
+狐の面で刀を持ち、舞手へ向き直った主人公。
+
+[Shot 14｜14.00~15.20秒]
+[START]
+二人を斜め前から見る全身の画。主人公は画面の左、舞手は画面の右。
+[MAIN EVENT]
+迫ってきた舞手が開いた鉄扇で主人公へ打ちこむ。主人公は刀を扇の軌道へ滑りこませて初めて受け止め、接点から朱と白金の火花が強く弾ける。火花は二人の姿勢と刀と扇を隠さない。主人公は刀の角度と体のひねりで扇を横へ受け流す。
+[END]
+扇を受け流した主人公。
+
+[Shot 15｜15.20~16.40秒]
+[START]
+神楽殿から神楽舞台を、高い斜め上から見下ろす、動かないカメラの引き。舞台の木の床、朱の欄干、奥の止まった屋台と人波が入る。舞台の左寄りに舞手、右手前の殿の中に主人公。
+[MAIN EVENT]
+主人公が一歩も動かないまま、一瞬でその場から姿がなくなる。立っていた所の床板から木くずが爆ぜる。次の瞬間、主人公は舞手のすぐ懐に低く現れ、朱と白金の刀の軌跡が舞手の前を走る。舞手は長い袖を振り抜いて後ろへ跳び、二人は舞台の真ん中で向き合う。
+[END]
+神楽舞台の真ん中で向き合う二人の全身。
+
+[Shot 16｜16.40~17.40秒]
+[START]
+舞台の真上からの俯瞰。舞台の床全体が画面に入り、二人は小さく見える。
+[MAIN EVENT]
+主人公は円を描く神楽の足運び、舞手は逆向きに回る舞で舞台を動き、朱と白金の円弧と、墨色と紫の逆向きの円弧が床の上に描かれる。
+[END]
+逆向きの二つの円弧の上の二人。
+
+[Shot 17｜17.40~18.40秒]
+[START]
+わずかに水平を傾けた中くらいの画。二人の膝上。
+[MAIN EVENT]
+舞手が逆向きの回転を強め、鉄扇と長い袖を違う角度から次々に振りこみ、主人公の刀の軌道を断ち切る。墨色、紫、金の煙の筋が画面を斜めに横切り、主人公は押しこまれて後ろへ下がる。
+[END]
+押しこまれる主人公。
+
+[Shot 18｜18.40~19.40秒]
+[START]
+舞台を斜め上から見る広角。舞台と奥の止まった祭りが入る。
+[MAIN EVENT]
+舞手の長い袖が主人公の軸足を払い、墨色と紫の衝撃が主人公を押す。主人公は舞台の床を低く滑り、片ひざに近い低い姿勢まで崩れる。舞手は袖と鉄扇を広げて迫る。
+[END]
+舞台で低く崩れた主人公と、迫る舞手。
+
+[Shot 19｜19.40~20.40秒]
+[START]
+神楽舞台の木の床板の上の、主人公の白いブーツの大寄り。
+[MAIN EVENT]
+主人公の足に力が集まり、床板がわずかに沈む。舞手の袖が画面の端から迫った一瞬だけ、とてもゆっくりになり、次の瞬間、速さが鋭く戻って、主人公が床板を強く踏みこむ。
+[END]
+床板を踏みこんだブーツ。
+
+[Shot 20｜20.40~21.60秒]
+[START]
+床すれすれの低い広角。舞台全体と二人の全身が入る。
+[MAIN EVENT]
+主人公が踏み鳴らした点から、朱と白金の光の紋様が床一面へ速く広がり、舞台の柱、提灯、布、紙飾りへ一斉に走って揺らす。舞手の袖と墨色の煙が外へはじき飛ばされる。主人公の背後に、白金の光だけでできた巨大な白狐の平たい影が一瞬立ち上がって消える。
+[END]
+立ち上がった主人公と、はじき飛ばされた舞手。
+
+[Shot 21｜21.60~22.80秒]
+[START]
+舞台を斜め下から見上げる引き。舞台の上の夜空と神楽殿の屋根が入る。
+[MAIN EVENT]
+主人公が床を蹴って高く跳び上がり、宙で刀を大きく振りかぶる。真下の舞手が鉄扇を開いて見上げる。朱と白金の軌跡が宙に弧を描く。
+[END]
+宙で刀を振りかぶった主人公と、真下の舞手。
+
+[Shot 22｜22.80~23.80秒]
+[START]
+狐の面と黒い面の大寄り。二つの面が画面の左右から間近に向き合う。
+[MAIN EVENT]
+主人公が舞手の正面に降り立ち、狐の面と黒い漆の面が間近でにらみ合う。舞手の鉄扇と主人公の刀が二人のあいだで交差し、火の粉が散る。
+[END]
+間近でにらみ合う狐の面と黒い面。
+
+[Shot 23｜23.80~25.00秒]
+[START]
+舞台の二人を斜め前から見る、全身が入る画。
+[MAIN EVENT]
+主人公が扇の外側へ刀を滑らせ、黒い面へまっすぐ斬りこむ。刀が黒い面に届く直前の一瞬だけ、とてもゆっくりになり、主人公の姿勢、刀の刃筋、黒い漆の面がはっきり見える。次の瞬間、速さが鋭く戻り、刀が面に確かに届いて、上から下へ縦一本の朱と白金の巨大な斬撃の光が走り、その後ろに尾が何本もある白狐の光の影が一瞬広がる。
+[END]
+斬り抜けた主人公と、縦一本の斬撃の光。
+
+[Shot 24｜25.00~26.00秒]
+[START]
+黒い面の寄り。
+[MAIN EVENT]
+刀が通った線に沿って黒い面に紫のひびが走り、首、長い袖、衣全体へ続けて広がる。舞手は爆発せず、黒と紫と金の紙片、漆の欠片、光の粒へ崩れて消えていく。
+[END]
+崩れて消えていく舞手。
+
+[Shot 25｜26.00~30.00秒]
+[START]
+神楽舞台の上の主人公を正面から撮る、全身が入る画。崩れた欠片が主人公の周りを流れていく。
+[MAIN EVENT]
+主人公が刀を振り抜いた姿勢から片手を高く上げて決め、刀を自然に収める。切らない一つのカメラで、なめらかに後ろへ下がりながら高く上がっていく。主人公の近くの提灯の炎、暖簾、紙飾り、湯気が動き出し、周りの群衆が止まる前の祭りの動きを再開すると同時に、夜空に花火が上がり始める。カメラが上がるにつれて画面の上半分に夜空が広がり、大きな花火がいくつも続けて開いて、祭りの全景と主人公を照らし続ける。
+[END]
+高い位置から見る、夜空の上半分を埋めて開き続ける大きな花火と、その光に照らされた神楽殿、屋台、人波、提灯、小さな主人公。
+
+[SOUND]
+0〜3.4秒は群衆、屋台、布、花火の豊かな祭りの環境音、世界が止まると同時に急に消える。以後は止まった祭りの静けさの中で、鉄扇、鋭い風圧、布が裂ける音、駆け抜ける突風、靴底が石畳と床を滑る音、砂ぼこりと紙飾りが噴き上がる音、瓦、着地、覆い布、覚醒の瞬間の音、刀と鉄扇の金属の接触音、木の床板、火花の音を短くはっきり置く。足踏みは床板を強く打つ音と一瞬の低い衝撃音。とどめは黒い面に届く鋭い斬撃音、面のひびの音、紙片と漆の欠片の崩れる音。26.0秒からは近くの炎、布、湯気の音と群衆のざわめきが戻り、続いて花火の打ち上げと破裂の音が何度も重なって、歓声とともに最後まで続く。台詞なし、ナレーションなし。
+
+[NEGATIVE]
+BGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし、字幕なし、ロゴなし。
+```
+
+</details>
+
+[单页 · Case page](./x-2129055603310125203.md) · [原帖 · Source](https://x.com/ai_lifehack55/status/2129055603310125203)
+
+### 2. [石阶上骑士对决地狱三头犬 · A knight faces Cerberus on the stone steps](./x-2125795267643589086.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @AwajiAqua · 46 赞 · 4 收藏 · 2,136 浏览（2026-12-07 查看）
 
@@ -61,7 +308,42 @@ Keep: the Cerberus is a quadruped in every shot: it always stands, runs and figh
 
 [单页 · Case page](./x-2125795267643589086.md) · [原帖 · Source](https://x.com/AwajiAqua/status/2125795267643589086)
 
-### 2. [天上的门 · The door in the sky](./x-2125650981350428965.md)
+### 3. [银色飞船俯冲进苏醒的外星机器 · A silver spacecraft dives into an awakening alien machine](./x-2128634073547473099.md)
+
+`15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @AllaAisling · 39 赞 · 3 收藏 · 1,658 浏览（2026-12-07 查看）
+
+先用一段话描述主体与场景，再按 0–3s 起头的时间块写 15 秒时间线。
+
+<sub>One paragraph describes the subject and scene, then a 15-second timeline written in blocks that start at 0–3s.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,772 字符）</summary>
+
+```text
+A sleek, recognizable silver single-pilot spacecraft with a pointed aerodynamic nose, swept wings, transparent cockpit and two powerful blue-white rear engines is racing at extreme speed directly toward an enormous circular opening in the surface of an alien planet.
+The opening is not a crater. Beneath the planetary crust is an unimaginable colossal alien machine, awakening.
+15-SECOND BLOCKBUSTER SCIENCE-FICTION SEQUENCE.
+0–3s: The spacecraft performs a violent downward dive toward the opening as the entire planetary surface begins moving. Gigantic circular mechanical structures emerge beneath mountains, rotating with terrifying force. Rivers of incandescent material spiral toward the opening. The camera dives behind the spacecraft, barely keeping pace.
+3–6s: The ship plunges between two enormous rotating metallic rings emerging from the planet. The rings are covered in intricate mechanical structures and glowing energy channels. Massive sections of planetary crust break apart around them. The pilot narrowly avoids a rotating mechanical blade the size of a continent.
+6–10s: The machine suddenly activates. A gigantic beam of concentrated blue-white energy erupts from the centre of the planet, blasting through the atmosphere. The spacecraft rolls sideways and accelerates through the expanding energy field, its engines burning intensely.
+10–13s: The camera swings around the spacecraft as it escapes above the atmosphere. Behind it, an enormous alien mechanical structure unfolds from the planet, revealing an intricate spherical machine larger than the planet itself. Entire continents are being pulled into its rotating rings.
+13–15s: The machine's central eye opens, illuminating the spacecraft and the surrounding debris field. A massive energy pulse races toward the camera. Hard cut at the moment of impact.
+VISUAL DIRECTION:
+Spectacular photorealistic science fiction, monumental alien engineering, extraordinary scale, intricate mechanical detail, believable spacecraft proportions, incandescent planetary destruction, brilliant energy contrasts, deep cinematic blacks and highly detailed space environments.
+CAMERA:
+High-speed pursuit, aggressive banking, extremely close mechanical fly-throughs, fast orbital camera rotation and a breathtaking final reveal. No static shots.
+SOUND:
+Precise, restrained mechanical and environmental sound design. Powerful spacecraft engines, metallic rotational grinding, deep structural vibrations, electrical energy discharge and distant planetary rumbling. No background music, no orchestral soundtrack, no synthetic atmospheric drones, no excessive bass.
+Maintain the same spacecraft design throughout. No abstract vehicle morphing, no cartoon aesthetics, no text, no logos.
+
+Made with MAGI-2 in @openart_ai
+```
+
+</details>
+
+[单页 · Case page](./x-2128634073547473099.md) · [原帖 · Source](https://x.com/AllaAisling/status/2128634073547473099)
+
+### 4. [天上的门 · The door in the sky](./x-2125650981350428965.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Naiknelofar788 · 38 赞 · 8 收藏 · 1,741 浏览（2026-12-07 查看）
 
@@ -85,7 +367,182 @@ Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR 
 
 [单页 · Case page](./x-2125650981350428965.md) · [原帖 · Source](https://x.com/Naiknelofar788/status/2125650981350428965)
 
-### 3. [一镜到底的五种画风 · Five art styles in one continuous take](./x-2125658296052813844.md)
+### 5. [沉入浅水的石之城 · Sunken Stone Town](./x-2125953898360029477.md)
+
+`30s · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @akakuma0219 · 30 赞 · 9 收藏 · 1,950 浏览（2026-12-07 查看）
+
+日文提示词：30 秒、16:9，3DCG 与赛璐璐融合，五张参考图；女孩把巨兽的下颚、前肢、脖子和倾斜钟楼、拱廊当作落脚点。
+
+<sub>Japanese prompt: 30 s, 16:9, 3DCG blended with a cel look, five reference images; a girl uses a giant creature's jaw, forelegs and neck, a leaning bell tower and arched corridors as footholds.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（9,694 字符）</summary>
+
+```text
+30秒・16:9・3DCG とセルルックの融合のアニメーション。浅い水に沈んだ古い石の町で、棘の鉄球の付いた武器を持つ少女が、全長50メートルの長い体の怪物の顎・前脚・首と、傾いた鐘楼とアーチの回廊を足場にして上下左右に跳び回り、体ごと武器を振り回して巨体を打ち、最後に頭頂への一撃で水へ沈める、超高速の立体のバトル。
+
+【映像の質】3DCG とセルルックの融合。立体に組んだ3DCGの空間の、水に沈んだ古い石の町を、面を大きく塗り分けた二〜三段のセルの影と、手描きの筆の塗りのむらで仕上げた背景。形は大きく、色は面で塗り分け、細かすぎる描き込みにしない。色の版がわずかにずれて、物の縁に珊瑚色の細い線がのぞく刷りの手触りが、背景にも人物にも薄くかかる。少女と怪物は添付の絵の描き方のまま、同じ空間の中で立体に動き、背景と同じ光の中で一つの画になる。
+【光と色】光は、どのカットも画面の中の西の霞に沈みかけた低い太陽と、それを映して淡い金に光る水面から来る。太陽を向いた石の面としぶきと水の滴が明るく、太陽に背を向けた面と怪物の体の下は、真っ黒にならない深い青緑の影に沈み、水面に大きな青緑の影が落ちる。少女の髪と上着の縁、怪物の破れたひれの膜と牙の縁、舞い上がるしぶきは、逆光で珊瑚色と金に縁取られて光る。色は白緑の空と霞、くすんだ青緑の影と水、生成りの石を土台に、差し色は怪物のひれと少女の髪の珊瑚色、少女のスカートと深い水の濃紺、太陽と水面の淡い金だけ。黒は締めるが、影の中にも形が残る。カメラが西を向く画では、太陽と光る水面が画の中に入り、少女と怪物は縁が明るく光り、顔と体の形も影の中に読める。北や東を向く画では、低い光が横から当たって、石の面・瓦・怪物の皮の起伏に長い影が刻まれ、少女の顔の片側が暖かく照らされる。真上から見下ろす画では、水面に怪物と少女の青緑の影がくっきり落ちる。
+【レンズ】画角の広いレンズで、近くの物ほど大きく迫って見え、巨体は画面の端からはみ出す。寄りは浅い被写界深度で、ピントは少女の顔と武器の球、怪物の牙と目に合い、奥がなめらかにぼける。引きは奥まで深く、町の全体が読める。逆光の水の粒は丸い玉ボケになり、太陽の側へ向いたカメラには淡い横のフレアと、光る縁のまわりの淡いにじみが出る。巨体を見上げる画は画角のとても広いレンズで、近い牙や爪が画面の端で大きく引き伸ばされ、遠い頭や尾は小さくすぼまって奥行きが深くなる。遠くからの引きは長いレンズで、鐘楼と巨体と町の重なりが詰まって見える。顔の寄りは長いレンズで、背景が大きくぼける。画面の四隅はわずかに暗い。速い振りと速いカメラには強い動きのぶれが出て、背景が流れる。レンズのすぐ前を横切る物も、ピントでぼけずに動きのぶれで流れる。画面全体に細かい粒がごく薄くかかる。
+【空気と特殊効果】水面から立つ薄い霧の層を通る太陽の光が斜めの淡い光の帯になって、手前・中・奥の三つの層を分ける。打つ・噛む・倒れる所では、当たった一点から火花と石の欠片と水しぶきが四方へ弾け、白い水柱と土煙が膨らんで画面を横切り、遅れて細かいしぶきと欠片が降る。水面には打たれた所から波紋が広がり、太陽を映して金のきらめきが揺れる。巨体の近い所の皮・牙・ひれの縁はくっきり、遠い部分は霧に白緑に溶け、町も遠くほど白緑に霞む。
+【質感】鐘楼と回廊は黒ずんだ石灰岩の切り石の積みで、目地に苔と海藻、水際に白い塩の跡、角は欠けている。打たれると角から欠け、切り石が一つずつ外れて落ちる。沈んだ家々はくすんだ赤茶の素焼きの瓦と剥げた漆喰の壁で、瓦は踏まれると割れて欠片が跳ねる。水は淡く濁った浅い海の水で、水の下に石畳と崩れた壁が透け、海藻と木片が浮かぶ。
+
+【動き】
+動きはアニメーションの12の原則で作り、リアルさより画面としての映えとかっこよさを優先する。どの瞬間を切り取っても感情と動きがはっきり伝わるよう、少し動きすぎるくらいに大きく動かす。体は、歩く・振り向く・話す・身を乗り出す瞬間にも小さく潰れて伸びて弾み、跳ぶ・着地する・驚く瞬間は、体そのものが大きく潰れてから伸びる。顔は話す間も動き続け、まばたき・視線の移り・まぶたの細め・眉と頬と口の形で、感情が途切れずに変わる。動きは日本の手描きアニメの作画の作りで、滑らかにつなげず、途中のコマを抜いて、いちばん格好よく見えるポーズへ一気に跳び、そのポーズでタメる。ポーズとポーズの間にタメとスローを置き、コマを間引いた緩急で重さと鋭さを出す。速い振りは、体と持ち物が進む向きへ引き伸ばされ、前の姿の残像が描き込まれて残る。
+当たった瞬間は、体の動きがほんの一瞬だけ止まり、髪と布と火花とカメラの揺れはそのまま続き、次の瞬間にスローを経て一気に振り抜く。
+少女は、重い武器の勢いに体ごと持っていかれ、その勢いを使って宙で向きを変える。振る前は体を後ろへ大きく反らせて球を頭の上か背中へ引き、膝を沈めてため、振る時は腰から肩、腕、柄、球の順にしなって、体ごと縦か横に回って一振りで一打を入れる。攻撃は受けず、跳んでかわすか、低く滑り込んでくぐる。球を足場に打ちつけて体を止め、それを支点に体を振って跳ぶ。走る一歩ごとに体が潰れて伸びて弾み、球は後ろに引きずられて火花を散らす。宙では髪と大きなフードの上着とスカートが動きに遅れてなびき、着地のたびに体が縦に潰れて横に広がる。顔は戦いを楽しんでいて、口の端を上げたにやり、歯を見せた笑い、歯を食いしばって目を細める顔が、出来事ごとに切り替わる。
+怪物は、長い首を後ろへ縮めて喉をふくらませてから、一気にしならせて顎をまっすぐ突き出すか、上から振り下ろす。首はしなって遅れて頭についていき、振り抜いたあとも勢いが巨体に残って揺れ戻る。前脚の爪は水面すれすれを横へ大きな弧で薙ぎ、薙いだ先の石を砕く。長い体はうねって水を押しのけ、打たれると体ごと揺らいで傾き、動くたびに体から水が太い流れになって落ち、網と海藻が遅れて揺れる。
+
+【素材の役割】
+少女は@Image1の添付イラストをそのまま再現する ― 顔、髪、衣装、配色、持ち物、絵の描き方まで変えない。白や灰色の背景と、絵の中の立ち姿と顔の向きは使わない。
+怪物は@Image2の添付イラストをそのまま再現する ― 頭、牙、目、ひれ、皮、網と海藻、配色、絵の描き方まで変えない。絵の中の背景と構図は使わない。
+@Image3 は舞台と背景の参照で、人物は写っていない。添付のまま再現する。構図とカメラの向きは使わず、どの場面もこの絵と同じ画面にはしない。
+@Image4 は舞台と背景の参照で、人物は写っていない。添付のまま再現する。構図とカメラの向きは使わず、どの場面もこの絵と同じ画面にはしない。
+@Image5 は少女の表情の見本。使うのは顔の形の変わり方（目・眉・頬・口）だけで、絵の中の背景・構図・並べ方は使わない。
+
+【舞台】
+浅い水に沈んだ古い石の町の跡。東西約120メートル、南北約80メートルの開けた水面で、怪物の長い体が全部入る。水は通りの所で少女の腰から胸ほどの深さで、広場と運河の所は少女の背丈の約3倍。町の中心から西へ25メートル、北へ10メートルの所に、高さ約30メートル（少女の背丈の約20倍）の古い石の鐘楼が立ち、西へ約12度傾いて、頂が西の水の上へ張り出している。東の面は少し寝た上り坂の石の面。頂は四方にアーチの窓の開いた鐘の部屋と、小さな四角い石の屋根。鐘楼の根元から東へ約60メートル、水の中を一直線に、高さ約10メートルのアーチの回廊が続き、7つのアーチの上は幅3メートルほどの平らな石の通り道。町の南の水面には、沈んだ家々の瓦屋根の棟と壁の上端が、水面から少しだけ点々と出る。怪物の体の下半分は鐘楼の根元に一巻きし、回廊の北側を東へ沿って水に沈み、尾の先は東の水の中にある。首は鐘楼の根元の北から立ち上がる。低い太陽は西の霞の中、鐘楼の向こうにある。打たれるたびに、石の欠片・瓦・折れた牙・破れたひれの膜の切れ端が舞う。
+
+【撮影】
+カメラは基本は町の南の側から北を向いて撮り、画面の左は西（鐘楼と怪物の頭の側）、右は東（回廊の先と怪物の尾の側）、奥は北、手前は南（沈んだ家々の屋根）。怪物の頭はいつも画面の左か左上か左奥、少女はいつも画面の右か右手前にいて、少女は攻める時に画面の左へ向かう。
+
+【登場するもの】
+少女（@Image1）：一人。持ち物は添付のまま ― 右手の指に掛けた輪から伸びるねじれた太い柄と、その先の棘の並んだ丸い鉄の球（直径は少女の背丈の約4分の1）、手から別に垂れる鎖。武器も添付の絵のとおりの形と大きさのまま。
+怪物（@Image2）：一体。全長50メートルの長い体。頭の長さは吻の先から頭の後ろまで約7.5メートルで少女の背丈の約5倍、目は少女の頭より大きく、首の太さは少女の背丈の約3倍。少女の背丈は、怪物の閉じた顎の高さより低い。立ち上がると頭は鐘楼の頂より高い。爪のある前脚がある。
+
+【カット】
+0.0〜2.3秒（主体：怪物の噛みつき。手前の少女の全身から、顎が画を埋める大きさへ・床すれすれの低い見上げ・待ち受けから激しい揺れ）：動画は噛みつきの最中から始まる。カメラは鐘楼の頂の南東の縁、少女のすぐ右後ろの床すれすれから西を見上げる。画面の右の手前に、頂の屋根の上で身を縦に潰して縮める少女の全身。画面の左の奥から、牙の並んだ怪物の開いた顎が少女めがけてまっすぐ迫り、近づくほど画の左3分の2を埋めていく。顎が届く少し前に、縮めた体を縦へ長く伸ばして真上へ跳び、跳ぶ体はコマを抜いて上の姿へ一気に移り、上着とスカートが遅れて跳ね上がる。次の瞬間、顎が一瞬前まで少女の立っていた頂の屋根と鐘の部屋の柱を噛み砕き、切り石と屋根の欠片がレンズのすぐ前を飛び散って、画が激しく揺れる。カメラはそのまま一気に上へ振り、牙の向こうの白緑の空に、にやりと口の端を上げた小さな姿が舞い上がっている。
+2.3〜4.2秒（主体：少女の振り下ろしと吻の接触。少女の全身から当たる所の寄りへ・同じ高さから高い俯瞰へ・一緒に落ちてロール）：カメラは宙の少女の南の横に同じ高さで付く。画面の右半分にその全身、ずっと下に、頂に噛みついたままの怪物の吻。宙の頂点で体を後ろへ大きく反らせ、球を頭の上へ振りかぶったまま一拍ためてから、体ごと縦に一回転して頭から西の下へ落ち、球を振り下ろす。腕と柄が進む向きへ長く引き伸ばされ、振り下ろしはコマを間引いて球が三つの位置へ跳ぶように進み、通った跡に球と腕の形が三つ、薄く重なって残る。カメラは同じ速さで一緒に落ち、下の水面が流れてぶれる。球が怪物の吻の上、鼻の穴の間に入る瞬間、画面が右へギュンと大きく傾き、体がほんの一瞬だけ止まり、髪と上着と火花と画の揺れはそのまま続き、次の瞬間にスローで吻が深くへこんで牙が数本折れて飛び、一気に振り抜く。歯を見せて笑い、振り抜いた勢いのまま吻を蹴って東へ跳ね返り始め、画の傾きが戻る。
+4.2〜5.6秒（主体：怪物の頭が水へ叩きつけられる。頭の全体から水柱へ・水面すれすれの低い見上げ・据えて待ち受け）：一撃の結果の画へカット。カメラは鐘楼の根元の南、水面すれすれから北西を見上げる。打たれた怪物の頭が上から大きく撓んで落ちてきて画の上半分を埋め、首がしなって遅れて落ちてくる。頭は目の前の水へ叩きつけられ、白い水柱が高く立ち上がって、しぶきがレンズまで押し寄せて画の全体を覆う。しぶきの向こうの空の右上を、体を丸めて回る小さな少女が、東の回廊の方へ飛んでいく。
+5.6〜7.6秒（主体：怪物の前脚の薙ぎ。手前の右の少女から、爪が画の上半分を埋める大きさへ・回廊の通り道のすぐ下の低い見上げ・待ち受けから右上へ激しく振る）：着地の画へカット。カメラは回廊の南、通り道の高さのすぐ下から北を見上げる。飛んできた少女が画面の右の手前の通り道に滑り込み、着地で体が縦に潰れて横に広がり、濡れた敷石の上を球を引きずって滑り、片膝をついて画の右3分の1を占める。回廊の向こう（北）の水から怪物の前脚が持ち上がり、爪が水面すれすれから通り道の上へ、画面の左から右へ大きな弧で少女を狙って薙いでくる。爪が届く少し前に、膝を抱えて体を丸めて跳び、コマを抜いて爪の上の姿へ一気に移る。爪は一瞬前まで少女のいた敷石を砕き、アーチの上の石が崩れ落ち、敷石の欠片がレンズのすぐ前を飛ぶ。カメラは爪を越える姿を追って右上へ一気に振り、少女は通り道の上に乗った前脚の手の甲に着く。
+7.6〜9.0秒（主体：少女が怪物の前腕から首の背へ駆ける。少女の全身を画の高さの4割のまま・皮の上すれすれの目の高さ・横に付く）：動作つなぎのカット。カメラは少女の南の横、怪物の皮の上すれすれに付き、同じ速さで画面の左（西）へ進む。少女は手の甲から前腕、肩、首の付け根の背へと駆け上がり、一歩ごとに体が潰れて伸びて弾み、足もとの皮がうねって持ち上がるたびに膝で沈んで跳ねる。球は後ろに引きずられて皮をこすり、火花が散る。レンズのすぐ前を、破れた朱のひれの膜と棘と垂れる網が、右から左へ間を置いて三度横切って流れる。画面の左の奥で、怪物の頭が水から持ち上がり、首をひねってこちらへ振り返り、少女は目を細めてその頭を見る。
+9.0〜10.6秒（主体：怪物の噛み返し。首の背と少女の全身から、顎が画の左半分を埋める大きさへ・首の背の真上から真下を見下ろす・待ち受けから左へ振る）：カット。カメラは首の背の真上、約6メートルの高さから真下を見下ろし、画の上が北、左が西。画の中ほどに、背のひれの列の間を左へ駆ける少女の全身。画面の左の外から、振り返った怪物の顎が少女の背中を狙って振り下ろされ、画の左半分を埋めて迫る。顎が届く少し前に、体を低く長く伸ばして背の上を左へ滑り込み、顎の下をくぐり抜ける。顎は一瞬前まで少女の走っていた背のひれと棘を噛みちぎり、ちぎれた朱の膜の切れ端が舞い上がって、レンズのすぐ前を覆って過ぎる。滑りながら顎を見上げて目を見開き、すぐに口の端を上げる。カメラは抜けていく姿を追って左へ振る。
+10.6〜12.3秒（主体：少女の横殴りと顎の付け根の接触。少女の背中越しの頭から、少女の全身と頭の横へ・目の高さ・当たる所のまわりを周回してロール）：動作つなぎのカット。カメラは少女の背中のすぐ後ろ（東）、目の高さ。奥に、ひれを噛んだままの怪物の頭が画の大半を占める。滑りの先で球を背の皮に打ちつけて体を止め、体が縦に潰れる。それを支点に体を振って跳び上がり、頭の横へ回り込みながら、宙で横に二回転して球を加速する。回るほど体と柄が進む向きへ伸び、残像が重なり、回りはコマを間引いて鋭く跳ぶ。カメラはその間に、当たる所のまわりを少女の背中側から南の横まで大きく回り込み、球の弧がレンズのすぐ前を横切る。回り終えた所で、画面の右の少女の球が、画面の左の怪物の顎の付け根に横から入る。その瞬間、画面が左へ大きく傾き、体がほんの一瞬だけ止まり、髪と火花と画の揺れはそのまま続き、次の瞬間にスローで顎の付け根が深くへこみ、一気に振り抜く。歯を食いしばって目を細めた少女の前で、怪物の頭が画面の左へ打ち飛ばされ、少女はその頭を蹴って同じ左へ跳ぶ。
+12.3〜13.6秒（主体：怪物の頭が鐘楼にぶつかる。鐘楼と頭の引きから土煙が画を埋めるまで・回廊の東の端の上空からの高い俯瞰・据える）：当たった先の画へカット。カメラは回廊の東の端の上空から北西を見下ろす。画面の左半分に傾いた鐘楼、打ち飛ばされた怪物の頭がその中ほどにぶつかり、首が大きく撓む。ぶつかった衝撃で鐘楼の切り石が崩れ落ち、土煙と水の粒が湧き上がって押し寄せる。画面の右から、頭を追って鐘楼へ飛ぶ小さな少女が、体をひねって足を前へ出しながら土煙の中へ入って見えなくなる。土煙はレンズの前まで来て画の全体を覆い、カメラは一瞬、その姿を見失う。
+13.6〜15.4秒（主体：少女が鐘楼の東の面を駆け上がる。土煙の中の石の面から、少女の全身、顔と体が画を埋めるまで・東の面の上の方から真下を見下ろす・捉え直しから待ち受け）：カメラは土煙から一気に鐘楼の東の面へ振って、少女を捉え直す。カメラは東の面の上の方、石の面すれすれから真下を見下ろし、土煙の中から、少女が少し寝た石の面を一直線に駆け上がってくる。石を蹴る一歩ごとに体が潰れて伸び、下を振り返って舌を出して笑う。その下の奥で、怪物の頭が土煙を割って、顎を開いたまま追って昇ってくる。少女はカメラへまっすぐ迫り、顔と体と球が画いっぱいになり、そのままレンズの上をかすめて越えて抜け、手前の顔も球もくっきり見えたまま、画は空になる。
+15.4〜17.0秒（主体：怪物が水から体を持ち上げる。怪物の目の寄りから、頭が画の上の端からはみ出す大きさへ・鐘楼の砕けた頂の低い見上げ・少しずつ寄る）：カット。画は、昇ってきた怪物の白く光る目が画の半分を占める寄りから始まり、カメラが後ろへ下がりながら引いて、鐘楼の砕けた頂の縁に立つ少女の背中のすぐ後ろの低い所から北西を見上げる画になる。怪物は首を後ろへ縮めながら水から体を持ち上げ、頭が鐘楼の頂より高くから見下ろし、頭は画面の左上の端からはみ出す。手前の画面の右下に、球を引き寄せて肩の上へ担ぎ直す少女の背中。体から水が太い流れになって落ち、網と海藻が揺れ、逆光で透けた朱のひれの膜と頭の縁が金に光り、少女の髪とフードが風に揺れ続ける。カメラはこの画のまま、少しずつ寄っていく。
+17.0〜18.2秒（主体：少女の顔。顔と肩の寄り・顔の高さの横から少し前・少しずつ寄る）：カット。長いレンズで撮った少女の横顔の寄りが画面の右半分を占め、顔は画面の左を向き、奥の左に怪物の大きな目が大きくぼけて見える。髪とフードの紐と首輪の南京錠が揺れ続ける。首を少し傾け、目を細めて片方の口の端を上げ、まばたきを一つして、次に目を大きく見開き、歯を見せて笑う。
+18.2〜20.0秒（主体：怪物の頭の振り下ろし。鐘楼と立ち上がった怪物の全体の遠い引き・南東の遠くから回廊の高さの水平・据えて上へわずかに追う）：カット。長いレンズで、町の南東の遠くから北西を見る。画面の左半分に、傾いた鐘楼の全体と、水から立ち上がった怪物の首と頭。鐘楼の頂の上に、小さな少女。怪物は首を大きく後ろへ反らせてため、一気に頭を少女めがけて振り下ろす。頭が届く少し前に、膝を沈めて真上へ跳び、落ちてくる頭の上を越えていく。頭は一瞬前まで少女の立っていた頂を砕き、鐘楼の上の3分の1が水へ崩れ落ちて、白い水柱が立つ。カメラは跳ぶ小さな姿を追って、わずかに上を向く。
+20.0〜21.6秒（主体：少女が宙で体ごと回って球を加速する。少女の全身を画の高さの5割で・少女の南の少し上からの高い俯瞰・一緒に宙にいて画が大きく傾いていく）：動作つなぎのカット。カメラは怪物の頭の上の宙に、少女と一緒にいて、少し上から見下ろす。体を軸に横に三周回り、回るほど速く、球と腕が伸びて残像が重なり、球の弧がレンズのすぐ前を何度も横切る。目を見開き、口を大きく開けて笑う。ずっと下に、上を向いて顎を大きく開く怪物の頭。回る間、画は横倒しへ向かって大きく傾いていき、最後の一周で体を後ろへ大きく反らせて、球を背中へ引いてためる。
+21.6〜23.6秒（主体：少女の振り下ろしと頭頂の接触。少女の上半身と顔を同じ大きさのまま、当たる所の寄りへ・顔の前の下から一緒に落ちる・当たる瞬間にロール）：動作つなぎのカット。カメラは少女の顔の前の少し下に付いて、頭から落ちる少女と一緒に落ち、上半身と顔は画の中ほどで同じ大きさのまま、後ろに空が流れる。下から、怪物の顎が少女を狙って突き上がってくる。牙が届く少し前に、体をひねって縮め、牙がレンズのすぐ前を下から上へ抜けて画を覆い、顎は一瞬前まで少女のいた宙を噛む。そのまま伸び上がって、球を怪物の頭頂、両目の間の上へ真上から振り下ろす。振り下ろしはコマを間引いて球が三つの位置へ跳ぶように進む。球が頭頂に入る瞬間、画面が右へ大きく傾き、体がほんの一瞬だけ止まり、髪と上着と火花と画の揺れはそのまま続き、次の瞬間にスローで頭頂が深くへこみ、怪物の目の光が揺れ、一気に振り抜く。歯を食いしばって目を見開き、振り抜いた反動で頭頂を蹴って、画面の右へ跳ね返り始める。
+23.6〜25.4秒（主体：怪物の体が倒れて回廊を押しつぶす。頭が水に沈む画から、倒れる首と体、しぶきが画の全体を覆うまで・南の沈んだ屋根の上の水面すれすれの低い見上げ・据えて待ち受け）：一撃の結果の画へカット。カメラは南の沈んだ屋根の上、水面すれすれから北を見上げ、手前に赤茶の瓦。画面の左で、目の光が消えかけた怪物の頭が水へ叩き込まれ、首が力なく撓んで、長い体が画面の左から右へ倒れてくる。倒れる体の重みで、回廊のアーチが一つずつ折れて崩れ、白い水柱が次々に立ち、しぶきと砕けた石がレンズの前まで来て画の全体を覆う。しぶきの向こうの画面の右上を、小さな少女が、こちらの屋根の方へ弧を描いて飛んでくる。
+25.4〜27.0秒（主体：少女の着地。誰もいない屋根の画から、手前の右に膝をつく少女へ・南の屋根の棟すれすれの低い水平・据える）：カット。カメラは南の屋根の棟すれすれから北西を見る。初めは誰もいない赤茶の瓦屋根と水面に、細かいしぶきが降り続いている。画面の右上から少女が落ちてきて瓦の上に滑り込み、着地で体が大きく潰れて横に広がり、瓦を割りながら滑る。球を瓦に打ちつけて体を止め、割れた瓦の欠片がレンズの前へ跳ねる。カメラのすぐ右前で片膝をつき、画の右3分の1を占める。
+27.0〜30秒（主体：少女の立ち上がり。少女の膝から上から、少女の全身と奥の怪物の全身へ・屋根の上の低い所・回り込みながら引いて上がる）：動作つなぎのカット。カメラは少女のまわりを、南東へ回り込みながら後ろへ引いて少し上がっていく。画面の右半分に、膝を伸ばして立ち上がる少女。立ち上がる間も体が小さく弾み、球を引きずって肩をすくめ、首を傾ける。引くにつれて、奥に、崩れた回廊の上へ倒れて半分水に沈んだ怪物の長い体の全体と、上の3分の1を失った傾いた鐘楼が見えてくる。倒れた怪物の上に細かいしぶきが降り続け、ちぎれたひれの切れ端が漂い、水面のさざ波が揺れ続ける。回り込む途中で太陽が画に入り、淡い横のフレアがかかる。頬の絆創膏のある顔を前に向けたまま、目だけをカメラの方へ流して、口の端を上げてにやりと笑う。
+
+【音】
+音楽は一切入れない。聞こえるのは効果音だけ ― 怪物の顎が石を噛み砕く硬い音、牙が折れて飛ぶ乾いた音、球が皮と骨に入る重く鈍い打撃音、鎖と柄がきしむ金属の音、球が石と瓦を引きずる擦れる音と火花の弾ける音、前脚の爪が石を砕く轟音、切り石が崩れ落ちる響き、水柱が立つ重い水の音と降るしぶきの音、怪物の喉の低いうなりと吠え声、体から落ちる水の音、少女の短い笑い声と息、風を切る鋭い音。
+
+【まとめ】
+沈んだ石の町を、西の低い太陽の逆光と淡い金の水面、白緑の霞、青緑の影、珊瑚色と濃紺の差し色で描いた、3DCG とセルルックの融合のアニメーション。少女は@Image1、怪物は@Image2の添付のまま、舞台は@Image3・@Image4、少女の表情の変わり方は@Image5。字幕・文字は入れない。
+```
+
+</details>
+
+[单页 · Case page](./x-2125953898360029477.md) · [原帖 · Source](https://x.com/akakuma0219/status/2125953898360029477)
+
+### 6. [暮色草地上的法师对红色幽灵 · A wizard against a red wraith in a twilight meadow](./x-2127854969743352141.md)
+
+`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @0xKiriKev · 22 赞 · 3 收藏 · 960 浏览（2026-12-07 查看）
+
+头部先写类型、16:9、约 15 秒和两个 7.5 秒镜头；CHARACTERS 段写明用参考图锁定角色，两个镜头必须保持相同角色、场景和调色。
+
+<sub>A header sets genre, 16:9, about 15 s and two 7.5-second shots; a CHARACTERS block says to lock them with reference images, and the same characters, location and grade are required in both shots.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,298 字符）</summary>
+
+```text
+Cinematic dark-fantasy battle, 16:9, ~15s, built in 2 hyper-dynamic shots (7.5s each). Same characters, location, and color grade in every shot.
+CHARACTERS (lock with reference images):
+- WIZARD: wizard from the @ima@[Image 1](image_1). Wields a gnarled wooden staff topped with a glowing, faceted yellow crystal. Moves fast and low through the grass, darting, rolling, and snapping his staff to cast rapid nature magic on the move.
+- RED WRAITH: floating skeletal spirit, bone-white skull, swirling crimson smoke and tattered blood-red rags for a body (no legs). Ribcage glows molten red-orange like burning embers inside. Rusted chains hang from bony wrists, long clawed fingers. Leaves a trail of red ash and embers. Eyes flare bright crimson when enraged.
+LOCATION: vast, overgrown grassy meadow surrounded by crumbling, mossy stone cottages with collapsed thatched roofs and shattered wooden fences. Tall wild grass whips violently in the wind. Overcast twilight sky with bruised purple clouds and low, moody golden light breaking through the horizon.
+LOOK: photoreal, AAA game-cinematic. Rich moody emerald-greens and deep earthy shadows, contrasting sharply against the vivid yellow crystal glow and the burning crimson light of the wraith. Anamorphic lens, shallow depth of field, heavy motion blur, dynamic handheld chase camera that whips, dives, and orbits rapidly with the action. Flying blades of grass, pollen, dirt clods, and glowing red embers in every shot.
+SHOT 1 (0–7.5s): Wide low-angle whip-pan through tall grass. The Red Wraith dives at breakneck speed out of crimson smoke, swinging its rusted chains. The wizard ducks low and rolls sideways as the chains shred the grass and smash a stone cottage wall behind him—stones explode. Mid-roll, he slams his wooden staff into the dirt; the yellow crystal flashes, and thick roots snap upward in a split second, snagging the wraith's arm. Fast push-in as the wizard springs to his feet, swinging his staff in a blur to smack the trapped skull; red embers burst out on impact before the wraith tears free in a shriek of crimson smoke.
+SHOT 2 (7.5–15s): The wraith blasts backward, hurling a volley of jagged red smoke spikes. The wizard sprints low across the meadow, camera racing right behind his shoulder as he weaves between exploding dirt clods, flicking his staff to raise quick shields of woven grass and thorny vines that deflect the hits. He vaults off a mossy cottage wall into a high mid-air dive, yellow crystal blazing blindingly bright. The wraith swells into a towering crimson-draped skeletal demon, eyes flaring red, lunging straight up to meet him. Mid-air collision: blazing yellow nature energy slams directly into the molten red ribcage, triggering a shockwave of grass, ash, and sparks straight toward the lens. Hard cut to black.
+SOUND (premium, loud, crisp, full-range, never muffled): high-tempo epic orchestral score with thunderous taiko drums and low brass, hitting hard on every dodge, snap, and clash. Whipping wind and grass, sharp metallic chain clatter, rapid earthy thuds and snapping wood as roots erupt instantly. Explosive stone impacts, blazing crystal energy hum, and a distorted demonic wraith scream with a reverb tail. Wide stereo field, punchy transients, cinema-trailer mix. No dialogue.
+```
+
+</details>
+
+[单页 · Case page](./x-2127854969743352141.md) · [原帖 · Source](https://x.com/0xKiriKev/status/2127854969743352141)
+
+### 7. [黎明林间的木质精灵女王 · The wooden faerie queen at dawn](./x-2125709346759929957.md)
+
+`时长未写 · 4:3 · 参考驱动 · 英文提示词` · 社区 · X · @maxescu · 17 赞 · 10 收藏 · 1,677 浏览（2026-12-07 查看）
+
+先用 [Generation Goal] 段交代目标，再写十个镜头、15 个时间戳，4:3 画幅，带参考图和音频部分。
+
+<sub>A [Generation Goal] paragraph first, then ten shots and 15 timestamps in 4:3, with reference images and an audio part.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（11,078 字符）</summary>
+
+```text
+[Generation Goal]
+Dawn in an ancient forest glade: the Wooden Faerie Queen kneels beside a glowing seed pod, helps a tiny newborn sapling sprite out into the world, steadies its first wobbling steps, and then guides it to press its feet into the earth beside hers, until roots grow from both of them into the ground and golden light runs out through the soil, waking the whole glade: the youngling has become one with the mother land. A premium 3D animated feature fantasy in ten shots, cutting between intimate close-ups and the glade awakening around them, played for wonder, gentleness and a bond between guide and newborn.
+
+[Characters]
+[image1] as QUEEN ASHWEN's complete design: the supplied model sheet shows the same single character from the front, the side, the back and in a face close-up; every view is Queen Ashwen, and every detail is copied from it one to one. Queen Ashwen is a tall, slender faerie whose body is grown from wood. Her head is smooth, pale ivory and porcelain-like, completely hairless and doll-smooth, with small pointed elfin ears, large almond-shaped deep-black eyes, a small fine nose and a small calm mouth; her expression is serene and ancient. From the top of her head rise two wide clusters of pale, bleached, many-forked branches like driftwood antlers. Her neck, shoulders, arms and whole figure are made of countless twisting strands of pale grey-beige driftwood and root, wound together like muscle and flowing into a long, close-fitting gown of twisting wood that flares at the floor into a spreading base of roots. Her arms are long and slender with long wooden fingers. Four translucent wings rise from her back, two large and two small, pale gold and veined, glowing warmly at their edges. Original English voice: a soft, deep, airy alto, like wind in old timber.
+
+THE YOUNGLING, a newborn sapling sprite without a sheet, designed in the same 3D style and clearly different from the Queen: tiny, only as tall as her knee, with a round head and a smooth face of warm acorn-brown bark, two big round amber eyes with long lashes, a little button nose, and a single bright-green leaf curling up from the top of its head. Its small body is made of soft, tender green shoots and young green bark, with stubby fingers and two crumpled, damp, pale-green wings folded against its back. Wholesome, wide-eyed and curious. Original English voice: a tiny, breathy, wondering voice.
+
+Exactly two characters appear: Queen Ashwen and the Youngling. Small forest life (fireflies, moths, a deer far off, birds) may move in the glade, but no other characters. The model sheet's backdrop, layout, labels and lettering never appear in the film.
+
+[Global Settings]
+LOOK. A premium 3D animated feature film. The whole world is rebuilt as dimensional CGI with sculpted, rounded forms, real volume and depth. The Queen keeps the palette of the supplied sheet, pale driftwood beige, ivory and glowing gold, set inside a forest of mossy greens, deep browns and soft dawn rose. Physically based materials respond believably: twisted grain and fibre in her wood, polished porcelain on her face, sheer veined wing membranes, soft moss, rich dark soil, dew on fern fronds, damp tender shoots, cracked seed-pod husk. Fine micro-detail everywhere: grain, cracks, dust, tiny roots and pollen. Soft cinematic global illumination from the dawn sun breaking through the canopy in long shafts, gentle ambient occlusion among the roots, subtle subsurface scattering glowing through leaves, wings and the Youngling's shoots, realistic soft shadow falloff, warm rim light. When the roots take, threads of golden light travel through the soil and up into plants. Shallow depth of field, light volumetric mist and pollen drifting in the sun shafts. Stylized realism in the spirit of a top-tier animation studio, polished high-end render, ultra detailed and crisp.
+
+PLACE AND SCREEN DIRECTION. A round glade in an ancient old-growth forest at dawn, ringed by colossal mossy oaks with huge roots, ferns and mushrooms on the floor, a carpet of moss and fallen leaves, closed flowers and curled fern heads. In the centre, a seed pod the size of a melon, ribbed and bronze, glows softly from inside. Queen Ashwen kneels at screen-right of the pod; the Youngling emerges and stands at screen-left, facing her. No lettering anywhere.
+
+CAMERA AND EDIT. Ten shots joined by gentle hard cuts. Close-ups sit low near the ground at the Youngling's eye level; the wide shots of the awakening glade rise and glide outward. Every shot starts with its action already under way, and a wide is always followed by a medium or a close-up.
+
+PERFORMANCE. Alive, tender acting. The Youngling behaves like a newborn creature discovering the world: blinking at the light, flinching at a sound, trembling knees, curling its fingers, wobbling, gasping, then giggling with delight. Queen Ashwen moves with ancient, patient grace and real warmth: she tilts her head, extends a long wooden finger for it to grip, steadies it with both hands, kneels to its level, and her porcelain face softens into a proud, loving smile. Their chemistry is mother and newborn, guide and follower. Every spoken line shows on the face before the first word, and whoever listens reacts all through it. Lips in sync; each scripted line is spoken once, clearly and in full.
+
+SOUND. Recorded like a documentary on location with on-set microphones only: what happens in frame, the forest around it, breath and the voices. Between those sounds there is only the ambience of the place: dawn birdsong calls, creaking branches, dripping dew, a gentle breeze in the leaves.
+
+[Stage 1] 0-6s. The pod.
+Shot 1 (0-3s) · Wide shot gliding into the glade through shafts of dawn light and drifting pollen. At its centre the bronze seed pod glows on the moss, and Queen Ashwen kneels beside it, wings softly glowing, her long wooden fingers resting on its ribbed husk.
+Shot 2 (3-6s) · Close-up at ground level. The husk cracks along its ribs and peels open under her fingertips; inside, curled up and damp, the Youngling uncurls, its leaf springing up, its big amber eyes blinking open at the light.
+Primary event: the Queen opens the pod and the Youngling is born.
+End state: the Youngling sits blinking in the open husk, the Queen leaning over it.
+
+[Stage 2] 6-12s. First steps.
+Shot 3 (6-9s) · Close-up of Queen Ashwen's porcelain face, tilted, black eyes gentle, a warm smile spreading as she reaches out one long finger. Queen Ashwen, English, soft as wind: {Do not be afraid, little one.}
+Shot 4 (9-12s) · Medium shot. The Youngling grips her finger with both stubby hands, climbs out of the husk and wobbles to its feet on the moss, knees shaking; it lurches, she steadies it with both hands, and it lets out a startled little giggle.
+Primary event: the Youngling takes its first steps with the Queen's help.
+End state: the Youngling stands on the moss at screen-left, holding her finger.
+
+[Stage 3] 12-18s. The earth.
+Shot 5 (12-15s) · Medium two-shot low to the ground. The Queen kneels lower and presses her own wooden palm flat to the soil, then gently guides the Youngling's small hand down beside hers; its eyes go wide at the touch. Queen Ashwen, English, warm and low: {Feel her? The land breathes for you.}
+Shot 6 (15-18s) · Close insert of their feet side by side in the dark soil: her root-woven base and its tiny green feet. Fine roots begin to curl out of both of them, threading down into the earth together, tips glowing gold.
+Primary event: the Queen and the Youngling begin to root into the earth together.
+End state: roots from both of them reach into the soil, glowing.
+
+[Stage 4] 18-24s. The awakening.
+Shot 7 (18-21s) · Close-up of the Youngling, morning sun dappling its bark face, its leaf trembling as the soil under it stirs, a gasp of wonder. The Youngling, English, tiny and amazed: {She's warm!}
+Shot 8 (21-24s) · Wide shot rising over the glade. The moss and soil ripple and crack as roots spread outward from their joined feet like a branching map, and wherever they reach, curled ferns unroll with a rustle, closed flowers split open, a startled frog hops off a stone, and moths lift from the grass in the dawn air.
+Primary event: the whole glade wakes as the bond is made.
+End state: the glade is in bloom around the two of them.
+
+[Stage 5] 24-30s. Belonging.
+Shot 9 (24-27s) · Medium shot. The Youngling's crumpled damp wings unfold, dry and pale green, and it flutters them in delight; Queen Ashwen laughs softly and touches her brow to the top of its head beside the leaf.
+Shot 10 (27-30s) · Close two-shot as the sun breaks fully through the canopy behind them. The Youngling looks up into the Queen's face with shining amber eyes. The Youngling, English, wondering, a first word: {Mother.} The Queen's porcelain face breaks into a proud, tender smile, and she wraps one great golden wing around it. The film ends on this shot: the picture stays bright and fully lit by the dawn and both keep moving right up to the last frame.
+Primary event: the Youngling knows where it belongs.
+End state: rooted side by side in the blooming glade, the Queen's wing around the Youngling, at sunrise.
+
+[Audio]
+Use [audio1] as the sound-world reference only: a raw location effects recording of leaves, insects and air with no music in it; match that plain, music-free texture and do not copy its events or voices.
+<dawn birdsong in the canopy>, <dew dripping from leaves>, <a seed husk cracking open>, <a tiny gasp and a giggle>, <moss crunching under small feet>, <soil shifting as roots spread>, <a deep warm creak of wood>, <ferns unrolling with a soft rustle>, <flowers opening with faint pops>, <moths and fireflies fluttering>, <a breeze moving through the glade>, <damp wings unfolding>. Every word of speech is in English. Scripted speakers one at a time: Queen Ashwen two lines, the Youngling two lines. No other speech, no narration, no subtitles. No music of any kind at any point: no score, no song, no instruments, no choir, no humming, no swelling chords or magical shimmer tones when the roots grow or the glade lights up; only the sounds made by what is on screen. Between sounds the glade holds only its own quiet: leaves stirring, water dripping, insects, soft breathing, creaking wood. 
+
+[Maintain Consistency]
+Queen Ashwen keeps exactly the design of the supplied sheet in every shot: the hairless ivory porcelain head with small pointed ears and large black almond eyes, the two clusters of pale driftwood branches rising from her head, the body and long gown of twisting pale driftwood and root flaring into a root base, the long wooden fingers, and the four glowing golden veined wings. The Youngling keeps its acorn-brown bark face, amber eyes, single green leaf and green-shoot body; its wings are crumpled until shot 9 and open after it. The Youngling is always at screen-left, the Queen at screen-right. Dawn light in every shot. Do not introduce other faeries, people, lettering, logos, subtitles or captions. Do not introduce night, fire, danger, or any change to the Queen's design.
+```
+
+</details>
+
+[单页 · Case page](./x-2125709346759929957.md) · [原帖 · Source](https://x.com/maxescu/status/2125709346759929957)
+
+### 8. [一镜到底的五种画风 · Five art styles in one continuous take](./x-2125658296052813844.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Dheepanratnam · 7 赞 · 1 收藏 · 618 浏览（2026-12-07 查看）
 
@@ -115,7 +572,333 @@ Audio: steady soft wind throughout and a single gentle solo piano melody that sl
 
 [单页 · Case page](./x-2125658296052813844.md) · [原帖 · Source](https://x.com/Dheepanratnam/status/2125658296052813844)
 
-### 4. [30 秒一镜到底 · 30-Second Single Take](./higgsfield-guide-10.md)
+### 9. [Skyfall Protocol：十镜头 21:9 科幻动作 · Skyfall Protocol in ten timed shots](./x-2125765023653843175.md)
+
+`30s · 21:9 · 文生视频 · 中文提示词` · 社区 · X · @MaAyyoub · 5 赞 · 0 收藏 · 306 浏览（2026-12-07 查看）
+
+中文提示词，用 # global_caption 和 core_caption 分段：十个镜头、21:9、九个定时切点，并带音频段。
+
+<sub>Chinese prompt with # global_caption and core_caption headings: ten shots in 21:9 with nine timed cuts, plus an audio section.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（7,660 字符）</summary>
+
+```text
+# global_caption
+
+core_caption:一段30秒、由10个镜头组成的电影级真人实拍科幻动作段落：一台红眼刃臂的黑曜石螳螂机甲从暴风云中坠落到雨夜霓虹城市的高架公路上，一架黑色战斗机在空中变形为炮铜色骑士机甲，两者挥刃对决，直到骑士将螳螂斩倒，情绪从震惊走向胜利。
+format_and_structure:30秒，21:9，实时运动。10个镜头，硬切点在2.6秒、7.4秒、10.0秒、13.6秒、15.6秒、18.4秒、23.6秒、26.6秒和28.6秒。
+narrative_and_emotional_design:安静的雨夜，然后螳螂坠地苏醒，战斗机赶到变形，双方对峙交锋，骑士一斩定胜负；情绪由体量、光线和配乐承载。
+visual_design:商业大片胶片质感，变形宽银幕，胶片颗粒；深蓝与黑色夜景，品红和青色霓虹，橙色火花，红色机甲眼睛，高反差，湿润反光的表面；主光来自霓虹和路灯，雨丝和金属上有硬轮廓光；广角表现体量，特写用85mm焦段，亮光处有水平光晕；大雨，路面蒸汽。
+audio_design:持续的大雨声；音效与画面事件对应：撞击、变形机械声、刀刃交击、倒地声；音乐：约120 BPM的管弦电子混合动作配乐，深沉鼓点和低音铜管；无对白。
+
+continuity_requirements:红眼刃臂的黑曜石螳螂机甲始终是黑色装甲、两条刃臂和两只红眼 | 带金色面罩的炮铜色骑士机甲成形后始终是深灰装甲、金色面罩和右臂长刃 | 两者同框时螳螂在左、骑士在右 | 每个镜头都在下雨
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_mantis
+reference_type:character
+label:螳螂
+role:从天而降并最终被击败的入侵者。
+description:红眼刃臂的黑曜石螳螂机甲
+appearance_or_design:约一百米高的昆虫形机甲，光亮的黑色装甲板，接缝透出细红光，三角形头部有两只大红眼，四条细腿带钢爪，胸前两条锯齿长刃前臂。
+
+## reference_bank2
+
+reference_identifier:ref_knight
+reference_type:character
+label:骑士
+role:以战斗机形态赶到并赢得对决的守护者。
+description:带金色面罩的炮铜色骑士机甲
+appearance_or_design:先是一架哑光黑色三角翼战斗机，有金色座舱罩；变形后是约八十米高的人形机甲，深灰装甲，机翼构成肩部，头盔有发光金色面罩，右前臂可滑出一把直长刃。
+
+## reference_bank3
+
+reference_identifier:ref_city
+reference_type:setting
+label:霓虹城市
+role:战场。
+description:雨水浸透、有一条八车道高架公路的霓虹城市
+appearance_or_design:夜晚密集的高楼，挂满没有文字的品红和青色霓虹，一条架在立柱上的八车道高架公路笔直穿过楼群，路上无车，湿沥青倒映霓虹。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_red_streak
+
+time_range_seconds:0.0 | 2.6
+scene_reference_identifier:ref_city
+shot_caption:雨水浸透、有一条八车道高架公路的霓虹城市在暴风雨中一片寂静；一道红光撕开低垂的云层，朝高架公路坠落；红光在下落中越来越亮。
+camera_lighting_and_composition:全景，正面，在公路上的低角度，35mm广角，大景深；固定机位；公路在楼群之间通向画面中央，云层在上方三分之一；红光是画面中最亮的点。
+motion_and_physical_logic:雨垂直落下。0.8秒起红光以稳定速度从画面顶部落向公路远端。
+
+reference_identifiers:ref_city | ref_mantis
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline2
+
+shot_identifier:shot_02_impact
+
+time_range_seconds:2.6 | 7.4
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲重重砸落在公路上，呈蹲伏姿态；混凝土在它的爪下开裂，一圈雨水和尘土向外炸开；尘土落定后它抬起头，两只红眼亮起，盯着公路远方。
+camera_lighting_and_composition:全景，左前方，低角度，35mm广角；固定机位；螳螂在左半边，公路在它身后延伸；楼宇的霓虹光照在它湿润的黑色装甲上。
+motion_and_physical_logic:2.8秒它的爪子砸在沥青上。路面向外开裂，一圈水和尘土扩散后落下。身体沉入蹲伏，3.6秒停住。5.4秒到6.2秒头部抬起，6.2秒红眼亮起。
+
+reference_identifiers:ref_mantis | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_impact
+
+## shot_timeline3
+
+shot_identifier:shot_04_jet_arrives
+
+time_range_seconds:7.4 | 10.0
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲，此时仍是战斗机形态，在楼群之间低空飞向高架公路；它倾斜转弯一次，然后在公路上方改平。
+camera_lighting_and_composition:全景，左后方，与战斗机同高的平视角度，35mm广角；以战斗机的速度在其后方跟拍；霓虹楼宇从两侧飞掠而过；金色座舱罩反射着霓虹。
+motion_and_physical_logic:战斗机直线飞行。8.2秒向右倾斜转弯，9.2秒改平。雨丝划过机翼。尾焰留下一道发光的轨迹。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline4
+
+shot_identifier:shot_05_transformation
+
+time_range_seconds:10.0 | 13.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲在公路上方展开；机翼向后折成肩部，双腿向下摆出，躯干立起；它以蹲伏姿态落在公路右侧。
+camera_lighting_and_composition:中景，右侧面，低角度，35mm广角；缓慢向下摇，跟随机甲落到路面；霓虹光在移动的装甲板上闪烁。
+motion_and_physical_logic:第一阶段，10.2秒到11.0秒：机翼向后摆并锁定为肩部。第二阶段，11.0秒到11.8秒：两条腿从机身向下展开。第三阶段，11.8秒到12.6秒：躯干立起，头盔从机头升起。12.8秒双脚落地，身体沉入蹲伏。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_transform
+
+## shot_timeline5
+
+shot_identifier:shot_06_visor_blade
+
+time_range_seconds:13.6 | 15.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲；金色面罩亮起，一把笔直的长刃从右前臂滑出；它把刃低垂持住。
+camera_lighting_and_composition:特写，左前方，平视角度，85mm焦段，浅景深；固定机位；焦点先在面罩上，随后是右下方的刃口；青色霓虹映在灰色装甲上。
+motion_and_physical_logic:13.8秒面罩亮起金光。14.2秒到15.0秒长刃滑出到全长后停住。雨水从刃上流下。
+
+reference_identifiers:ref_knight
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_transform
+
+## shot_timeline6
+
+shot_identifier:shot_07_standoff
+
+time_range_seconds:15.6 | 18.4
+scene_reference_identifier:ref_city
+shot_caption:切到霓虹高楼之间的高架公路；红眼刃臂的黑曜石螳螂机甲站在左边，带金色面罩的炮铜色骑士机甲站在右边，相隔很远，彼此对峙；螳螂展开两条刃臂；双方保持不动。
+camera_lighting_and_composition:全景，右侧面，与路面同高的平视角度，35mm广角，大景深；固定机位；完全对称的构图，公路横贯画面，背后是楼群；左边是红眼，右边是金色面罩。
+motion_and_physical_logic:16.2秒到17.2秒螳螂把刃臂向外向上展开。两者之间的沥青上升起蒸汽。雨垂直落下。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline7
+
+shot_identifier:shot_08_clash
+
+time_range_seconds:18.4 | 23.6
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲和带金色面罩的炮铜色骑士机甲沿公路冲向对方；螳螂用右刃向下劈，骑士在画面中央用刃挡住；火花迸出，两把刃死死抵住。
+camera_lighting_and_composition:全景，正面，在路面上的低角度，35mm广角；固定机位；螳螂在左，骑士在右，在中央相遇；迸发的橙色火花照亮两台机甲。
+motion_and_physical_logic:18.6秒到19.6秒双方迈着三步沉重的步子向前冲，每一步都踩裂路面。19.8秒两刃相接。火花一次性向外喷溅后落下。双方身体停住，刃抵着刃，微微颤抖，雨水打在灼热的金属上化成蒸汽，一直僵持到23.6秒。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_clash
+
+## shot_timeline8
+
+shot_identifier:shot_10_decisive_cut
+
+time_range_seconds:23.6 | 26.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲从僵持中扭身脱出，把刃向上挥斩；红眼刃臂的黑曜石螳螂机甲的右刃前臂被斩断，落在公路上；骑士最后把刃高高举起。
+camera_lighting_and_composition:中景，左侧面，低角度，35mm广角；固定机位；骑士在右半边，螳螂在左半边；斩口处一道明亮的火花线。
+motion_and_physical_logic:23.8秒骑士向右跨步。24.2秒到24.8秒它的刃从低向高挥过。24.8秒螳螂的前臂断开落下，25.6秒砸在路面上弹起一次。骑士保持举刃。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_clash
+
+## shot_timeline9
+
+shot_identifier:shot_11_collapse
+
+time_range_seconds:26.6 | 28.6
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲向前倒在公路上；它的红眼熄灭；它静静躺在飞溅的水花中。
+camera_lighting_and_composition:全景，左前方，贴近路面的低角度，35mm广角；固定机位；身体朝摄影机倒下；撞击激起一道雨水浪。
+motion_and_physical_logic:26.8秒到27.6秒身体向前倾倒。27.6秒砸在沥青上，水一次性向外溅成一道浪。28.0秒眼睛暗下去。
+
+reference_identifiers:ref_mantis | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_collapse
+
+## shot_timeline10
+
+shot_identifier:shot_12_knight_stands
+
+time_range_seconds:28.6 | 30.0
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲独自站在雨中的公路上，刃已垂下，身后是霓虹高楼；最后一秒它保持不动。
+camera_lighting_and_composition:全景，正面，低角度，35mm广角，大景深；固定机位；骑士在画面中央，金色面罩是最亮的点，湿润的路面倒映着它的轮廓。
+motion_and_physical_logic:28.8秒刃垂到身侧。装甲上升起蒸汽。雨水从肩上流下。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_rain_bed
+event_type:ambient
+
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_city
+audio_caption:持续的大雨声和远处城市嗡鸣。
+synchronization_note:贯穿全片。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_score
+event_type:music
+
+time_range_seconds:0.0 | 30.0
+audio_caption:约120 BPM的动作配乐：合成器脉冲开场，撞击时鼓点进入，交锋时重击，斩击时终止和弦。
+synchronization_note:鼓点在2.8秒，重击在19.8秒，终止和弦在24.8秒。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_impact
+event_type:sound effect
+
+time_range_seconds:2.6 | 4.2
+source_reference_identifier:ref_mantis
+audio_caption:音爆接着巨大的金属撞击和沥青开裂声。
+synchronization_note:落在2.8秒爪子触地。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_transform
+event_type:sound effect
+
+time_range_seconds:10.2 | 15.0
+source_reference_identifier:ref_knight
+audio_caption:装甲板锁定的机械声、液压声、落地声和刃滑出的金属鸣响。
+synchronization_note:落地声在12.8秒，刃鸣在14.2秒。
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_clash
+event_type:sound effect
+
+time_range_seconds:19.8 | 25.6
+source_reference_identifier:ref_knight
+audio_caption:钢铁相击的鸣响、刃相抵的摩擦声、斩切声和断臂落地声。
+synchronization_note:交击在19.8秒，斩切在24.8秒，落地在25.6秒。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_collapse
+event_type:sound effect
+
+time_range_seconds:27.6 | 28.6
+source_reference_identifier:ref_mantis
+audio_caption:巨大金属身躯砸在湿沥青上的轰响和水花声。
+synchronization_note:落在27.6秒。
+
+generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面文字：0个 | 风格：照片级真实的电影真人实拍 | 只有两台机甲，没有人和车辆
+```
+
+</details>
+
+[单页 · Case page](./x-2125765023653843175.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2125765023653843175)
+
+### 10. [观景台上的巨大黑鸟 · A giant black bird on the observation deck](./x-2125963692999328074.md)
+
+`15s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @MinaminAiXX · 4 赞 · 1 收藏 · 473 浏览（2026-12-07 查看）
+
+日文，不到 900 字符：先写画质块（15 秒、16:9、35mm 变形宽银幕、172.8° 快门），再写人物、怪兽与位置，最后四个时间戳。
+
+<sub>Japanese, under 900 characters: a look block first (15 s, 16:9, 35 mm anamorphic, 172.8° shutter), then characters, creature and positions, then four timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（881 字符）</summary>
+
+```text
+【尺・ルック】
+15秒、16:9、4K、24fps、172.8°シャッター。35mmアナモフィック。嵐の青黒、雨に濡れた展望台、眼下の暖色の街灯。稲妻を逆光に使い、羽軸と翼端のしなりを一瞬だけ見せる。
+【人物・怪獣・位置】
+添付画像の成人女性。顔、金髪のハーフアップ、ベージュスーツ、白シャツ、パンプスを固定。怪獣は翼幅160m、黒い羽根と白い頭冠を持つ巨鳥1体。翼竜編と異なる、羽毛の厚みと一枚ずつのずれが見える翼。キリスト像は奥左、山側の空は右。観光客は展望台から階段を下り、彼女は坂を上る。
+【カット1｜0.0–3.4秒｜25mm・像の肩に近い高所から緩く降下】
+腕を広げた像と展望台を見せる。最初は巨鳥の背を山の暗部に溶かす。次の羽ばたきで山の下から白い頭冠と両翼がせり上がる。風圧の到達に合わせて展望台の雨が斜めに倒れ、観光客が手すりへ寄りながら階段へ逃げる。
+【カット2｜3.4–6.1秒｜75mm・横顔、抑えた手持ち】
+突風が来るたび髪が唇に貼りつく。彼女は短く顔を伏せ、目だけを残して怪獣の滑空方向を測る。大きな羽ばたきが止まり、風の音の質が変わったところで顔を上げる。
+【カット3｜6.1–10.0秒｜28mm・階段の下から背後を追走】
+彼女が観光客と逆方向へ上る。巨鳥は羽ばたきを止め、翼を広げたまま展望台へ降りる。彼女が踊り場で踏み止まると、足元の水が円形に広がる。そこから右側だけに細い上昇気流が立ち、飛沫が縦の線を描く。
+【カット4｜10.0–15.0秒｜40mm・踊り場の横を移動、翼を追って上へティルト】
+上昇気流が巨鳥の片翼の下に入り、翼端がしなる。胴体がゆっくり傾き、もう片方の翼が展望台の上をかすめる。彼女は片膝を曲げて風圧に耐え、翼が通り過ぎると立ち上がる。巨鳥は山側へ大きく旋回。稲光で像、羽根の列、彼女の立ち姿が一つの画面に浮かぶ。
+【音・連続性】
+暴風と雨、手すりの振動、階段の足音。滑空に入ったら羽ばたきの低音が消え、接近する風切り音が上がる。反撃は片翼の上昇から胴体の傾きへつなぐ。BGM、字幕、透かし、流血なし。
+```
+
+</details>
+
+[单页 · Case page](./x-2125963692999328074.md) · [原帖 · Source](https://x.com/MinaminAiXX/status/2125963692999328074)
+
+### 11. [目击者手机拍下的纽约上空巨舰 · Eyewitness phone footage of a giant ship over New York](./x-2127860449534202061.md)
+
+`30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @Nick_mmmAI · 2 赞 · 0 收藏 · 74 浏览（2026-12-07 查看）
+
+设置写在提示词前的括号里（30 秒、9:16、飞船作 Image 1、关闭增强）；Style 行要求五段无调色的手持手机视频。
+
+<sub>Settings sit in a bracket before the prompt (30 s, 9:16, ship as Image 1, enhancer off); the Style line asks for five raw handheld phone videos with no grading.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,100 字符）</summary>
+
+```text
+Style: 5 raw vertical phone videos from different eyewitnesses across NYC on a sunny afternoon. Auto exposure, focus hunting, handheld shake, no grading, no music.
+
+Ship: a 4 km vertical spindle of stacked pale grey metal rings like vertebrae, sharp points top and bottom, hovering upright over Midtown. Always slow, always kilometers tall, hard sharp edges.
+
+0-6s Brooklyn rooftop: people point as the clouds over Midtown part in a ring, sunbeams spill through, a sharp grey point appears. Phone zooms 2x and shakes.
+
+6-12s Brooklyn Bridge promenade: crowds stop as the ship descends until its tip hangs over Midtown.
+
+12-17.5s Fifth Avenue: a huge shadow sweeps down the street, people stop, the phone tilts up to the ship's tip overhead.
+
+17.5-23s Staten Island ferry: Statue of Liberty, the ship towering over Manhattan, the hum makes the water shiver, gulls scatter.
+
+23-30s Central Park: the gaps between the rings glow and streams of smaller craft pour out like starlings. The phone trembles and someone whispers "Oh my god."
+
+Sound: wind on the mic, a deep growing hum, the roar of the swarm.
+```
+
+</details>
+
+[单页 · Case page](./x-2127860449534202061.md) · [原帖 · Source](https://x.com/Nick_mmmAI/status/2127860449534202061)
+
+### 12. [30 秒一镜到底 · 30-Second Single Take](./higgsfield-guide-10.md)
 
 `30s · 3:4 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -147,7 +930,7 @@ POSITIVE LOCKS: the same woman, hair, coat, scarf, cup and seat for the whole ta
 
 [单页 · Case page](./higgsfield-guide-10.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 5. [一镜到底坠穿六种材质（15s 垂直俯拍） · One take falling through six materials (15s, top-down vertical)](./woshipm-fall-through-six-materials-15s.md)
+### 13. [一镜到底坠穿六种材质（15s 垂直俯拍） · One take falling through six materials (15s, top-down vertical)](./woshipm-fall-through-six-materials-15s.md)
 
 `15s · vertical top-down (aspect not stated) · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 

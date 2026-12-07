@@ -6,7 +6,7 @@
 
 Hand-drawn, 3D-animated and mixed-media prompts with locked art direction.
 
-> **6** 条案例（4 条有预览）· **2** 套起始模板 · 6 cases (4 with preview), 2 starter templates.  
+> **17** 条案例（15 条有预览）· **2** 套起始模板 · 17 cases (15 with preview), 2 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
@@ -18,7 +18,24 @@ Hand-drawn, 3D-animated and mixed-media prompts with locked art direction.
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125654313825628182.md"><img src="../previews/x-2125654313825628182.webp" width="260" alt="实拍城市里的迷你探险家"></a><br><a href="../cases/x-2125654313825628182.md"><b>实拍城市里的迷你探险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126543884130148365.md"><img src="../previews/x-2126543884130148365.webp" width="121" height="146" alt="手绘 2D 浪漫海洋冒险"></a><br><a href="../cases/x-2126543884130148365.md"><b>手绘 2D 浪漫海洋冒险</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125522773258952776.md"><img src="../previews/x-2125522773258952776.webp" width="260" alt="爸爸的小帮厨"></a><br><a href="../cases/x-2125522773258952776.md"><b>爸爸的小帮厨</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125832298574590127.md"><img src="../previews/x-2125832298574590127.webp" width="260" alt="小小厨师团队做一份巨大早餐"></a><br><a href="../cases/x-2125832298574590127.md"><b>小小厨师团队做一份巨大早餐</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125574502285529485.md"><img src="../previews/x-2125574502285529485.webp" width="260" alt="巨大城市里的迷你送货骑手"></a><br><a href="../cases/x-2125574502285529485.md"><b>巨大城市里的迷你送货骑手</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125869765927596471.md"><img src="../previews/x-2125869765927596471.webp" width="260" alt="巨型运动用品店里的迷你运动员"></a><br><a href="../cases/x-2125869765927596471.md"><b>巨型运动用品店里的迷你运动员</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2129471769249743234.md"><img src="../previews/x-2129471769249743234.webp" width="260" alt="针毡骆驼商队穿越 11 座丝路古城"></a><br><a href="../cases/x-2129471769249743234.md"><b>针毡骆驼商队穿越 11 座丝路古城</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125779677528863023.md"><img src="../previews/x-2125779677528863023.webp" width="260" alt="曼谷夜市动画"></a><br><a href="../cases/x-2125779677528863023.md"><b>曼谷夜市动画</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128927343750025564.md"><img src="../previews/x-2128927343750025564.webp" width="82" height="146" alt="乡间小站的雨夜"></a><br><a href="../cases/x-2128927343750025564.md"><b>乡间小站的雨夜</b></a><br><sub>30s · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125812181040242977.md"><img src="../previews/x-2125812181040242977.webp" width="260" alt="昏暗走廊里的动画动作戏"></a><br><a href="../cases/x-2125812181040242977.md"><b>昏暗走廊里的动画动作戏</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127611809943450073.md"><img src="../previews/x-2127611809943450073.webp" width="260" alt="80 年代末 OVA 风科幻对战（20 个镜头）"></a><br><a href="../cases/x-2127611809943450073.md"><b>80 年代末 OVA 风科幻对战（20 个镜头）</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128419327905046819.md"><img src="../previews/x-2128419327905046819.webp" width="260" alt="30 秒波普拼贴动态图形"></a><br><a href="../cases/x-2128419327905046819.md"><b>30 秒波普拼贴动态图形</b></a><br><sub>30s · 16:9 · 文生视频 · 日文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128668385755992400.md"><img src="../previews/x-2128668385755992400.webp" width="260" alt="带旁白的蒸汽朋克动画宣传片"></a><br><a href="../cases/x-2128668385755992400.md"><b>带旁白的蒸汽朋克动画宣传片</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -149,7 +166,56 @@ AUDIO: No dialogue and no narration. Use immersive New York street ambience, dis
 
 [单页 · Case page](./x-2125654313825628182.md) · [原帖 · Source](https://x.com/john_my07/status/2125654313825628182)
 
-### 4. [爸爸的小帮厨 · Dad's little sous-chef](./x-2125522773258952776.md)
+### 4. [手绘 2D 浪漫海洋冒险 · Animated romantic ocean adventure comparison](./x-2126543884130148365.md)
+
+`30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @saniaspeaks_ · 203 赞 · 12 收藏 · 17,459 浏览（2026-12-07 查看）
+
+整整 30 秒的手绘 2D 海上浪漫冒险，基于提供的参考图，八个时间戳。
+
+<sub>An exactly-30-second hand-painted 2D romance at sea, built from provided reference images, with eight timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,059 字符）</summary>
+
+```text
+Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images.
+
+CHARACTER DESIGN AND OUTFIT CONSISTENCY:
+
+The young man has messy black hair, round glasses, and wears a navy blue knitted sweater, cream-colored trousers, and brown leather shoes.
+
+The young woman has a short black bob haircut and wears a soft lavender dress, a white cardigan, and white ballet flats.
+
+Keep both characters' faces, hairstyles, clothing colors, body proportions and accessories exactly consistent throughout every scene. Their outfits must never change.
+
+SCENE 1 (0–4s): The couple stands beside a small wooden boat in a peaceful seaside village. The girl carefully steps into the boat while the boy holds it steady. Her lavender dress and white cardigan move gently in the ocean breeze.
+
+SCENE 2 (4–7s): The boy rows the boat into the sparkling blue ocean. The girl sits opposite him, smiling. White seagulls fly above them as sunlight reflects beautifully on the water.
+
+SCENE 3 (7–11s): A gentle ocean wave rocks the boat. The girl laughs and holds the side for balance. The boy smiles and steadies the boat. A curious seagull circles above them.
+
+SCENE 4 (11–15s): A beautiful white lighthouse appears on a small rocky island. The couple looks excited as they approach. Colorful wildflowers grow between the rocks, and waves gently splash against the island.
+
+SCENE 5 (15–19s): The boy securely ties the boat to a small wooden dock and helps the girl step out. Together they walk up a winding stone pathway toward the lighthouse.
+
+SCENE 6 (19–23s): The couple climbs the lighthouse's spiral staircase and reaches the top balcony. They discover a breathtaking panoramic ocean view. The girl excitedly points toward distant sailing boats.
+
+SCENE 7 (23–27s): The couple stands together on the lighthouse balcony. The boy gently holds the girl's hand. Her lavender dress flows softly in the ocean breeze as they watch seagulls gliding over the sparkling sea.
+
+SCENE 8 (27–30s): A gorgeous orange and pink sunset spreads across the ocean. The couple sits together inside their little wooden boat near the island, watching the glowing lighthouse beam sweep across the water. Finish with a wide cinematic shot of the lighthouse, boat and sunset.
+
+VISUAL STYLE: Soft watercolor textures, beautiful hand-painted 2D animation, delicate pastel colors, detailed ocean backgrounds, expressive characters, natural flowing movements, gentle waves, graceful seagulls, warm cinematic lighting and smooth transitions.
+
+STRICT RULES: Maintain identical character designs and outfits throughout the entire video. The boy always wears his navy blue sweater and cream trousers. The girl always wears her lavender dress and white cardigan. No outfit changes, no random color changes, no character redesigns, no disappearing objects, no distorted anatomy, no 3D or photorealistic rendering.
+
+The final result should look like a beautiful, professionally hand-painted 2D animated romantic adventure with a dreamy ocean atmosphere.
+```
+
+</details>
+
+[单页 · Case page](./x-2126543884130148365.md) · [原帖 · Source](https://x.com/saniaspeaks_/status/2126543884130148365)
+
+### 5. [爸爸的小帮厨 · Dad's little sous-chef](./x-2125522773258952776.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 169 赞 · 88 收藏 · 46,886 浏览（2026-12-07 查看）
 
@@ -188,7 +254,770 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 
 [单页 · Case page](./x-2125522773258952776.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125522773258952776)
 
-### 5. [游园惊梦：手绘水彩动画（15s） · The Peony Pavilion dream: hand-drawn watercolor animation (15s)](./woshipm-garden-dream-watercolor-15s.md)
+### 6. [小小厨师团队做一份巨大早餐 · A tiny kitchen crew cooks a giant breakfast](./x-2125832298574590127.md)
+
+`30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @RuzainaMeer · 141 赞 · 5 收藏 · 13,711 浏览（2026-12-07 查看）
+
+30 秒、16:9，八到十个小人合力做一份巨型早餐；五个时间戳，含声音。
+
+<sub>30 s, 16:9, 8–10 tiny human characters cooking a giant breakfast; five timestamps and sound.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,624 字符）</summary>
+
+```text
+Create a 30-second ultra-realistic cinematic video in 16:9 widescreen, 4K, 24fps, featuring 8–10 tiny human chefs cooking a giant breakfast in a modern real-life kitchen. The tiny chefs should look like realistic miniature humans, not cartoons or toys. Maintain consistent faces, clothing, body proportions, and kitchen layout throughout the video.
+
+SCENE 1 (0–6 seconds): Start with a cinematic macro wide shot of a kitchen countertop. Tiny chefs arrive carrying miniature cooking equipment. In front of them are a gigantic egg, a huge tomato, a massive slice of bread, and a large block of butter. The head chef points toward the ingredients, directing the team.
+
+SCENE 2 (6–12 seconds): Two chefs climb a small ladder to crack the giant egg into a frying pan. Other chefs carefully slice a tomato using tiny knives. Another chef struggles to push a huge piece of butter across the countertop. Show realistic teamwork and physical effort.
+
+SCENE 3 (12–18 seconds): The chefs begin cooking on a miniature stove. The egg mixture sizzles naturally in the frying pan. One chef uses a tiny spatula to flip the enormous omelette while another carefully sprinkles seasoning. Realistic steam rises from the pan.
+
+SCENE 4 (18–24 seconds): The team works together to lift a gigantic cheese slice onto the omelette. One chef briefly slips on a tiny drop of oil, but another quickly catches him. The other chefs continue working. Keep every action physically believable.
+
+SCENE 5 (24–30 seconds): Reveal the finished giant golden omelette with melted cheese and tomato slices, served beside toasted bread. The tiny chefs proudly gather around the plate. One chef climbs onto the edge of the plate, raises both arms in celebration, and the camera smoothly pulls back to reveal the entire miniature cooking operation.
+
+VISUAL STYLE: Photorealistic macro cinematography, realistic miniature human anatomy, detailed skin and facial expressions, natural food textures, accurate cooking physics, realistic steam and oil, cinematic lighting, shallow depth of field, smooth connected camera movements, consistent character appearances, and believable scale.
+
+AUDIO: Realistic chopping, sizzling eggs, footsteps, utensils clinking, subtle kitchen ambience, and cheerful reactions from the tiny chefs. No narration, no subtitles, no background music.
+
+IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, inconsistent characters, floating objects, exaggerated movements, cartoon visuals, distorted hands, or artificial-looking food. The final result must look like a professionally filmed miniature cooking documentary.
+```
+
+</details>
+
+[单页 · Case page](./x-2125832298574590127.md) · [原帖 · Source](https://x.com/RuzainaMeer/status/2125832298574590127)
+
+### 7. [巨大城市里的迷你送货骑手 · A tiny delivery cyclist in a giant city](./x-2125574502285529485.md)
+
+`时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 133 赞 · 52 收藏 · 38,177 浏览（2026-12-07 查看）
+
+1337 字符的混合现实创意：把手绘 2D 女孩放进写实城市；描述了声音，不用时间戳。
+
+<sub>A mixed-reality idea in 1,337 characters: a hand-drawn 2D girl placed in a real-looking city; sound described, no timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,337 字符）</summary>
+
+```text
+Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D young woman with long black hair, a pink hoodie, denim shorts, white sneakers, and a tiny red delivery backpack exploring a gigantic photorealistic New York street. She encounters a massive pedestrian crossing where passing cars create powerful gusts of wind that nearly blow her away, climbs onto a giant sneaker left on the pavement, slides down a newspaper stand, discovers a giant hot-dog cart where she narrowly escapes a rolling pickle, sails across a huge puddle using a discarded coffee cup lid as a boat, and gets lifted into the air by a gust of wind using her delivery bag as an improvised parachute. Finally, she lands on top of a giant pizza slice and celebrates triumphantly until a human hand suddenly picks up the slice, leaving her dangling in disbelief.
+Combine expressive hand-drawn 2D animation with photorealistic urban environments, exaggerated scale, playful physics, cinematic macro close-ups, smooth camera movements, and seamless mixed-media compositing. Include realistic city ambience, traffic, footsteps, car horns, street vendor sounds, water splashes, wind, and playful comedic sound effects. No dialogue. Ultra-detailed visuals, consistent character design, cinematic depth of field, and high-end commercial animation quality.
+```
+
+</details>
+
+[单页 · Case page](./x-2125574502285529485.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125574502285529485)
+
+### 8. [巨型运动用品店里的迷你运动员 · A miniature athlete in a giant sports shop](./x-2125869765927596471.md)
+
+`30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 128 赞 · 68 收藏 · 31,074 浏览（2026-12-07 查看）
+
+先写 STYLE 行（真人微缩 VFX、微距摄影、极浅景深），再写 30 秒场景和两句引号台词。
+
+<sub>STYLE line first (live-action miniature-person VFX, macro photography, ultra-shallow depth of field), then a 30 s scene with two quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,052 字符）</summary>
+
+```text
+STYLE: Photorealistic live-action miniature-person VFX, cinematic macro photography, ultra-shallow depth of field, authentic modern sports equipment store, dynamic handheld camera, dramatic practical lighting, realistic physics, detailed material textures, premium viral commercial aesthetic, 4K.
+
+Create a 30-second cinematic adventure featuring one athletic miniature woman at approximately 1:5 scale inside a massive sports shop. Maintain her exact face, hairstyle, outfit, body proportions, sneakers, backpack, and miniature scale consistently throughout the entire video.
+
+She begins by sprinting across a giant basketball, jumping onto another basketball as it rolls across the shop floor. She leaps onto a towering display of footballs, running across their curved surfaces like stepping stones.
+
+Next, she slides down the handle of an enormous cricket bat and lands on a pile of cricket balls. A giant cricket ball suddenly rolls toward her, and she narrowly escapes by jumping onto the blade of another cricket bat.
+
+She climbs a gigantic tennis racket, runs across its strings, and jumps onto a moving display of tennis balls. She grabs the edge of a hanging sports jersey and swings across the aisle before landing on an enormous pair of running shoes.
+
+Suddenly, a giant dumbbell rolls toward her. She dodges it, climbs its handle, and jumps onto a towering stack of colorful gym weights. She then slides down a massive boxing glove and narrowly avoids a giant football being kicked across the store.
+
+For the next sequence, she races across oversized skateboards, jumps over giant water bottles, and uses a hanging basketball net as a swing. She lands on the rim of a giant basketball hoop, balances for a moment, and performs an incredible jump onto a massive pile of sports balls.
+
+For the final sequence, she climbs a towering display of sports equipment and reaches the top shelf. She stands proudly beside a giant football while the camera slowly pulls back, revealing the entire sports shop, endless shelves of equipment, and customers shopping in the background. The final wide shot emphasizes how incredibly tiny she is in this enormous world.
+
+CAMERA & VISUALS: Dynamic macro tracking shots, dramatic low angles, smooth aerial-style camera movements, strong foreground parallax, realistic reflections and shadows, shallow depth of field, detailed rubber, leather and fabric textures, natural human movement, believable physics, seamless transitions, cinematic lighting.
+
+ENDING TITLE: “SMALL ATHLETE. GIANT ADVENTURE.” followed by “THE GAME IS BIGGER THAN YOU THINK.”
+
+SFX: Tiny footsteps, basketball bouncing, football rolling, cricket bat impacts, tennis ball bouncing, dumbbell clanking, shoes squeaking, jersey fluttering, skateboard rolling, basketball hoop rattling, shop ambience, rushing air and cinematic impact sounds.
+
+NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated character, face or outfit changes, distorted anatomy, floating, inconsistent scale, unrealistic physics, narration or subtitles.
+```
+
+</details>
+
+[单页 · Case page](./x-2125869765927596471.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125869765927596471)
+
+### 9. [针毡骆驼商队穿越 11 座丝路古城 · A needle-felt caravan across 11 Silk Road cities](./x-2129471769249743234.md)
+
+`30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @doctorwasif · 80 赞 · 8 收藏 · 5,352 浏览（2026-12-07 查看）
+
+先用一行写风格规格（针毡羊毛微缩、30 秒、24fps），再按固定的东到西顺序编号列出 11 站，每站点名地标。
+
+<sub>A one-line style spec (needle-felt and wool miniature, 30 s, 24 fps), then a numbered list of 11 stops in a fixed east-to-west order, each with named landmarks.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,853 字符）</summary>
+
+```text
+Create “Felt Silk Road”: a 30-second, 24fps, 1080p Three.js stop-motion animation in a handcrafted needle-felt and wool miniature aesthetic.
+
+Caravan: Five Bactrian camels carrying silk, carpets, porcelain and spices, led by a robed merchant with a small dog. Add swinging bells, tassels and footprints.
+
+Journey: Travel east to west through these 11 stops in this exact order, showing every landmark:
+
+1. Xi'an — Big Wild Goose Pagoda, Bell Tower, Terracotta Warriors.
+2. Lanzhou — Yellow River waterwheels, Iron Bridge.
+3. Dunhuang — Mogao Caves, Crescent Lake, Mingsha Dunes.
+4. Turpan — Flaming Mountains, grape trellises, Jiaohe ruins.
+5. Kashgar — Id Kah Mosque, bazaar, livestock market.
+6. Samarkand — Registan, Gur-e-Amir, blue domes.
+7. Bukhara — Kalyan Minaret, Ark, Lyabi-Hauz.
+8. Merv — ancient walls, Kyz Kala.
+9. Tehran — Golestan Palace, Grand Bazaar, Azadi Tower.
+10. Tabriz — Grand Bazaar, Blue Mosque, carpet weavers.
+11. Istanbul — Hagia Sophia, Galata Tower, Grand Bazaar, Bosphorus.
+
+Animation: Fast, seamless camera tracking; ~2.5 seconds per stop. Landscapes magically felt into existence with wool, stitching and 3D growth. Add numbered city banners, landmark labels, wooden signs, Silk Road markets, oases and a brief desert-night transition.
+
+Look: Fuzzy fibers, yarn stitching, earthy ochre, indigo and turquoise, high-angle tilt-shift miniature photography, stop-motion characters at 12 poses/sec.
+
+Audio: Attached music, trimmed to 30 seconds with a 2-second fade. Add camel footsteps, bells, horns, woolly transition sounds, wind, bazaar ambience, oud and Istanbul seagulls. Target -16 LUFS.
+
+Deliver: 1080p MP4 and a shareable webpage with a compressed 720p video and clickable timestamped 11-stop itinerary.
+
+WORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval before rendering the full film.
+```
+
+</details>
+
+[单页 · Case page](./x-2129471769249743234.md) · [原帖 · Source](https://x.com/doctorwasif/status/2129471769249743234)
+
+### 10. [曼谷夜市动画 · Night stalls in Bangkok](./x-2125779677528863023.md)
+
+`时长未写 · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @studio_oneroom · 60 赞 · 22 收藏 · 5,642 浏览（2026-12-07 查看）
+
+日文；成人向动画电影质感：手绘赛璐璐、低饱和青灰调色，无 BGM、无台词；带参考图。
+
+<sub>Japanese; a mature-audience anime film look with hand-drawn cel, desaturated teal and grey grading, no BGM and no dialogue; reference images.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,518 字符）</summary>
+
+```text
+東南アジアの夜の屋台街を舞台にした青年向けアニメ映画の傑作。
+手描きセルアニメ、シャープで精密な線、彩度を抑えたティール＆グレーのカラーグレーディング、深いシャドウ、細かいフィルムグレイン。
+BGMなし、セリフなし、環境音あり。
+フルサイズ換算24mm F1.4の広角レンズで撮ったような浅い被写界深度とボケ感。手前の前ボケは大きく柔らかく、背景は自然に溶ける。
+# 制約
+すべてのカットで画角・アングル・焦点距離を変えて単調にしない。
+画質が粗い場合はリファレンスとして画像を一から作り直すこと。
+汗は常に微細な小さい粒。大きな雫は描かない代わりに、肌全体が薄い艶の膜をまとって光る。
+# 登場人物
+## 店主の女性 
+@Image1
+20代前半のタイ人女性。褐色の日焼けした肌、黒髪を低い位置でお団子にまとめ後れ毛が頬にかかる。落ち着いた集中した表情。薄いグレーのタンクトップ一枚だけを素肌に着ており、屋台の熱気の汗で湿った薄い布が体の自然な線に素直に沿っている。下はデニムのショートパンツ。エプロンはしていない。引き締まった腕、微細な汗で薄く光る首筋と鎖骨。
+# 情景
+夜のバンコクの屋台街。露店が軒を連ね、それぞれの裸電球が暖色の光の玉を作り、湯気が立ちのぼる。彼女のカオマンガイ屋台のガラスケースには黄金色の茹で鶏が鉄フックで吊られ、大鍋からは常に湯気が立つ。カウンターの下には食材の入ったカゴが並ぶ下段の棚がある。周囲には古びたショップハウス、絡み合う電線、ネオン看板、人波。
+位置関係：カメラは基本的に通り側から屋台を見る。彼女はカウンターの奥。屋台の正面の通りを人とトゥクトゥクが行き交う。
+料理の定義：カオマンガイの皿に載るのは、艶のあるライス、骨のない鶏むね肉の薄いスライス、きゅうりの薄切り、仕上げに飾るパクチーの葉一枝だけ。タレは親指ほどの小さな容器ひとつで別添え。
+照明：主光源は屋台の裸電球ひとつ。暖色の光が彼女の肌と手元を照らし、周囲の街は冷たいティールブルーの夜に沈む。
+奥行き構成：前景・中景・遠景を明確に分離すること。前景に通行人・湯気・ガラスケースの縁、中景に彼女と屋台、遠景に街のネオンのボケ。
+# シーン
+夜市の熱気の中で働く女性の肌の質感と、一皿のカオマンガイができるまでの調理を交互に描く。しゃがんで取ったパクチーが、最後に完成した皿に飾られる。
+cut1:
+Bロール。夜の屋台街の情景。軒を連ねる露店の裸電球が暖色の光の列を作り、あちこちの鍋から湯気が立ちのぼる。手前を通行人のシルエットが大きくボケて横切り、奥のネオンと電線が夜に沈む。
+環境音：屋台街全体のざわめき、遠い調理の音。
+cut2:
+バストショット、斜め横から。彼女が手の甲で額を軽く拭う。微細な汗が肌に薄い艶の膜として光り、タンクトップの胸元と鎖骨のラインに電球の光が落ちる。湯気が肌の前を薄く流れる。
+環境音：屋台の喧騒、油と湯気の音。
+cut3:
+首筋から鎖骨のエクストリームクローズアップ。カメラと彼女の間、屋台の正面の通りをトゥクトゥクが右から左へ走り抜け、ヘッドライトの光が一閃、首筋と鎖骨に散った無数の微細な汗の粒をきらめかせて通り過ぎる。
+環境音：甲高いエンジン音が迫って抜ける。
+cut4:
+ガラスケース越しの手元クローズアップ。手前に吊るされた黄金色の茹で鶏が大きくボケて画面の右1/3を占め、その隙間の奥にシャープなフォーカスで、包丁が骨のない鶏むね肉をトントンと一定のリズムで薄切りにしていく。
+環境音：包丁がまな板を叩くリズミカルな音。
+cut5:
+超ローポジション、地面スレスレのインサート。夜市の濡れた路面、屋台の灯りが反射する中を、サンダルの足元が前カットの包丁と同じリズムで次々と画面を横切っていく。奥にはボケた屋台の光の列。
+環境音：ぺたぺたと刻まれる足音、雑踏。
+cut6:
+真上からの俯瞰、手元。前カットと同じリズムで、包丁がきゅうりを斜めの薄切りにスッスッと刻む。瑞々しい緑の断面がまな板に扇状に広がっていく。
+環境音：きゅうりを切る軽快な音。
+cut7:
+通り側の低いカメラ位置、額縁構図。彼女がカウンターの奥でしゃがみ込むと、カウンター下の棚の隙間越しに、俯いた顔と汗ばんだ胸元がのぞく。下段のカゴからパクチーの束を掴む。手前の棚の縁が画面を額縁のように区切る。
+環境音：カゴが擦れる音、くぐもった雑踏。
+cut8:
+ローアングル。パクチーの束を手に立ち上がる彼女を、カメラが下からティルトアップで追う。ショートパンツの太ももから腰、湿ったタンクトップ、微細な汗で光る鎖骨、そして顔へと順に光が移っていく。
+環境音：屋台の喧騒が戻る。
+cut9:
+ローアングルのバストショット、やや逆光。背景は夜空と絡み合う電線、頭上の裸電球。彼女が金属のコップの氷水をぐっと呷る。喉が動き、電球の光が顎から首筋のラインを縁取る。コップの結露が指を濡らす。
+環境音：氷がコップの中で鳴る音。
+cut10:
+Bロール。ローアングルの屋台街の情景。連なる露店の庇と裸電球の列を見上げる構図。電球の光の中を湯気が横切り、その上に絡み合う電線とネオン看板、ティールブルーの夜空。
+環境音：ざわめき、どこかの鍋の煮立つ音。
+cut11:
+真上からの俯瞰。白い平皿に盛られた艶のあるライスの上に、骨のない鶏むね肉の薄いスライスだけが扇状に並べられていく。皿の上にはライスとスライスした鶏のみ。
+環境音：鶏をライスに載せる微かな音。
+cut12:
+手元のクローズアップ。皿の縁に沿ってきゅうりの薄切りを並べ、親指ほどの小さなタレの容器をひとつだけ横に添え、最後にパクチーの葉を一枝そっと載せる。
+環境音：小さな容器が皿に触れる音。
+cut13:
+仕上げのミディアムショット。湯気がレンズ前を大きく横切り、その向こうで彼女が完成した皿をカウンターにそっと置く。裸電球の光が皿の湯気と、彼女の首筋から鎖骨のラインを縁取る。背景に電線とネオンの夜がボケて広がる。
+環境音：皿がカウンターに置かれる音、街のざわめき。
+```
+
+</details>
+
+[单页 · Case page](./x-2125779677528863023.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125779677528863023)
+
+### 11. [乡间小站的雨夜 · A rainy night at a countryside train station](./x-2128927343750025564.md)
+
+`30s · 9:16 · 文生视频 · 英文提示词` · 社区 · X · @LudovicCreator · 49 赞 · 8 收藏 · 1,608 浏览（2026-12-07 查看）
+
+用 STYLE、FORMAT、SCENE CONTEXT 三个标签块，再写七个定时切换的镜头；作者称其为 30 秒、无对白的动画。
+
+<sub>Labelled blocks STYLE, FORMAT and SCENE CONTEXT, then seven shots with timed cuts; the author's post calls it 30 seconds of anime with zero dialogue.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,794 字符）</summary>
+
+```text
+Prompt :
+
+STYLE: 2D Japanese anime feature film, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights, visible falling rain streaks.
+FORMAT: 30 seconds, 9:16 vertical, seven shots with timed cuts.
+SCENE CONTEXT: A small open-air countryside train station at night in heavy rain. One single-track platform on each side of the rails, lit by old white platform lamps and the warm glow of a vending machine. A round station clock hangs above the right platform. Wet concrete reflects the lights. Dark rice fields and mountains behind.
+
+CHARACTERS (keep identical in every shot):
+- The girl: a high school girl with short dark brown bob hair and straight bangs, green eyes, navy blazer school uniform with a red ribbon tie, pleated grey skirt, a yellow closed umbrella in her hand, a small charm hanging from her school bag.
+- The boy: a high school boy with messy black hair, brown eyes, white short-sleeved school shirt soaked through, black trousers, holding a broken black umbrella bent inside out.
+
+TIMELINE:
+0 to 4 seconds: medium-wide vertical shot, static, from the end of the platform. The girl runs along the wet platform toward a stopped two-car local train, splashing through puddles, her bag bouncing. Sound: heavy rain, her shoes slapping wet concrete, the train's departure chime. Cut on action.
+
+4 to 8 seconds: medium shot, side view, static. She reaches the train just as the doors slide shut in front of her. She stops, and her open palm lands flat on the cold glass of the closed door. Sound: the pneumatic hiss and thump of the doors closing, then her palm tapping the glass. Hard cut.
+
+8 to 12 seconds: close-up of her face, static. She is breathing hard, wet bangs stuck to her forehead, as the train starts moving and its window lights slide across her face from left to right. Sound: the train engine rising and the wheels clacking as it pulls away. Cut on action.
+
+12 to 17 seconds: medium-wide shot from just behind her shoulder, static. The last train car slides out of frame and reveals the opposite platform across the rails: the boy stands there under a platform lamp, also out of breath, holding his broken umbrella. They see each other. Sound: train clacks fading into the distance, rain becomes the main sound.
+
+17 to 21 seconds: medium shot of the boy, static, facing camera from across the tracks. He looks at her, slowly lifts his broken inside-out umbrella with an embarrassed expression, then points up at the station clock above him and gives a small helpless shrug. Sound: rain, the broken umbrella's metal ribs rattling as he lifts it.
+
+21 to 25 seconds: medium close-up of the girl, static. She covers her mouth with her hand and her shoulders shake as she laughs silently, eyes closed, then lowers her hand and smiles warmly at him. Sound: rain, one soft breathy laugh, a soft gentle piano melody begins.
+
+25 to 30 seconds: wide vertical shot from the level of the tracks, static. Both stand on opposite platforms under their lamps, rain falling between them in the light. The girl opens her yellow umbrella with a soft pop and holds it up toward him across the tracks; he smiles and raises his broken umbrella in reply. Hold this final image still for the last second. Sound: the umbrella pop, rain, soft piano.
+
+AUDIO: no speech and no words at any moment; foley first (footsteps, doors, train, umbrellas), then rain ambience; soft piano only from 21 seconds to the end.
+POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot; the girl always on the left platform, the boy always on the right platform; both characters keep their mouths closed except for the girl's silent laugh; night rain and white platform lamp lighting throughout; 2D anime style in every shot; exactly two people on screen.
+2/2
+```
+
+</details>
+
+[单页 · Case page](./x-2128927343750025564.md) · [原帖 · Source](https://x.com/LudovicCreator/status/2128927343750025564)
+
+### 12. [昏暗走廊里的动画动作戏 · Cinematic action in a dim corridor](./x-2125812181040242977.md)
+
+`时长未写 · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @studio_oneroom · 30 赞 · 10 收藏 · 2,937 浏览（2026-12-07 查看）
+
+日文；高密度剧场版动画动作戏，调色规则写得很细（偏绿的冷青基调、整体低饱和、暗部沉入绿灰）；带参考图。
+
+<sub>Japanese; high-density theatrical anime action with explicit grading rules (cold green-teal base, desaturated, shadows sunk into green-grey); reference images.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,607 字符）</summary>
+
+```text
+劇場アニメスタイルの高密度アクション。
+色調:緑がかった冷たいティールを基調としたカラーグレーディング。
+彩度と明度は全体的に抑え、純色を排する。
+暗部は黒に潰さず、緑がかったグレーに沈める。
+彩度を持つのは屋台の琥珀色のむき出しの電球と、破壊の瞬間に散る火花のみ。
+曇天の拡散光、湿った空気感。
+BGMなし、セリフなし、環境音あり。
+フルサイズ換算24mm F1.4の広角レンズのような画角感。
+
+# 制約
+すべてのカットで画角・アングル・焦点距離・カメラの高さを変えて単調にしない。
+カットの長さに緩急をつけること。「一瞬のインサート」と書かれたカットは極端に短く。
+画面内に文字・字幕・ロゴを表示しないこと。
+路面は濡れており、光を反射していること。
+フェードアウトは使用しないこと。
+映像は常に画面の四隅まで完全に満たし、円形の黒枠や暗い縁取りを描かないこと。
+店主たちは常に戦いから離れた物陰におり、戦闘には一切関わらないこと。
+
+# 方向指定（最重要・全カット共通）
+左右配置：キャラAが画面左、キャラBが画面右。
+向き：キャラAは常に右向き。キャラBは常に左向き。
+カメラは常に二人を結ぶ線の同じ側から撮り、全カットでこの左右関係を絶対に維持すること。
+いかなるカットでも左右を入れ替えないこと。
+
+# 登場人物
+## キャラA
+@Image1
+
+## キャラB
+@Image2
+
+## 店主たち
+市場の年配の店主が2〜3人。エプロン姿。戦いから離れた物陰にいる。
+
+# 情景
+アジアの古い下町市場の狭い通路。閉店間際で客はいない。
+様々な店が両側に密集している：
+プラスチック桶や鍋や箒が積まれた雑貨屋、
+干し肉とソーセージが吊るされた精肉店、
+湯気を上げるスープの寸胴鍋が並ぶ小さな食堂、
+果物と野菜を山積みにした青果店、氷の詰まった発泡箱の魚屋。
+防水シートの庇が頭上を覆う。
+照明：頭上に吊るされたむき出しの電球の琥珀色。濡れた路面がその光を反射する。
+奥行き構成：前景に吊るされた干し肉と雑貨、中景に両者、遠景に市場の通路が奥へ続く。
+
+# シーン
+閉店間際の市場に立つキャラAの元へ、キャラBが歩いて詰めてくる。
+店主たちが物陰に隠れて見守る中、二人の戦いが様々な店を次々と壊していき、
+キャラAは食堂の湯気で流れを断ち、屋根の上へ展開して逆転する。
+
+cut1:
+85mmの望遠圧縮。手前にキャラA（右向き）の肩と後頭部が大きくボケて画面左を占め、
+その肩越しに、精肉店の吊るされた干し肉の列の奥から
+キャラB（左向き）がゆっくり歩いて詰めてくる。
+通路脇では雑貨屋の店主が一人、様子を察して静かに台の陰へ身を低くする。
+環境音：濡れた足音だけが近づく。
+
+cut2:
+一瞬のインサート。マクロ。キャラA（右向き）の目元。
+琥珀色の光が瞳をかすめ、瞳孔がすっと細くなる。
+
+cut3:
+一瞬のインサート。マクロ。キャラAの靴底が濡れた路面を噛み、
+氷の欠片を踏み砕く。
+効果音：氷が砕ける短い音。
+
+cut4:
+16mmの超広角、地面スレスレの超ローポジション。
+キャラA（右向き、画面左から右へ）が爆発的に踏み込み、通路を一直線に駆ける。
+風圧で雑貨屋のプラスチック桶と箒の山が崩れ、
+店主が慌てず素早く台の下へ潜り込む。水しぶきがレンズ前を横切る。
+効果音：踏み込みの轟音、桶が転がる音。
+
+cut5:
+ミディアムショット。キャラA（画面左、右向き）の初撃を
+キャラB（画面右、左向き）が片腕で受け流し、
+返しの一撃がキャラAを青果店の棚へ叩きつける。
+棚が半壊して果物が転がり落ち、山積みの野菜が崩れて路面に散らばる。
+効果音：打撃音、棚が砕ける音、果物が転がる音。
+
+cut6:
+一瞬のインサート。台の陰から顔半分だけ覗かせた青果店の店主が、
+崩れていく自分の店の棚を呆然と見つめる。
+環境音：果物が落ち続ける音。
+
+cut7:
+キャラAのPOV。目の前に迫るキャラB（左向き）の連打。視界が左右に揺さぶられ、
+防いだ腕の隙間から相手の冷たい眼が見える。
+効果音：腕に当たる連続した打撃音。
+
+cut8:
+一瞬のインサート。マクロ。キャラAの視線の先、
+すぐ横の食堂の厨房で湯気を上げ続けるスープの寸胴鍋。
+
+cut9:
+キャラA（画面左、右向き）が食堂の寸胴鍋を蹴り倒す。
+白い湯気とスープの飛沫が爆発的に通路に噴き上がり、
+キャラB（画面右）の視界を白く塗り潰す。画面全体が湯気に覆われる。
+効果音：金属が倒れる音、蒸気の轟音。
+
+cut10:
+一瞬のインサート。ダッチアングルのクローズアップ。湯気の中、
+激しく揺れる電球の明滅がキャラB（左向き）の顔を照らし、
+腕で湯気を払うその表情から余裕が消える。そこにキャラAの姿はない。
+効果音：電球コードが軋む音、蒸気の音。
+
+cut11:
+ローアングル。湯気の天井を突き破って、
+キャラA（右向き）が精肉店の庇の支柱を蹴って屋根の上へ跳び上がるシルエット。
+吊るされたソーセージの列が反動で大きく揺れる。
+効果音：支柱を蹴る音、吊り物が揺れる音。
+
+cut12:
+ローアングル、キャラB（画面右、左向き）の視点側から見上げる。
+屋根の上のキャラA（画面左上）が逆光のシルエットになり、
+背後の曇天を切り取って頭上から飛びかかってくる。
+効果音：シートを蹴る音、風切り音。
+
+cut13:
+【時間が引き伸ばされるスローモーション】落下しながら体を捻るキャラA（画面左上）と、
+見上げて迎え撃とうとするキャラB（画面右下、左向き）。
+二人の間で、揺れる電球が一つ、コードから千切れて宙に浮かぶ。
+琥珀色の光がゆっくり回転する。カメラは二人の間を斜めに滑り込む。
+効果音：低くうなる持続音。
+
+cut14:
+時間が戻る。落下の全体重を乗せたキャラAの一撃が
+キャラB（画面右）を路面へ叩きつける。
+衝撃で周囲の店が同心円状に崩れ、雑貨と果物と氷が波のように押し寄せ、
+千切れた電球が路面で弾けて火花を散らす。
+飛沫が静まる中、台の陰から店主たちがそっと顔を出し、
+瓦礫と化した自分たちの店を見回す。
+フォロースルーの姿勢のキャラA（画面左、右向き）だけが通路に立っている。
+環境音：着弾の轟音、崩落の連鎖音のあと、水滴だけが戻る。
+```
+
+</details>
+
+[单页 · Case page](./x-2125812181040242977.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125812181040242977)
+
+### 13. [80 年代末 OVA 风科幻对战（20 个镜头） · A late-1980s OVA sci-fi fight in 20 shots](./x-2127611809943450073.md)
+
+`30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @Iancu_ai · 12 赞 · 4 收藏 · 573 浏览（2026-12-07 查看）
+
+先写设置行（30 秒、1080p、开声音、关闭 prompt enhance）和参考图对应（飞行员卡、敌人卡、场景），再用 STYLE FIRST 段定风格，然后写镜头。提示词是英文，但角色的台词用日文写。
+
+<sub>A settings line first (30 s, 1080p, audio on, prompt enhance off) with a reference map (pilot sheet, enemy sheet, location), then a STYLE FIRST paragraph before the shots. The prompt is in English but the spoken line is written in Japanese.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（8,423 字符）</summary>
+
+```text
+MAGI-2, 30s, 1080p, 16:9, audio on, prompt enhance off. 3 refs: image 1 = pilot sheet, image 2 = enemy sheet, image 3 = location.
+
+STYLE FIRST: a late-1980s Japanese sci-fi OVA, hand-drawn cel animation. Crisp black ink outlines, flat cel color with one hard-edged shadow tone, sharp glossy white highlight streaks on hair, skin, gloves and boots, big sparkling eyes with layered round highlights, thin hatching blush lines on the cheeks. Painted poster-colour backgrounds with an airbrushed night sky. Palette: indigo, navy, dark teal, white, orange, hot pink, cyan. Limited-animation timing with strong held poses, speed lines, smear frames and white impact frames. Tense action-thriller editing: fast cutting, constantly changing camera angles and shot sizes, low angles, high angles, tilted Dutch angles, crash zooms, whip pans, extreme close-up inserts of eyes, hands, boots and weapons, camera shake on every impact. No 3D, no CG, no glossy modern digital anime, no film grain, no noise. Match the line quality and colors of the character sheets in every shot.
+
+REFERENCES:
+image 1 = THE PILOT: a young woman, 168cm, long thick wavy jet-black hair to her waist with one hot-pink streak over her forehead, amber eyes, a thin white scar across the bridge of her nose, light tan skin, a cyan earpiece headset with a small mic. White sleeveless high-neck pilot top with an orange stripe down the center, a round cyan light at the collar and a black "07" on the chest; white high-waisted shorts with a grey utility belt; long white gloves above the elbows with grey metal cuffs; tall white combat boots with orange stripes and cyan lights; a white and orange helmet clipped at her left hip. She carries a compact white and orange ray pistol in her right hand; it fires hot-pink bolts. Clipped at the back of her belt is a short white and orange sword hilt; when she ignites it, a straight blade of hot-pink light about one metre long snaps out of it: her BEAM SWORD. VOICE: a low, cool, confident young woman's voice, a little amused.
+image 2 = THE ENEMY SHEET, two designs on one sheet, never mix them: on the left THE OFFICER, a tall faceless black android, 190cm, glossy black segmented armor, a smooth black helmet with one glowing orange visor slit, a short dark grey cape on his left shoulder only, an energy glaive (a black staff with a curved blade of orange light). On the right THE DRONE, a small floating black sphere with orange panel lines, one round glowing orange eye lens and three thin rear fins. There is exactly one officer. He never speaks.
+image 3 = PLACE, use this exact location and look: an alien planet at night, a high flat rock ledge that ends in a sheer cliff, a misty valley glowing orange far below, a huge pale ringed planet in the sky, large four-pointed stars.
+
+GROUND PLAN: a wide flat rock shelf that runs from WEST to EAST. The cliff edge, the valley and the ringed planet are to the EAST. THE PILOT fights on the WEST part of the shelf, facing EAST. THE OFFICER fights on the EAST part, facing WEST. The drones come from his side.
+CAMERA RULE: the camera always stays on the SOUTH side of the line between them and never crosses to the north, so the pilot's side is screen LEFT and the officer's side is screen RIGHT. Inside that rule the camera moves all the time: no two shots in a row use the same angle or the same shot size. A flat full-body side view of the two of them is used ONLY in shot 17 and shot 20.
+BLOCKING RULE: exactly one pilot and exactly one officer. They never swap sides.
+CREATURE RULE: in every shot the officer is faceless with only the orange visor slit, glossy black armor, grey cape on the left shoulder, orange energy glaive. The drones are small black spheres with one orange eye and three fins; they fire thin orange bolts.
+WEAPON RULE: her pistol fires hot-pink bolts. Her beam sword blade is hot pink. His glaive blade is orange. Never swap the colours.
+DIALOGUE RULE: Japanese. Only the one line written below, said once by the pilot, lip-synced. Nothing else is said. No subtitles.
+
+SHOT LIST, 30 seconds, 20 shots, in exactly this order:
+1. (0.0–1.2s) Extreme close-up of the pilot's amber eyes. A small orange light reflected in her eye grows larger. Her pupils tighten.
+2. (1.2–2.5s) Low angle from behind the officer, camera at the height of his knees: his cape and glaive fill the right of the frame, the pilot is tiny in the distance on the left. He raises his free hand and snaps it forward.
+3. (2.5–3.5s) DRONE POINT OF VIEW: the camera races low over the rock straight at the pilot, an orange glow at the edges of the frame. She grows fast in the frame, lifts the pistol and aims it into the lens.
+4. (3.5–4.2s) Extreme close-up of the pistol muzzle: a hot-pink flash fills the screen. White impact frame.
+5. (4.2–5.5s) Very low angle, the camera at her boots looking up: two drones burst in the sky above her, burning pieces rain down around her as she pivots.
+6. (5.5–7.5s) FRONT CLOSE-UP: the camera directly in front of her face, the pistol held toward the camera slightly to one side. She fires again and again, every muzzle flash lighting her face pink. An orange bolt streaks past her cheek and cuts a few strands of her hair; she does not blink.
+7. (7.5–8.5s) High angle straight down from above: she stands in the centre, six drones circle her in a closing ring, their shadows turning on the rock.
+8. (8.5–10.0s) Handheld medium shot that whip-pans with each shot: she spins on her heel, three fast shots in three directions, three drones burst. Smoke rolls across the shelf.
+9. (10.0–11.0s) Insert close-up on the pistol in her hand: a small gauge blinks red, steam hisses from the barrel.
+10. (11.0–12.5s) Her point of view into the wall of smoke: silence, then the orange visor slit lights up deep inside it. Crash zoom onto the slit.
+11. (12.5–14.0s) Low tilted angle: the officer bursts out of the smoke straight at the camera, cape streaming, the glaive coming down.
+12. (14.0–15.0s) She throws herself aside and rolls; the orange blade carves a glowing molten gash in the rock where she stood. Camera shake.
+13. (15.0–16.5s) Over her shoulder from behind, the officer advancing in front of her: she fires twice, he knocks both bolts aside in bursts of sparks. The pistol gives a dry click. Quick close-up: her eyes flick down to the gun.
+14. (16.5–18.5s) She hurls the pistol at him. Close on the pistol spinning through the air, reflected in his black helmet. He slashes it: white impact frame, then a huge hot-pink and white explosion that swallows him.
+15. (18.5–20.5s) Hold. Smoke and silence, only her breathing. Insert on her hand closing on the short white hilt at the back of her belt. She draws it; the hot-pink blade snaps out. Low angle on her face as the pink light climbs across it and the half smirk returns.
+16. (20.5–21.5s) The orange blade cuts sideways out of the smoke at the height of her neck. Extreme close-up: the pink blade catches it a hand's width from her cheek, sparks across her face.
+17. (21.5–24.0s) Rapid exchange in four very short cuts: a low-angle slash from her; a close-up of his visor as he parries; her boots sliding back across the rock; then a wide flat silhouette of the two of them trading blows in front of the huge ringed planet.
+18. (24.0–26.0s) The blades lock. Tilted close two-shot, their faces a blade apart, pink light on her face and orange on his helmet. The camera pushes slowly in, the energy between the blades swells, the sound drops away.
+19. (26.0–27.0s) White shockwave impact frame. Both are thrown backward.
+20. (27.0–30.0s) Low wide shot: both slide back across the rock on their feet and stop at the same moment, dust trailing. Insert: a thin crack runs across his visor. Insert: a cut strand of her pink hair drifts down past her cheek. Final flat wide shot of the two of them, blades raised at each other under the ringed planet. She smirks and says 「…やるじゃない。」 Hold on the standoff.
+
+SOUND: wind, the rising buzz of the drone swarm, sharp retro laser shots, small explosions, a bolt hissing past, the hiss of the overheated pistol, a beat of silence, heavy armored boots, rock splitting, the dry click, one huge explosion, her breathing, the snap and steady hum of the beam sword, the crackle and clang of energy blades, the sound dropping out before the final shockwave, then wind. No music with vocals, no on-screen text, no subtitles, no logo, no watermark.
+```
+
+</details>
+
+[单页 · Case page](./x-2127611809943450073.md) · [原帖 · Source](https://x.com/Iancu_ai/status/2127611809943450073)
+
+### 14. [30 秒波普拼贴动态图形 · A 30-second pop-art paper collage in motion](./x-2128419327905046819.md)
+
+`30s · 16:9 · 文生视频 · 日文提示词` · 社区 · X · @su_nagomi · 6 赞 · 5 收藏 · 389 浏览（2026-12-07 查看）
+
+日文；先写规格（30 秒、16:9），再用 Visual Style、Color（五种指定颜色）、Material 三块要求做出有厚度的 3D 纸拼贴空间，而不是平面 2D。
+
+<sub>Japanese; spec lines (30 s, 16:9), then Visual Style, Color (five named colours) and Material blocks that ask for a thick 3D paper-collage space rather than flat 2D.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,375 字符）</summary>
+
+```text
+POP! COLLISION
+【30秒｜16:9｜立体コラージュ × ポップアート × モーショングラフィックス】
+
+全体仕様
+コンセプト：異なる素材が衝突し、新しいアートへと変化する実験的モーショングラフィックス。
+
+Visual Style：
+アメリカンポップアート、ダダ的コラージュ、立体ペーパーアート、雑誌の切り抜き、新聞紙、シルクスクリーン、ハーフトーン、手描きグラフィックを融合。単純な2Dアニメーションではなく、素材が前後に重なり、実際に厚みを持って動く3D空間を構築する。
+Color：
+ビビッドレッド、レモンイエロー、コバルトブルー、ブラック、オフホワイト。強い色面の対比を維持し、彩度の高いグラフィック表現にする。
+
+Material：
+古い雑誌の紙面、粗い新聞紙、印刷インクの網点、手描きの線、切り抜き写真、色紙、厚紙。紙の断面、折れ、反り、重なりによる自然な影を表現する。
+Camera：
+24mm、28mm、35mm、50mmを使い分ける。正面固定だけにせず、ドリーイン、ドリーアウト、高速パン、旋回、オブジェクト間のトラッキングを組み合わせる。カメラ移動は被写体の動きと連動させる。
+
+Lighting：
+明るいスタジオ照明を基本とする。斜め上からのキーライトで紙の凹凸を強調し、必要に応じて側面光とリムライトを加える。素材ごとの影を明確にして立体感を維持する。
+Motion：
+高速スライド、回転、拡大縮小、飛び出し、衝突、吸引、分解、再構築。平面素材が立体化する変化を取り入れる。全体を通じて動きに緩急をつける。
+
+Sound：
+BPM125〜135程度のファンキーなエレクトロビート。紙を切る音、紙が破れる音、衝突音、クリック音、スイープ音、低音インパクトを同期させる。
+Text：
+POP! / WOW / BANG / WHAT / POP! COLLISION / NO RULES / JUST ART
+文字はグラフィック素材として使用。文字の形状やデザインを重視し、誤字や崩れを防ぐため、重要なタイトルは編集時に後入れする。
+
+CUT 01｜0.0〜3.5秒
+THE IMPACT — 衝突
+
+Visuals：
+オフホワイトの紙面からスタート。画面中央に巨大な目の切り抜き写真が奥から突然飛び込んでくる。目の周囲に赤い円、黄色い星形、青いギザギザの図形が左右から衝突。背後から新聞紙の断片と黒いハーフトーンパターンが重なる。最後に画面右側から巨大な「POP!」の文字が押し出され、画面を大きく占有する。
+Camera：
+35mm。正面構図からスタート。目が飛び込む瞬間に急速なドリーイン。衝突時にはカメラをわずかに斜めへ振り、奥行きと衝撃を強調する。
+
+Lens：
+35mm → 50mm相当の仮想カメラ演出。
+Lighting：
+明るいスタジオ光。斜め上から硬めの光を当て、紙の切り口と重なりに立体的な影を作る。
+
+Motion・SFX：
+目が奥から手前へ急加速して飛び出す。図形は左右から異なるタイミングで衝突し、わずかに跳ね返る。POP!の文字は大きく弾むように出現。低音インパクト、紙を叩く音、短いポップ音。
+Transition：
+POP!の文字が画面いっぱいに拡大し、次のCUTへつなぐ。
+CUT 02｜3.5〜7.0秒
+
+CUT & PASTE — 切り貼り
+
+Visuals：
+巨大なハサミの切り抜きが画面を横切る。女性の口、手、目、時計、花などの雑誌写真が次々と切り取られて空中に浮かぶ。各パーツは異なるサイズと角度で配置され、顔の目や口が本来とは違う位置に組み合わされていく。最後にシュールな新しい顔が完成する。
+Camera：
+50mm。斜め上から見下ろす構図。素材の移動に合わせて右から左へ高速パン。完成する顔の周囲を短く回り込み、立体的な重なりを見せる。
+
+Lens：
+50mm。素材同士の距離による遠近感を強調する。
+Lighting：
+左上からのキーライト。切り抜きの紙の厚みと影を明瞭にする。背景はオフホワイトを維持。
+
+Motion・SFX：
+ハサミが閉じる瞬間に素材が分離。切り抜きパーツは回転しながら空中に浮き、異なる方向から吸い込まれるように顔へ集まる。紙を切る音、スナップ音、短いリバース音。
+Transition：
+完成した顔の目へ急接近し、次の幾何学空間へ移行。
+
+CUT 03｜7.0〜11.0秒
+GEOMETRIC CHAOS — 幾何学の暴走
+
+Visuals：
+赤い立方体、黄色い球体、青い三角形、白黒のチェック模様が奥から大量に押し寄せる。平面だった紙素材が折れ曲がり、厚みのある立体オブジェクトへ変化。画面中央に巨大な円形の穴が開き、周囲の素材が中心へ吸い込まれていく。
+Camera：
+24mm広角。オブジェクトの間を縫うように前進する。中央の円形空間に向かって急旋回し、そのまま穴の内部へ突入。
+
+Lens：
+24mm。広角パースで奥行きとスケールを強調。
+Lighting：
+左右から異なる方向の硬い光。各オブジェクトの接地影と重なりの影を作る。色面のコントラストを維持。
+
+Motion・SFX：
+図形がバウンドしながら回転。チェック模様が奥へ流れ、立方体が手前を横切る。円形の穴に吸い込まれる瞬間に低音の吸引音と空気のスイープ。
+Transition：
+円形の穴の内部が黒い空間へ変わり、次のCUTへ。
+
+CUT 04｜11.0〜15.0秒
+TYPE EXPLOSION — 文字の爆発
+
+Visuals：
+黒い背景に切り替わる。巨大な英字「WOW」「BANG」「WHAT」が画面の奥から立体的に飛び出す。文字の表面は新聞紙、ハーフトーン、手描き模様、色紙のコラージュで構成。文字同士がぶつかり、押し合い、画面いっぱいに重なっていく。
+Camera：
+28mm。文字の間をすり抜ける高速トラッキング。最後は真正面から文字の衝突を捉える。
+
+Lens：
+28mm。文字の遠近感と立体感を強調する。
+Lighting：
+白い強いトップライトと側面光。文字の側面に深い影をつける。黒背景とのコントラストを強くする。
+
+Motion・SFX：
+文字が奥から高速で迫る。回転、拡大、衝突、反発を組み合わせる。各文字の着地に異なる打撃音。ビートに合わせて瞬間的なフラッシュ。
+Transition：
+最後に巨大な文字が画面を覆い、文字の隙間から次の顔が現れる。
+
+CUT 05｜15.0〜19.0秒
+SURREAL FACE — 顔の再構築
+
+Visuals：
+巨大な顔のコラージュが画面中央に登場。片目は写真、もう片方はイラスト。口は赤い紙の切り抜き、頬は黄色い円形、額には新聞紙の断片を配置。顔の一部が剥がれ、裏側から別の色や模様が現れる。左右非対称で不規則な顔の構成を維持する。
+Camera：
+50mm。顔の周囲を約90度回り込む。途中で目に急接近し、瞳の中のハーフトーンパターンを画面いっぱいに見せる。
+
+Lens：
+50mm。接写によって紙の繊維と印刷の質感を強調。
+Lighting：
+正面からの均一な光に、斜め後方からのリムライトを加える。紙の重なりと顔の立体感を際立たせる。
+
+Motion・SFX：
+目が左右に動き、口が一瞬だけ開く。顔のパーツが剥がれ、回転しながら再配置される。紙が剥がれる音、短い機械音、低いクリック音。
+Transition：
+顔のパーツが一斉に外れ、画面全体へ飛び散る。
+
+CUT 06｜19.0〜24.5秒
+TOTAL COLLISION — 全素材の衝突
+
+Visuals：
+これまでに登場した目、顔、文字、図形、新聞紙、写真素材が一斉に画面へ集結。中央に巨大なコラージュの渦が発生する。素材は前後左右に何層も重なり、立体的なアートの竜巻を形成。画面の奥行き全体を埋め尽くす。素材同士が重なりながら、最終ポスターの構図へ向けて徐々に整列し始める。
+Camera：
+24mm。渦の周囲を高速で旋回しながら後退。最後に真正面から全体を見渡す。
+
+Lens：
+24mm。広角パースで巨大な空間を演出。
+Lighting：
+上部からの強い光。各素材の影が重なり、奥行きと積層構造がはっきりわかる立体照明。
+
+Motion・SFX：
+素材が異なる速度で回転しながら集まる。手前の素材は速く、奥は遅く動かし、強いパララックスを作る。音楽のビートを重ね、最後に大きな衝突音。
+Transition：
+すべての素材が中央へ一気に収束。衝突音と同時に完成形へ固定。
+
+CUT 07｜24.5〜30.0秒
+FINAL ART — 完成
+
+Visuals：
+激しく動いていた素材が一瞬で静止。画面全体に完成したコラージュアートが広がる。中央にはCUT02とCUT05で登場した目と口を組み合わせたシュールな顔。周囲にはCUT03の赤い円、黄色い星、青い幾何学図形、CUT04の文字の断片、新聞紙とハーフトーン素材を配置。これまでの素材が再利用された、ひとつの完成したポスターとして見せる。
+上部に「POP! COLLISION」、下部に「NO RULES / JUST ART」。文字は独立したグラフィック要素として配置し、全体の構図を邪魔しない。
+
+Camera：
+35mm。正面からゆっくりドリーアウト。完成ポスター全体を見せ、最後の1秒は完全固定。
+Lens：
+35mm。自然な遠近感で全体を見せる。
+
+Lighting：
+全体を均一に照らす。素材の凹凸と重なりによる影を残す。最後は照明を安定させる。
+Motion・SFX：
+全素材が中央に吸い寄せられ、一瞬で完成形に固定。最後に小さな紙の着地音。音楽を締めて余韻を残す。
+
+最終品質チェック
+素材が単なる平面画像のスライドになっていないこと。
+
+紙の厚み、切り口、折れ、重なり、影が見えること。
+CUTごとにカメラの移動方向と速度に変化があること。
+
+赤・黄・青・黒・白の色彩設計を維持すること。
+顔のパーツが不自然に溶けたり、素材が増殖しすぎたりしないこと。
+
+文字は編集で後入れし、生成時の文字崩れを避けること。
+最終ポスターにそれまでのCUTの素材が再登場すること。
+
+音楽のビートと素材の衝突・切り替えを同期させること。
+制作方針
+
+各CUTを個別に生成し、編集で30秒に組み上げる。特にCUT01、CUT04、CUT06、CUT07を重点的に仕上げる。全体の色彩、紙の質感、素材のデザインを統一し、最終的に一枚の完成したコラージュアートとして成立させる。
+```
+
+</details>
+
+[单页 · Case page](./x-2128419327905046819.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128419327905046819)
+
+### 15. [带旁白的蒸汽朋克动画宣传片 · A steampunk anime promo with narration](./x-2128668385755992400.md)
+
+`30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @maell55 · 0 赞 · 0 收藏 · 466 浏览（2026-12-07 查看）
+
+先写风格和格式行，再用时间区间块（0:00–0:04 …）逐段写，每段有小标题、画面描述和一句带引号的旁白。
+
+<sub>Style and format lines first, then time-ranged blocks (0:00–0:04 …), each with a heading, a visual paragraph and a quoted Narration line.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（6,610 字符）</summary>
+
+```text
+**Style:** cinematic anime, steampunk action, dark fantasy, prog-inspired  
+**Format:** one continuous 30-second promo
+
+---
+
+**0:00–0:04 — The City Awakens**  
+A sweeping aerial shot glides over the sprawling industrial city of **Machina Nocturne** at golden dusk. Towering clock spires loom above cobblestone streets, enormous brass gears rotate between Gothic buildings, steam pours from smokestacks, and glowing airships drift across the sky.
+
+**Narration:**  
+*“In a city ruled by gears…”*
+
+---
+
+**0:04–0:08 — Darius Enters**  
+The camera drops fast to an elevated metallic rail where **Darius Vellmont** grinds forward at high speed, sparks bursting beneath his boots. His crimson scarf whips behind him, and his intricate mechanical arm vents steam as he draws his massive broadsword.
+
+**Darius:**  
+*“Pressure makes monsters…”*
+
+---
+
+**0:08–0:12 — Lyra Revealed**  
+Cut to the top of a vast clock tower. **Lyra Caelwyn** stands against the burning sky, purple-and-white hair flowing dramatically. She raises one gloved hand, summoning glowing brass gears that spin around her in elegant orbit.
+
+**Lyra:**  
+*“…but it also makes revolution.”*
+
+---
+
+**0:12–0:18 — The Threat**  
+A colossal mechanical guardian crashes through an iron bridge, eyes blazing with blue aether light. Alarm bells ring. Darius leaps from the rail, sword first, while Lyra snaps her fingers and launches spinning gear constructs into the machine’s armor. Steam erupts, metal shatters, and sparks flood the air.
+
+**Narration:**  
+*“When the machine turns against the people…”*
+
+---
+
+**0:18–0:24 — Steambound Symphony**  
+Inside the chaos, Lyra creates a glowing temporal sigil beneath the guardian. Time slows. Steam hangs motionless. Gears freeze in midair. Darius rockets forward through the suspended sparks, his broadsword blazing with golden energy.
+
+**Darius:**  
+*“Then we break the clock!”*
+
+---
+
+**0:24–0:27 — Impact**  
+He delivers a massive diagonal slash. The guardian splits apart in an explosion of steam, gears, and amber light. Lyra lands beside him as debris rains down and the city skyline burns gold behind them.
+
+---
+
+**0:27–0:30 — Title Stinger**  
+Darius and Lyra stand back-to-back on a rooftop overlooking the city. Clock towers turn in silhouette. A giant brass emblem locks into place on screen with a thunderous metallic **CLANG**.
+
+### **MACHINA NOCTURNE**
+
+**Lyra:**  
+*“Make every second count.”*
+
+---
+
+If you want, I can next make this into a **clean generato# **⚙️ MACHINA NOCTURNE — Cinematic Anime Prompt**
+
+**Genre:** Steampunk Fantasy, Action, Adventure, Mystery, Gothic Sci-Fi\
+**Visual Style:** 1990s Japanese anime OVA, detailed hand-drawn animation, mature character designs, cinematic steampunk aesthetics.
+
+**Prompt:**
+
+A breathtaking, highly detailed anime illustration set in the dark industrial fantasy world of **MACHINA NOCTURNE**, a sprawling Victorian steampunk metropolis where enormous clockwork towers rise above Gothic architecture, massive brass gears turn beneath elevated railways, and magnificent steam-powered airships drift through a golden-violet sunset. Cobblestone streets shimmer beneath amber gaslights, while industrial smokestacks release thick clouds of steam into the evening sky.
+
+In the foreground stand two legendary protagonists, **Darius Vellmont and Lyra Caelwyn**, surrounded by intricate machinery and mechanical wonders.
+
+**Darius Vellmont**, a rugged 30-year-old human swordsman with messy dark hair, piercing steel-gray eyes, light facial stubble, and a powerful athletic physique, wears elaborate blackened-steel and antique-brass armor. His reinforced mechanical arm features exposed rotating gears, hydraulic pistons, glowing pressure gauges, and intricate clockwork mechanisms. A long crimson scarf flows dramatically behind his weathered military coat. He grips an enormous mechanical broadsword engraved with industrial runes, its blade reflecting the fiery sunset. His expression is fierce, determined, and unwavering.
+
+Beside him stands **Lyra Caelwyn**, a brilliant young clockwork inventor with flowing violet-purple hair streaked with luminous silver-white, expressive violet eyes, and an elegant yet mischievous smile. She wears a sophisticated Victorian-inspired outfit featuring a tailored dark leather waistcoat, ivory blouse, short layered skirt decorated with miniature brass gears, fitted belts, leather straps, ornate buckles, and knee-high mechanical boots. Delicate clockwork gauntlets cover her hands, while a sophisticated mechanical eyepiece rests above one eye. Several luminous golden gears levitate around her, forming intricate magical engineering patterns.
+
+Behind them, an enormous cathedral-like clock tower dominates the skyline, its exposed mechanisms glowing with mysterious blue aether energy. Mechanical guardians patrol distant rooftops, suspended railway systems curve between towering factories, and floating airships illuminate the clouds with powerful searchlights.
+
+Darius stands protectively with his broadsword angled toward the ground, while Lyra confidently raises one hand, manipulating a floating holographic clockwork mechanism. Their contrasting personalities create a powerful visual dynamic: **Darius embodies strength, determination, and controlled fury, while Lyra represents intelligence, elegance, and unpredictable mechanical genius.**
+
+The atmosphere blends technological wonder with approaching danger, suggesting a mysterious conspiracy hidden beneath the city's magnificent industrial empire.
+
+**Art direction:** Masterpiece-quality 1990s anime OVA illustration, sophisticated character designs, detailed cel shading, expressive anime eyes, elaborate Victorian clothing, realistic brass and copper textures, mechanical precision, cinematic wide-angle composition, dramatic low-angle perspective, glowing steam, atmospheric depth, painterly industrial backgrounds, warm sunset highlights contrasted with cool blue machinery, rich shadows, dynamic wind effects, subtle vintage film grain, beautifully detailed architecture, epic fantasy adventure atmosphere.
+
+**Composition:** 16:9 widescreen anime key visual, full-body characters, detailed foreground and expansive steampunk skyline, suitable for an original anime series poster.
+
+**Negative prompt:** Photorealism, live action, 3D rendering, chibi, childish proportions, modern city, futuristic plastic armor, generic fantasy clothing, blurry machinery, poorly drawn hands, extra fingers, distorted anatomy, inconsistent character designs, flat lighting, low detail, watermark.r prompt format** with no timestamps and no extra explanation.
+```
+
+</details>
+
+[单页 · Case page](./x-2128668385755992400.md) · [原帖 · Source](https://x.com/maell55/status/2128668385755992400)
+
+### 16. [游园惊梦：手绘水彩动画（15s） · The Peony Pavilion dream: hand-drawn watercolor animation (15s)](./woshipm-garden-dream-watercolor-15s.md)
 
 `15s · 16:9 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -223,7 +1052,7 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 
 [单页 · Case page](./woshipm-garden-dream-watercolor-15s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
 
-### 6. [针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s） · Needle-felt stop-motion: a seaside sketcher and a fallen old lady (30s)](./woshipm-wool-felt-coast-30s.md)
+### 17. [针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s） · Needle-felt stop-motion: a seaside sketcher and a fallen old lady (30s)](./woshipm-wool-felt-coast-30s.md)
 
 `30s · 16:9 · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 

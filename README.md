@@ -2,7 +2,7 @@
 
 # MAGI 2 Prompts & Real Cases
 
-<p align="center"><strong>61 sourced, verbatim MAGI 2 prompts (48 with animated previews) plus 26 starter templates, organised by what you want to make.</strong></p>
+<p align="center"><strong>115 sourced, verbatim MAGI 2 prompts (102 with animated previews) plus 26 starter templates, organised by what you want to make.</strong></p>
 
 <p align="center"><b>English</b> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a></p>
 
@@ -17,18 +17,24 @@
 <td align="center" valign="top" width="33%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="260" alt="A hand-drawn miniature adventurer"></a><br><a href="./cases/x-2125940546598293935.md"><b>A hand-drawn miniature adventurer</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
 <td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/higgsfield-guide-01.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>duration n/a · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="260" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
+</tr>
 </table>
 
 <p align="center">
+  <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/Try%20online-trymagi2.com-64748b?style=flat-square" alt="Try online trymagi2.com"></a>
   <img src="https://img.shields.io/badge/Model-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="Model MAGI 2 (480B MoE)">
-  <img src="https://img.shields.io/badge/Real%20cases-61%20sourced-f59e0b?style=flat-square" alt="Real cases 61 sourced">
-  <img src="https://img.shields.io/badge/Previews-48%20animated-db2777?style=flat-square" alt="Previews 48 animated">
+  <img src="https://img.shields.io/badge/Real%20cases-115%20sourced-f59e0b?style=flat-square" alt="Real cases 115 sourced">
+  <img src="https://img.shields.io/badge/Previews-102%20animated-db2777?style=flat-square" alt="Previews 102 animated">
   <img src="https://img.shields.io/badge/Starter%20templates-26-2563eb?style=flat-square" alt="Starter templates 26">
   <img src="https://img.shields.io/badge/Dataset-JSON%20%2B%20CLI-059669?style=flat-square" alt="Dataset JSON + CLI">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT"></a>
 </p>
 
-<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a> · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a></p>
+<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a> · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a> · Try online: <a href="https://trymagi2.com/">trymagi2.com</a></p>
 
 ---
 
@@ -86,35 +92,35 @@ One continuous FPV shot with a hard 'no cuts' rule, exactly one slow-motion beat
 
 | Date | Case | Category | Settings | Preview |
 |---|---|---|---|---|
-| 2026-12-03 | [UGC ad of a man unboxing multivitamins](./cases/x-2128372104793919518.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 15s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-12-02 | [Motorcycle journey through the Himalayan mountains](./cases/x-2127994234057765198.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-11-29 | [A live-action car commercial in the desert](./cases/x-2126727124916584781.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 15s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-11-28 | [Actor monologue comparison in a therapist office](./cases/x-2126620061158834414.md) | [08 · Audio, dialogue & lip-sync](./cases/08-audio-dialogue.md) | 4s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-11-27 | [A cat on a vintage Lisbon tram](./cases/x-2126304231179309362.md) | [04 · Comedy & skits](./cases/04-comedy-skits.md) | duration n/a · aspect n/a · reference-driven · English prompt | ✓ |
-| 2026-11-27 | [A silver-haired runner in hand-drawn animation](./cases/x-2126084218660827582.md) | [09 · Image-to-video & keyframes](./cases/09-image-to-video.md) | 26s · 16:9 · reference-driven · EN + ZH mixed | ✓ |
-| 2026-11-27 | [A racing final decided in milliseconds](./cases/x-2126045556946731324.md) | [01 · Action, chase & single takes](./cases/01-action-single-take.md) | 30s · 16:9 · text-to-video · English prompt | ✓ |
-| 2026-11-27 | [A daughter's last goodbye](./cases/x-2126002009656766654.md) | [05 · Short film, drama & thriller](./cases/05-short-film-drama.md) | 30s · 16:9 · text-to-video · English prompt | ✓ |
+| 2026-12-06 | [A bedroom scare with a funny ending](./cases/x-2129523749208621212.md) | [04 · Comedy & skits](./cases/04-comedy-skits.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
+| 2026-12-06 | [A needle-felt caravan across 11 Silk Road cities](./cases/x-2129471769249743234.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-05 | [A shrine-festival swordswoman against a masked dancer in 25 cuts](./cases/x-2129055603310125203.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 30s · 1:1 · reference-driven · Japanese prompt | ✓ |
+| 2026-12-05 | [A twelve-shot retro fashion campaign with five models](./cases/x-2128933879998451879.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
+| 2026-12-05 | [A rainy night at a countryside train station](./cases/x-2128927343750025564.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · 9:16 · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A steampunk anime promo with narration](./cases/x-2128668385755992400.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A silver spacecraft dives into an awakening alien machine](./cases/x-2128634073547473099.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 15s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A beast-girl animated from a Niji still](./cases/x-2128631574497476751.md) | [09 · Image-to-video & keyframes](./cases/09-image-to-video.md) | 15s · 16:9 · image-to-video · Japanese prompt | ✓ |
 
 ## Browse by what you want to make
 
-All 61 cases and 26 templates share one set of categories; source (official / community) and generation mode are tags.
+All 115 cases and 26 templates share one set of categories; source (official / community) and generation mode are tags.
 
 ### 01 · Action, chase & single takes
 
-One-take FPV chases, racing and creature action with hard physical constraints. **4** cases (4 with preview) · **0** templates.
+One-take FPV chases, racing and creature action with hard physical constraints. **13** cases (13 with preview) · **0** templates.
 
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/x-2125373412910747712.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125537498659225849.md"><img src="./previews/x-2125537498659225849.webp" width="300" alt="A cheetah chase across the savannah"></a><br><a href="./cases/x-2125537498659225849.md"><b>A cheetah chase across the savannah</b></a><br><sub>20s · 21:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>duration n/a · 16:9 · text-to-video · Chinese prompt</sub></td>
 </tr>
 </table>
 
-[See all 4 cases →](./cases/01-action-single-take.md)
+[See all 13 cases →](./cases/01-action-single-take.md)
 
 ### 02 · Anime, 2D & stylized animation
 
-Hand-drawn, 3D-animated and mixed-media prompts with locked art direction. **6** cases (4 with preview) · **2** templates.
+Hand-drawn, 3D-animated and mixed-media prompts with locked art direction. **17** cases (15 with preview) · **2** templates.
 
 <table>
 <tr>
@@ -123,37 +129,37 @@ Hand-drawn, 3D-animated and mixed-media prompts with locked art direction. **6**
 </tr>
 </table>
 
-[See all 6 cases →](./cases/02-anime-animation.md)
+[See all 17 cases →](./cases/02-anime-animation.md)
 
 ### 03 · Fantasy & surreal worlds
 
-Myth, magic realism, impossible transitions and reference-driven set pieces. **5** cases (3 with preview) · **1** templates.
+Myth, magic realism, impossible transitions and reference-driven set pieces. **13** cases (11 with preview) · **1** templates.
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/x-2125795267643589086.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125650981350428965.md"><img src="./previews/x-2125650981350428965.webp" width="300" alt="The door in the sky"></a><br><a href="./cases/x-2125650981350428965.md"><b>The door in the sky</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 </table>
 
-[See all 5 cases →](./cases/03-fantasy-surreal.md)
+[See all 13 cases →](./cases/03-fantasy-surreal.md)
 
 ### 04 · Comedy & skits
 
-Physical comedy, sketches and multi-location gag sequences. **7** cases (5 with preview) · **0** templates.
+Physical comedy, sketches and multi-location gag sequences. **13** cases (11 with preview) · **0** templates.
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="A cat on a vintage Lisbon tram"></a><br><a href="./cases/x-2126304231179309362.md"><b>A cat on a vintage Lisbon tram</b></a><br><sub>duration n/a · aspect n/a · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125909905882415605.md"><img src="./previews/x-2125909905882415605.webp" width="300" alt="Three brothers meet a drunken master"></a><br><a href="./cases/x-2125909905882415605.md"><b>Three brothers meet a drunken master</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
 </tr>
 </table>
 
-[See all 7 cases →](./cases/04-comedy-skits.md)
+[See all 13 cases →](./cases/04-comedy-skits.md)
 
 ### 05 · Short film, drama & thriller
 
-Emotional drama, suspense and multi-shot narrative shorts with dialogue and diegetic sound. **6** cases (6 with preview) · **4** templates.
+Emotional drama, suspense and multi-shot narrative shorts with dialogue and diegetic sound. **9** cases (9 with preview) · **4** templates.
 
 <table>
 <tr>
@@ -162,11 +168,11 @@ Emotional drama, suspense and multi-shot narrative shorts with dialogue and dieg
 </tr>
 </table>
 
-[See all 6 cases →](./cases/05-short-film-drama.md)
+[See all 9 cases →](./cases/05-short-film-drama.md)
 
 ### 06 · Commercial, UGC & social ads
 
-Product films, UGC-style ads and vlogs, from 12 to 30 seconds. **9** cases (9 with preview) · **9** templates.
+Product films, UGC-style ads and vlogs, from 12 to 30 seconds. **14** cases (14 with preview) · **9** templates.
 
 <table>
 <tr>
@@ -175,11 +181,11 @@ Product films, UGC-style ads and vlogs, from 12 to 30 seconds. **9** cases (9 wi
 </tr>
 </table>
 
-[See all 9 cases →](./cases/06-commercial-ugc.md)
+[See all 14 cases →](./cases/06-commercial-ugc.md)
 
 ### 07 · Music video & performance
 
-Music-video structure, performance and song-driven timing. **2** cases (2 with preview) · **1** templates.
+Music-video structure, performance and song-driven timing. **6** cases (6 with preview) · **1** templates.
 
 <table>
 <tr>
@@ -188,11 +194,11 @@ Music-video structure, performance and song-driven timing. **2** cases (2 with p
 </tr>
 </table>
 
-[See all 2 cases →](./cases/07-music-video.md)
+[See all 6 cases →](./cases/07-music-video.md)
 
 ### 08 · Audio, dialogue & lip-sync
 
-Quoted lines with speaker and timing, foley-only clips, multilingual speech. **11** cases (8 with preview) · **4** templates.
+Quoted lines with speaker and timing, foley-only clips, multilingual speech. **12** cases (9 with preview) · **4** templates.
 
 <table>
 <tr>
@@ -201,33 +207,33 @@ Quoted lines with speaker and timing, foley-only clips, multilingual speech. **1
 </tr>
 </table>
 
-[See all 11 cases →](./cases/08-audio-dialogue.md)
+[See all 12 cases →](./cases/08-audio-dialogue.md)
 
 ### 09 · Image-to-video & keyframes
 
-Start-frame and start/end-frame animation, and style-locked continuation. **5** cases (3 with preview) · **4** templates.
+Start-frame and start/end-frame animation, and style-locked continuation. **7** cases (5 with preview) · **4** templates.
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126392321587720222.md"><img src="./previews/x-2126392321587720222.webp" width="300" alt="A 30-second seamless loop that opens on a Midjourney frame"></a><br><a href="./cases/x-2126392321587720222.md"><b>A 30-second seamless loop that opens on a Midjourney frame</b></a><br><sub>30s · 16:9 · image-to-video · English prompt</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126084218660827582.md"><img src="./previews/x-2126084218660827582.webp" width="300" alt="A silver-haired runner in hand-drawn animation"></a><br><a href="./cases/x-2126084218660827582.md"><b>A silver-haired runner in hand-drawn animation</b></a><br><sub>26s · 16:9 · reference-driven · EN + ZH mixed</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-07.md"><img src="./previews/higgsfield-guide-07.webp" width="300" alt="Silent Transition Between Two Frames"></a><br><a href="./cases/higgsfield-guide-07.md"><b>Silent Transition Between Two Frames</b></a><br><sub>8s · 16:9 · start/end frames · English prompt</sub></td>
 </tr>
 </table>
 
-[See all 5 cases →](./cases/09-image-to-video.md)
+[See all 7 cases →](./cases/09-image-to-video.md)
 
 ### 10 · Reference-driven (Omni)
 
-Prompts that assign roles to uploaded images, video and audio. **6** cases (4 with preview) · **1** templates.
+Prompts that assign roles to uploaded images, video and audio. **11** cases (9 with preview) · **1** templates.
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-04.md"><img src="./previews/higgsfield-guide-04.webp" width="300" alt="Product With Image References"></a><br><a href="./cases/higgsfield-guide-04.md"><b>Product With Image References</b></a><br><sub>10s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-06.md"><img src="./previews/higgsfield-guide-06.webp" width="300" alt="Copied Camera Move With Uploaded Music"></a><br><a href="./cases/higgsfield-guide-06.md"><b>Copied Camera Move With Uploaded Music</b></a><br><sub>10s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2127737483223826496.md"><img src="./previews/x-2127737483223826496.webp" width="95" height="169" alt="A confident room walk with a locked reference outfit"></a><br><a href="./cases/x-2127737483223826496.md"><b>A confident room walk with a locked reference outfit</b></a><br><sub>15s · 9:16 · reference-driven · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2128129144789594215.md"><img src="./previews/x-2128129144789594215.webp" width="95" height="169" alt="A doll-to-human transformation with a locked red-haired character"></a><br><a href="./cases/x-2128129144789594215.md"><b>A doll-to-human transformation with a locked red-haired character</b></a><br><sub>20s · 9:16 · reference-driven · Chinese prompt</sub></td>
 </tr>
 </table>
 
-[See all 6 cases →](./cases/10-reference-driven.md)
+[See all 11 cases →](./cases/10-reference-driven.md)
 
 ## Starter templates
 
@@ -313,7 +319,7 @@ python3 scripts/build_prompt.py --category audio-dialogue
 # Print a copy-ready prompt by ID
 python3 scripts/build_prompt.py --show multi-shot-night-market
 
-# Browse the 61 real-world cases and print one
+# Browse the 115 real-world cases and print one
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
 python3 scripts/build_prompt.py --show-case x-2125373412910747712
 
@@ -335,10 +341,10 @@ magi-2-prompt-templates/
 README.md                # English home page (generated)
 README.zh-CN.md          # Chinese home page (generated)
 CONTRIBUTING.md          # How to add cases, templates and previews
-previews/                # 2–3 s silent animated previews (.webp) + poster frames (.jpg) for 48 cases
+previews/                # 2–3 s silent animated previews (.webp) + poster frames (.jpg) for 102 cases
 cases/README.md          # Case index, sources, rights & takedown
 cases/NN-<category>.md   # 10 category pages: preview wall, folded prompts, starter templates
-cases/<id>.md            # 61 single-case pages
+cases/<id>.md            # 115 single-case pages
 templates/               # 26 starter templates (kept in their 5 original files)
 guides/                  # Prompt tips, syntax, exclusions, audio fixes, local hardware
 data/cases.json          # Case data (single source of truth)
@@ -385,7 +391,7 @@ Sand.ai's **MAGI 2** (480B MoE, ~28B active parameters) differs sharply from sil
 2. **Native synchronized audio** (foley, room tone, score, and lip-synced speech generated in the same pass).
 3. **Omni-Reference conditioning** (start/end keyframes plus up to 20 multimodal references: 10 images, 5 videos, 5 audio clips).
 
-Short tag-soup prompts (*"cinematic 8k masterpiece"*) waste these strengths and frequently produce drifting camera motion or silent audio tracks. This repository packages **26 tested prompt templates**, **61 sourced real-world cases** (verbatim prompts with author and link), **5 practical engineering guides**, a **machine-readable JSON dataset**, and a **Python CLI prompt linter** so creators and developers can ship reliable 1080p renders faster.
+Short tag-soup prompts (*"cinematic 8k masterpiece"*) waste these strengths and frequently produce drifting camera motion or silent audio tracks. This repository packages **26 tested prompt templates**, **115 sourced real-world cases** (verbatim prompts with author and link), **5 practical engineering guides**, a **machine-readable JSON dataset**, and a **Python CLI prompt linter** so creators and developers can ship reliable 1080p renders faster.
 
 > **Want to test prompts immediately without setting up GPUs or monthly subscriptions?**
 > Try the hosted 5-second 1080p playground & specs hub at **[trymagi2.com](https://trymagi2.com/)** (pay-as-you-go credit packs, no subscription).

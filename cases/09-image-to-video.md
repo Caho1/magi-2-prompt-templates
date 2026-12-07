@@ -6,14 +6,18 @@
 
 Start-frame and start/end-frame animation, and style-locked continuation.
 
-> **5** 条案例（3 条有预览）· **4** 套起始模板 · 5 cases (3 with preview), 4 starter templates.  
+> **7** 条案例（5 条有预览）· **4** 套起始模板 · 7 cases (5 with preview), 4 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
 
 <table>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126392321587720222.md"><img src="../previews/x-2126392321587720222.webp" width="260" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="../cases/x-2126392321587720222.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126084218660827582.md"><img src="../previews/x-2126084218660827582.webp" width="260" alt="手绘动画里的银发跑者"></a><br><a href="../cases/x-2126084218660827582.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128631574497476751.md"><img src="../previews/x-2128631574497476751.webp" width="260" alt="用 Niji 静帧驱动的兽族少女"></a><br><a href="../cases/x-2128631574497476751.md"><b>用 Niji 静帧驱动的兽族少女</b></a><br><sub>15s · 16:9 · 图生视频 · 日文提示词</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-07.md"><img src="../previews/higgsfield-guide-07.webp" width="260" alt="两帧之间的无声过渡"></a><br><a href="../cases/higgsfield-guide-07.md"><b>两帧之间的无声过渡</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/runware-first-06.md"><img src="../previews/runware-first-06.webp" width="260" alt="Runware 首尾帧主示例"></a><br><a href="../cases/runware-first-06.md"><b>Runware 首尾帧主示例</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
 </tr>
@@ -21,7 +25,38 @@ Start-frame and start/end-frame animation, and style-locked continuation.
 
 ## 案例 · Cases
 
-### 1. [手绘动画里的银发跑者 · A silver-haired runner in hand-drawn animation](./x-2126084218660827582.md)
+### 1. [从 Midjourney 画面起步的 30 秒无缝循环 · A 30-second seamless loop that opens on a Midjourney frame](./x-2126392321587720222.md)
+
+`30s · 16:9 · 图生视频 · 英文提示词` · 社区 · X · @minuitIA · 40 赞 · 6 收藏 · 1,001 浏览（2026-12-07 查看）
+
+开头写明把 <<<image_1>>> 作为开场画面和严格的风格参考，并要求一镜到底、首尾无缝循环；画面必须保持明确的 2D 手绘感。
+
+<sub>Starts with 'Use <<<image_1>>> as the opening frame and strict visual style reference' and asks for one continuous shot designed as a perfect loop; everything must stay clearly 2D and painted.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,314 字符）</summary>
+
+```text
+30 seconds, 16:9, single continuous shot, designed as a perfect seamless loop. Use <<<image_1>>> as the opening frame and strict visual style reference.
+Create a high-energy premium 2D animated sequence with a hand-painted steampunk aesthetic. Everything must remain clearly 2D: painted backgrounds, frame-by-frame character animation, multiplane depth, redrawn perspective shifts, layered parallax, stylized motion smears, foreground wipes, and dynamic 2D camera choreography. Never feel like 3D CGI.
+The elegant Victorian woman stands in the foreground admiring the city, but nothing is calm or static. From frame one, she is alive: breathing, blinking, slight head turn, shifting gaze, hair moving, feather whipping, dress rippling in the wind. The entire city is in constant motion: smoke drifting, steam bursting, birds circling, airships moving, propellers spinning, pedestrians crossing bridges, gears rotating, clock hands advancing, lights flickering, fabrics fluttering, distant silhouettes moving in windows.
+[0–4s] Start instantly with a bold, unexpected movement: the camera whips from behind a passing foreground smoke plume into a fast curved slingshot orbit around the woman, creating strong multiplane parallax and a sense of acceleration. She turns her head with wonder as the city opens behind her.
+[4–8s] Without slowing down, the camera snaps over her shoulder and gets pulled forward into the city in a diagonal descending rush. Use aggressive 2D parallax and hand-painted perspective redraws. Foreground rooftops, cables, chimneys and bridge elements slash across frame with energetic motion.
+[8–13s] The camera dives between tall painted buildings in a fast S-curve path, banking left then right, skimming close to glowing windows, iron balconies, moving gears and steam vents. Add stylized 2D motion smears and rapid foreground occlusions to make the movement feel visceral and original.
+[13–18s] The camera shoots under a suspended bridge crowded with moving pedestrians, then gets visually “kicked” upward by a blast of steam into a sudden rising arc. It passes beside a moving carriage and through a flock of birds, with layered 2D depth constantly shifting.
+[18–22s] A giant steampunk airship crosses the frame. The camera hooks around its nose in a sharp curved swing, races alongside its spinning propellers and hanging cables, then whips away in a dramatic change of direction toward the clock tower.
+[22–26s] The camera performs a fast spiral climb around the giant clock tower, but not as a smooth elegant circle: make it more surprising and graphic, with elastic acceleration, fluctuating distance, extreme parallax, spinning gears, moving clock hands, birds exploding outward, drifting smoke and flashing light through the tower structure.
+[26–30s] Instead of ending on a reveal, the camera gets flung outward from the tower in a wide arcing return, slicing through layers of smoke and architecture, then reconnects to a framing extremely close to the opening position around the woman. The end must match the beginning in composition, motion direction and energy, so the last frame loops invisibly back into the first frame. The loop must feel like a perpetual kinetic orbit, not a scene with a conclusion.
+Keep the motion continuously alive and varied across the whole shot. No static beats, no calm plateau, no dead time. Every second must introduce new parallax, new depth interaction, or a fresh directional shift. Make the camera choreography feel bold, playful, inventive and viral, like a thrilling 2D rollercoaster through a living steampunk painting.
+Strictly preserve the original painterly 2D identity at all times: visible brushstrokes, textured painted surfaces, Gothic Victorian steampunk architecture, dark bronze and desaturated teal palette, glowing amber windows, dramatic clouds, rich chiaroscuro, atmospheric haze, and a handcrafted animated-film look. Newly revealed city areas must feel like natural extensions of the same painted world.
+No photorealism, no 3D rendering, no CGI look, no plastic textures, no static hold, no slow contemplative pacing, no frozen background, no still-image panning, no puppet-like cutout motion, no texture flicker, no ending freeze, no hard reset, no cuts, no teleportation, no architecture morphing, no music, no subtitle
+```
+
+</details>
+
+[单页 · Case page](./x-2126392321587720222.md) · [原帖 · Source](https://x.com/minuitIA/status/2126392321587720222)
+
+### 2. [手绘动画里的银发跑者 · A silver-haired runner in hand-drawn animation](./x-2126084218660827582.md)
 
 `26s · 16:9 · 参考驱动 · 中英混合` · 社区 · X · @yachimat_manga · 38 赞 · 12 收藏 · 5,191 浏览（2026-12-07 查看）
 
@@ -71,7 +106,102 @@ HiggsFieldのMAGI-2でつくりました
 
 [单页 · Case page](./x-2126084218660827582.md) · [原帖 · Source](https://x.com/yachimat_manga/status/2126084218660827582)
 
-### 2. [两帧之间的无声过渡 · Silent Transition Between Two Frames](./higgsfield-guide-07.md)
+### 3. [用 Niji 静帧驱动的兽族少女 · A beast-girl animated from a Niji still](./x-2128631574497476751.md)
+
+`15s · 16:9 · 图生视频 · 日文提示词` · 社区 · X · @su_nagomi · 6 赞 · 0 收藏 · 285 浏览（2026-12-07 查看）
+
+图生视频：角色来自 Niji 生成的参考图；提示词锁定脸、发型、左右不对称的眼睛、耳朵和配色，让少女的动作触发森林变形。
+
+<sub>Image-to-video: the character comes from a Niji-made reference image; the prompt keeps face, hair, asymmetrical eyes, ears and colours fixed and lets the girl's actions trigger the forest's transformations.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,535 字符）</summary>
+
+```text
+【15秒｜16:9｜シュールアート・手描き2Dアニメーション】
+
+■ 全体仕様
+映像コンセプト：奇妙な獣族の少女が、木の内部に広がる不思議な森を変化させていく実験的アニメーション。
+映像スタイル：2D手描き日本アニメーション、シュールアート、紙の切り絵コラージュ、色鉛筆、絵の具、ラフなインク線。
+色彩：鮮やかな赤・青・黄色・緑を基調に、くすんだ紙の色や不規則な色面を混ぜる。
+画面比率：16:9
+尺：15秒
+主人公：Nijiで作成した獣族の少女。参照画像の顔・髪型・左右非対称の目・耳・衣装・色彩を全編で維持する。
+舞台：巨大な木の内部。木の幹の内側に、根や枝、奇妙な花が広がる異世界。
+演出方針：少女の動作をきっかけに周囲の木々が変形する。無関係な変化を連続させず、ひとつの動作から次の現象へつなげる。
+■ CUT01｜0.0〜3.0秒「木の中の少女」
+Visuals：
+巨大な木の内部。幹の内側が洞窟のように広がり、壁面には複雑な根が走っている。画面中央の奥に、奇妙な獣族の少女が小さく立っている。少女は動かず、周囲の小さな葉や紙片だけが静かに揺れている。
+Camera：
+24mm広角。木の内部を見渡す遠景からスタート。カメラは手前の太い根をかすめながら、少女に向かって素早くドリーイン。最後に少女の全身が見える距離で止まる。
+Lens(mm)：24mm
+Lighting：
+木の内部は暗め。奥から差し込む黄色と青の不思議な光。少女の輪郭に柔らかい逆光。
+Motion・SFX：
+紙片がゆっくり浮遊。木の内部から低い軋み音。遠くで小さな木の鼓動のような音。
+■ CUT02｜3.0〜6.0秒「奇妙な振り向き」
+Visuals：
+少女がゆっくりこちらを振り向く。左右の目が別々の方向へ動き、片方の耳が上に伸び、もう片方の耳が後ろへ折れる。髪の一部が細い根のように伸び、空中でくねる。表情は無表情に近いが、どこか不思議な好奇心を感じさせる。
+Camera：
+50mm。少女の胸上から顔へ向けて斜めに回り込む。振り向きに合わせて短く横移動し、最後は顔のアップ。
+Lens(mm)：50mm
+Lighting：
+顔の片側に赤い反射光、反対側に青い陰影。手描きの色面が微妙に揺れる。
+Motion・SFX：
+目・耳・髪がそれぞれ異なるタイミングで動く。振り向きに合わせて紙が擦れる音。最後に小さな木のきしみ音。
+■ CUT03｜6.0〜10.0秒「森が折れ曲がる」
+Visuals：
+少女が片手の人差し指をゆっくり動かす。その動きに反応して、目の前の木の根が折り紙のように折れ曲がる。木の幹の表面が紙の切り絵のようにめくれ、内側から奇妙な目を持つ花が現れる。背景の木々も連動して左右に傾き、空間全体が平面のコラージュへ変化していく。
+Camera：
+35mm。指先のクローズアップから、動きに合わせてカメラを横へスライド。折れ曲がる根を手前に大きく入れ、奥の森まで見せる。最後は軽く回り込んで変形した空間を立体的に捉える。
+Lens(mm)：35mm
+Lighting：
+背景の色が変形に合わせて赤・黄色・青へ切り替わる。影は紙を重ねたような硬い形。
+Motion・SFX：
+指の動きから根の変形へ、順番に動きが伝わる。紙を折る音、木がきしむ音、花が開く乾いた音。動きは滑らかだが、形状変化は大胆に。
+■ CUT04｜10.0〜13.0秒「木の内部が生きている」
+Visuals：
+木の幹から現れた巨大な目がゆっくり開く。周囲の花も一斉にこちらを向く。根が生き物の触手のように持ち上がり、少女の背後で大きな円を描く。少女は驚くことなく、その光景を見つめている。森そのものがひとつの巨大な生物だったことを感じさせる。
+Camera：
+24mm。少女の背後から勢いよく上昇し、巨大な目と変形した森を一気に見せる。続けて短い弧を描くカメラ移動で空間の奥行きを強調する。
+Lens(mm)：24mm
+Lighting：
+巨大な目が開く瞬間、内部から白と黄色の光が漏れる。周囲の色面が一瞬だけ強く発色する。
+Motion・SFX：
+目のまばたき、根の持ち上がり、花の回転が連動する。低い共鳴音と、複数の紙片が一斉に動く音。
+■ CUT05｜13.0〜15.0秒「正体」
+Visuals：
+少女の顔のアップ。少女がカメラをまっすぐ見つめる。顔の輪郭が一瞬だけ紙のパーツのようにずれ、目・口・耳の配置が別の生き物の顔へ変化する。次の瞬間、元の少女の顔に戻る。最後は最初の静かな木の内部の構図に戻り、少女だけがこちらを見つめている。
+Camera：
+85mm。顔の正面へゆっくり寄る。変形の瞬間だけ画面を短く揺らし、最後は完全に静止。
+Lens(mm)：85mm
+Lighting：
+顔の色面が一瞬だけ反転する。最後は暖色の柔らかい光に戻す。
+Motion・SFX：
+顔のパーツが紙の切り絵のようにずれて再構成される。短い逆再生音と紙が重なる音。最後は音を一瞬止め、余韻を残す。
+■ BGM・音響設計
+BGM：不思議で少し不安になる実験的なアンビエント。木の内部を思わせる低いドローン音に、木琴や不規則なピアノ音を混ぜる。テンポは一定にせず、映像の変化に合わせて音の密度を上げる。
+SE：
+・冒頭：木の軋み、紙片が揺れる音
+・振り向き：紙の擦れる音、小さなクリック音
+・森の変形：紙を折る音、木のきしみ、花が開く音
+・巨大な目：低い共鳴音
+・ラスト：逆再生音、短い無音
+■ 制作・品質確認ポイント
+・主人公の顔、目、耳、髪、衣装のデザインを全カットで維持する。
+・少女の指の動きが森の変形を引き起こす因果関係を明確にする。
+・木の根や枝は、突然別の場所に出現させず、元の形から連続して変形させる。
+・2D手描きの線や紙の質感を維持し、途中で写実的な3D映像に変わらないようにする。
+・カメラは遠景、顔のアップ、横移動、上昇、回り込みと変化をつける。
+・最後の顔の変形は短く明確に見せ、元の少女に戻して終わる。
+・細かい模様を増やしすぎず、主人公と森の変化が画面で読み取れる構図を優先する。
+```
+
+</details>
+
+[单页 · Case page](./x-2128631574497476751.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128631574497476751)
+
+### 4. [两帧之间的无声过渡 · Silent Transition Between Two Frames](./higgsfield-guide-07.md)
 
 `8s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -100,7 +230,7 @@ POSITIVE LOCKS: the same three students until they leave; each one walks out thr
 
 [单页 · Case page](./higgsfield-guide-07.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 3. [Runware 首尾帧主示例 · Runware first-and-last-frame hero example](./runware-first-06.md)
+### 5. [Runware 首尾帧主示例 · Runware first-and-last-frame hero example](./runware-first-06.md)
 
 `8s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -119,7 +249,7 @@ Open on the first frame and end exactly on the last frame. Two hands, the only h
 
 [单页 · Case page](./runware-first-06.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/first-and-last-frame)
 
-### 4. [让一张静态图动起来 · Animate a Still Image](./higgsfield-guide-08.md)
+### 6. [让一张静态图动起来 · Animate a Still Image](./higgsfield-guide-08.md)
 
 `6s · 16:9 · 首尾帧 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -146,7 +276,7 @@ SOUND: the soft rhythmic creak of the ropes on the branch, the swish of satin wi
 
 [单页 · Case page](./higgsfield-guide-08.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 5. [宋代绢本画：孩童击球（首帧图生视频，15s 1:1） · Song-dynasty silk painting: children playing ball (first-frame I2V, 15s, 1:1)](./woshipm-song-painting-ball-i2v.md)
+### 7. [宋代绢本画：孩童击球（首帧图生视频，15s 1:1） · Song-dynasty silk painting: children playing ball (first-frame I2V, 15s, 1:1)](./woshipm-song-painting-ball-i2v.md)
 
 `15s · 1:1 · 图生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 

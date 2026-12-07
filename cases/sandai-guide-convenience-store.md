@@ -92,7 +92,7 @@ with the action. No background music, dialogue, or subtitles.
 | 时长 · Duration | 15 s |
 | 画幅 · Aspect ratio | 16:9 |
 | 音频 · Audio | on (no music/dialogue) |
-| 提示词语言 · Prompt language | en |
+| 提示词语言 · Prompt language | 英文提示词 / English prompt |
 | 核对方式 · Verification | copied from the official guide page (fetched 2026-12-07); sections concatenated in page order |
 | 案例 ID | `sandai-guide-convenience-store` |
 
