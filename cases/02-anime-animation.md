@@ -13,35 +13,35 @@ Hand-drawn, 3D-animated and mixed-media prompts with locked art direction.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125791629982437711.md"><img src="../previews/x-2125791629982437711.webp" width="260" alt="暗黑民间故事里的盲剑客"></a><br><a href="../cases/x-2125791629982437711.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125940546598293935.md"><img src="../previews/x-2125940546598293935.webp" width="260" alt="手绘迷你冒险家"></a><br><a href="../cases/x-2125940546598293935.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125654313825628182.md"><img src="../previews/x-2125654313825628182.webp" width="260" alt="实拍城市里的迷你探险家"></a><br><a href="../cases/x-2125654313825628182.md"><b>实拍城市里的迷你探险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/blind-swordsman-folktale.md"><img src="../previews/blind-swordsman-folktale.webp" width="260" alt="暗黑民间故事里的盲剑客"></a><br><a href="../cases/blind-swordsman-folktale.md"><b>暗黑民间故事里的盲剑客</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/hand-drawn-miniature-adventurer.md"><img src="../previews/hand-drawn-miniature-adventurer.webp" width="260" alt="手绘迷你冒险家"></a><br><a href="../cases/hand-drawn-miniature-adventurer.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/miniature-explorer-live-city.md"><img src="../previews/miniature-explorer-live-city.webp" width="260" alt="实拍城市里的迷你探险家"></a><br><a href="../cases/miniature-explorer-live-city.md"><b>实拍城市里的迷你探险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126543884130148365.md"><img src="../previews/x-2126543884130148365.webp" width="121" height="146" alt="手绘 2D 浪漫海洋冒险"></a><br><a href="../cases/x-2126543884130148365.md"><b>手绘 2D 浪漫海洋冒险</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125522773258952776.md"><img src="../previews/x-2125522773258952776.webp" width="260" alt="爸爸的小帮厨"></a><br><a href="../cases/x-2125522773258952776.md"><b>爸爸的小帮厨</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125832298574590127.md"><img src="../previews/x-2125832298574590127.webp" width="260" alt="小小厨师团队做一份巨大早餐"></a><br><a href="../cases/x-2125832298574590127.md"><b>小小厨师团队做一份巨大早餐</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/romantic-ocean-adventure-2d.md"><img src="../previews/romantic-ocean-adventure-2d.webp" width="121" height="146" alt="手绘 2D 浪漫海洋冒险"></a><br><a href="../cases/romantic-ocean-adventure-2d.md"><b>手绘 2D 浪漫海洋冒险</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/dads-little-sous-chef.md"><img src="../previews/dads-little-sous-chef.webp" width="260" alt="爸爸的小帮厨"></a><br><a href="../cases/dads-little-sous-chef.md"><b>爸爸的小帮厨</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/tiny-kitchen-crew-breakfast.md"><img src="../previews/tiny-kitchen-crew-breakfast.webp" width="260" alt="小小厨师团队做一份巨大早餐"></a><br><a href="../cases/tiny-kitchen-crew-breakfast.md"><b>小小厨师团队做一份巨大早餐</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125574502285529485.md"><img src="../previews/x-2125574502285529485.webp" width="260" alt="巨大城市里的迷你送货骑手"></a><br><a href="../cases/x-2125574502285529485.md"><b>巨大城市里的迷你送货骑手</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125869765927596471.md"><img src="../previews/x-2125869765927596471.webp" width="260" alt="巨型运动用品店里的迷你运动员"></a><br><a href="../cases/x-2125869765927596471.md"><b>巨型运动用品店里的迷你运动员</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2129471769249743234.md"><img src="../previews/x-2129471769249743234.webp" width="260" alt="针毡骆驼商队穿越 11 座丝路古城"></a><br><a href="../cases/x-2129471769249743234.md"><b>针毡骆驼商队穿越 11 座丝路古城</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/tiny-delivery-cyclist.md"><img src="../previews/tiny-delivery-cyclist.webp" width="260" alt="巨大城市里的迷你送货骑手"></a><br><a href="../cases/tiny-delivery-cyclist.md"><b>巨大城市里的迷你送货骑手</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/miniature-athlete-sports-shop.md"><img src="../previews/miniature-athlete-sports-shop.webp" width="260" alt="巨型运动用品店里的迷你运动员"></a><br><a href="../cases/miniature-athlete-sports-shop.md"><b>巨型运动用品店里的迷你运动员</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/needle-felt-silk-road-caravan.md"><img src="../previews/needle-felt-silk-road-caravan.webp" width="260" alt="针毡骆驼商队穿越 11 座丝路古城"></a><br><a href="../cases/needle-felt-silk-road-caravan.md"><b>针毡骆驼商队穿越 11 座丝路古城</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125779677528863023.md"><img src="../previews/x-2125779677528863023.webp" width="260" alt="曼谷夜市动画"></a><br><a href="../cases/x-2125779677528863023.md"><b>曼谷夜市动画</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128927343750025564.md"><img src="../previews/x-2128927343750025564.webp" width="82" height="146" alt="乡间小站的雨夜"></a><br><a href="../cases/x-2128927343750025564.md"><b>乡间小站的雨夜</b></a><br><sub>30s · 9:16 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125812181040242977.md"><img src="../previews/x-2125812181040242977.webp" width="260" alt="昏暗走廊里的动画动作戏"></a><br><a href="../cases/x-2125812181040242977.md"><b>昏暗走廊里的动画动作戏</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/bangkok-night-stalls.md"><img src="../previews/bangkok-night-stalls.webp" width="260" alt="曼谷夜市动画"></a><br><a href="../cases/bangkok-night-stalls.md"><b>曼谷夜市动画</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/rainy-countryside-train-station.md"><img src="../previews/rainy-countryside-train-station.webp" width="82" height="146" alt="乡间小站的雨夜"></a><br><a href="../cases/rainy-countryside-train-station.md"><b>乡间小站的雨夜</b></a><br><sub>30s · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/dim-corridor-anime-action.md"><img src="../previews/dim-corridor-anime-action.webp" width="260" alt="昏暗走廊里的动画动作戏"></a><br><a href="../cases/dim-corridor-anime-action.md"><b>昏暗走廊里的动画动作戏</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127611809943450073.md"><img src="../previews/x-2127611809943450073.webp" width="260" alt="80 年代末 OVA 风科幻对战（20 个镜头）"></a><br><a href="../cases/x-2127611809943450073.md"><b>80 年代末 OVA 风科幻对战（20 个镜头）</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128419327905046819.md"><img src="../previews/x-2128419327905046819.webp" width="260" alt="30 秒波普拼贴动态图形"></a><br><a href="../cases/x-2128419327905046819.md"><b>30 秒波普拼贴动态图形</b></a><br><sub>30s · 16:9 · 文生视频 · 日文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128668385755992400.md"><img src="../previews/x-2128668385755992400.webp" width="260" alt="带旁白的蒸汽朋克动画宣传片"></a><br><a href="../cases/x-2128668385755992400.md"><b>带旁白的蒸汽朋克动画宣传片</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/ova-sci-fi-fight.md"><img src="../previews/ova-sci-fi-fight.webp" width="260" alt="80 年代末 OVA 风科幻对战（20 个镜头）"></a><br><a href="../cases/ova-sci-fi-fight.md"><b>80 年代末 OVA 风科幻对战（20 个镜头）</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/pop-art-paper-collage.md"><img src="../previews/pop-art-paper-collage.webp" width="260" alt="30 秒波普拼贴动态图形"></a><br><a href="../cases/pop-art-paper-collage.md"><b>30 秒波普拼贴动态图形</b></a><br><sub>30s · 16:9 · 文生视频 · 日文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/steampunk-anime-promo.md"><img src="../previews/steampunk-anime-promo.webp" width="260" alt="带旁白的蒸汽朋克动画宣传片"></a><br><a href="../cases/steampunk-anime-promo.md"><b>带旁白的蒸汽朋克动画宣传片</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [暗黑民间故事里的盲剑客 · A blind swordsman in a dark folktale](./x-2125791629982437711.md)
+### 1. [暗黑民间故事里的盲剑客 · A blind swordsman in a dark folktale](./blind-swordsman-folktale.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @oggii_0 · 323 赞 · 42 收藏 · 85,714 浏览（2026-12-07 查看）
 
@@ -58,9 +58,9 @@ Create a 15-second cinematic 2D animated dark-folklore sequence featuring a blin
 
 </details>
 
-[单页 · Case page](./x-2125791629982437711.md) · [原帖 · Source](https://x.com/oggii_0/status/2125791629982437711)
+[单页 · Case page](./blind-swordsman-folktale.md) · [原帖 · Source](https://x.com/oggii_0/status/2125791629982437711)
 
-### 2. [手绘迷你冒险家 · A hand-drawn miniature adventurer](./x-2125940546598293935.md)
+### 2. [手绘迷你冒险家 · A hand-drawn miniature adventurer](./hand-drawn-miniature-adventurer.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @john_my07 · 200 赞 · 116 收藏 · 37,934 浏览（2026-12-07 查看）
 
@@ -121,9 +121,9 @@ No 3D rendering, photorealism, live-action, CGI, anime styling, character duplic
 
 </details>
 
-[单页 · Case page](./x-2125940546598293935.md) · [原帖 · Source](https://x.com/john_my07/status/2125940546598293935)
+[单页 · Case page](./hand-drawn-miniature-adventurer.md) · [原帖 · Source](https://x.com/john_my07/status/2125940546598293935)
 
-### 3. [实拍城市里的迷你探险家 · A miniature explorer in a live-action city](./x-2125654313825628182.md)
+### 3. [实拍城市里的迷你探险家 · A miniature explorer in a live-action city](./miniature-explorer-live-city.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @john_my07 · 228 赞 · 72 收藏 · 37,085 浏览（2026-12-07 查看）
 
@@ -164,9 +164,9 @@ AUDIO: No dialogue and no narration. Use immersive New York street ambience, dis
 
 </details>
 
-[单页 · Case page](./x-2125654313825628182.md) · [原帖 · Source](https://x.com/john_my07/status/2125654313825628182)
+[单页 · Case page](./miniature-explorer-live-city.md) · [原帖 · Source](https://x.com/john_my07/status/2125654313825628182)
 
-### 4. [手绘 2D 浪漫海洋冒险 · Animated romantic ocean adventure comparison](./x-2126543884130148365.md)
+### 4. [手绘 2D 浪漫海洋冒险 · Animated romantic ocean adventure comparison](./romantic-ocean-adventure-2d.md)
 
 `30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @saniaspeaks_ · 203 赞 · 12 收藏 · 17,459 浏览（2026-12-07 查看）
 
@@ -213,9 +213,9 @@ The final result should look like a beautiful, professionally hand-painted 2D an
 
 </details>
 
-[单页 · Case page](./x-2126543884130148365.md) · [原帖 · Source](https://x.com/saniaspeaks_/status/2126543884130148365)
+[单页 · Case page](./romantic-ocean-adventure-2d.md) · [原帖 · Source](https://x.com/saniaspeaks_/status/2126543884130148365)
 
-### 5. [爸爸的小帮厨 · Dad's little sous-chef](./x-2125522773258952776.md)
+### 5. [爸爸的小帮厨 · Dad's little sous-chef](./dads-little-sous-chef.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 169 赞 · 88 收藏 · 46,886 浏览（2026-12-07 查看）
 
@@ -252,9 +252,9 @@ Negative: No distorted faces, extra fingers, flickering, scene jumps, subtitles,
 
 </details>
 
-[单页 · Case page](./x-2125522773258952776.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125522773258952776)
+[单页 · Case page](./dads-little-sous-chef.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125522773258952776)
 
-### 6. [小小厨师团队做一份巨大早餐 · A tiny kitchen crew cooks a giant breakfast](./x-2125832298574590127.md)
+### 6. [小小厨师团队做一份巨大早餐 · A tiny kitchen crew cooks a giant breakfast](./tiny-kitchen-crew-breakfast.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @RuzainaMeer · 141 赞 · 5 收藏 · 13,711 浏览（2026-12-07 查看）
 
@@ -287,9 +287,9 @@ IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, in
 
 </details>
 
-[单页 · Case page](./x-2125832298574590127.md) · [原帖 · Source](https://x.com/RuzainaMeer/status/2125832298574590127)
+[单页 · Case page](./tiny-kitchen-crew-breakfast.md) · [原帖 · Source](https://x.com/RuzainaMeer/status/2125832298574590127)
 
-### 7. [巨大城市里的迷你送货骑手 · A tiny delivery cyclist in a giant city](./x-2125574502285529485.md)
+### 7. [巨大城市里的迷你送货骑手 · A tiny delivery cyclist in a giant city](./tiny-delivery-cyclist.md)
 
 `时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 133 赞 · 52 收藏 · 38,177 浏览（2026-12-07 查看）
 
@@ -307,9 +307,9 @@ Combine expressive hand-drawn 2D animation with photorealistic urban environment
 
 </details>
 
-[单页 · Case page](./x-2125574502285529485.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125574502285529485)
+[单页 · Case page](./tiny-delivery-cyclist.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125574502285529485)
 
-### 8. [巨型运动用品店里的迷你运动员 · A miniature athlete in a giant sports shop](./x-2125869765927596471.md)
+### 8. [巨型运动用品店里的迷你运动员 · A miniature athlete in a giant sports shop](./miniature-athlete-sports-shop.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 128 赞 · 68 收藏 · 31,074 浏览（2026-12-07 查看）
 
@@ -348,9 +348,9 @@ NEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated characte
 
 </details>
 
-[单页 · Case page](./x-2125869765927596471.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125869765927596471)
+[单页 · Case page](./miniature-athlete-sports-shop.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125869765927596471)
 
-### 9. [针毡骆驼商队穿越 11 座丝路古城 · A needle-felt caravan across 11 Silk Road cities](./x-2129471769249743234.md)
+### 9. [针毡骆驼商队穿越 11 座丝路古城 · A needle-felt caravan across 11 Silk Road cities](./needle-felt-silk-road-caravan.md)
 
 `30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @doctorwasif · 80 赞 · 8 收藏 · 5,352 浏览（2026-12-07 查看）
 
@@ -393,9 +393,9 @@ WORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval 
 
 </details>
 
-[单页 · Case page](./x-2129471769249743234.md) · [原帖 · Source](https://x.com/doctorwasif/status/2129471769249743234)
+[单页 · Case page](./needle-felt-silk-road-caravan.md) · [原帖 · Source](https://x.com/doctorwasif/status/2129471769249743234)
 
-### 10. [曼谷夜市动画 · Night stalls in Bangkok](./x-2125779677528863023.md)
+### 10. [曼谷夜市动画 · Night stalls in Bangkok](./bangkok-night-stalls.md)
 
 `时长未写 · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @studio_oneroom · 60 赞 · 22 收藏 · 5,642 浏览（2026-12-07 查看）
 
@@ -470,9 +470,9 @@ cut13:
 
 </details>
 
-[单页 · Case page](./x-2125779677528863023.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125779677528863023)
+[单页 · Case page](./bangkok-night-stalls.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125779677528863023)
 
-### 11. [乡间小站的雨夜 · A rainy night at a countryside train station](./x-2128927343750025564.md)
+### 11. [乡间小站的雨夜 · A rainy night at a countryside train station](./rainy-countryside-train-station.md)
 
 `30s · 9:16 · 文生视频 · 英文提示词` · 社区 · X · @LudovicCreator · 49 赞 · 8 收藏 · 1,608 浏览（2026-12-07 查看）
 
@@ -516,9 +516,9 @@ POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot;
 
 </details>
 
-[单页 · Case page](./x-2128927343750025564.md) · [原帖 · Source](https://x.com/LudovicCreator/status/2128927343750025564)
+[单页 · Case page](./rainy-countryside-train-station.md) · [原帖 · Source](https://x.com/LudovicCreator/status/2128927343750025564)
 
-### 12. [昏暗走廊里的动画动作戏 · Cinematic action in a dim corridor](./x-2125812181040242977.md)
+### 12. [昏暗走廊里的动画动作戏 · Cinematic action in a dim corridor](./dim-corridor-anime-action.md)
 
 `时长未写 · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @studio_oneroom · 30 赞 · 10 收藏 · 2,937 浏览（2026-12-07 查看）
 
@@ -668,9 +668,9 @@ cut14:
 
 </details>
 
-[单页 · Case page](./x-2125812181040242977.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125812181040242977)
+[单页 · Case page](./dim-corridor-anime-action.md) · [原帖 · Source](https://x.com/studio_oneroom/status/2125812181040242977)
 
-### 13. [80 年代末 OVA 风科幻对战（20 个镜头） · A late-1980s OVA sci-fi fight in 20 shots](./x-2127611809943450073.md)
+### 13. [80 年代末 OVA 风科幻对战（20 个镜头） · A late-1980s OVA sci-fi fight in 20 shots](./ova-sci-fi-fight.md)
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @Iancu_ai · 12 赞 · 4 收藏 · 573 浏览（2026-12-07 查看）
 
@@ -725,9 +725,9 @@ SOUND: wind, the rising buzz of the drone swarm, sharp retro laser shots, small 
 
 </details>
 
-[单页 · Case page](./x-2127611809943450073.md) · [原帖 · Source](https://x.com/Iancu_ai/status/2127611809943450073)
+[单页 · Case page](./ova-sci-fi-fight.md) · [原帖 · Source](https://x.com/Iancu_ai/status/2127611809943450073)
 
-### 14. [30 秒波普拼贴动态图形 · A 30-second pop-art paper collage in motion](./x-2128419327905046819.md)
+### 14. [30 秒波普拼贴动态图形 · A 30-second pop-art paper collage in motion](./pop-art-paper-collage.md)
 
 `30s · 16:9 · 文生视频 · 日文提示词` · 社区 · X · @su_nagomi · 6 赞 · 5 收藏 · 389 浏览（2026-12-07 查看）
 
@@ -911,9 +911,9 @@ CUTごとにカメラの移動方向と速度に変化があること。
 
 </details>
 
-[单页 · Case page](./x-2128419327905046819.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128419327905046819)
+[单页 · Case page](./pop-art-paper-collage.md) · [原帖 · Source](https://x.com/su_nagomi/status/2128419327905046819)
 
-### 15. [带旁白的蒸汽朋克动画宣传片 · A steampunk anime promo with narration](./x-2128668385755992400.md)
+### 15. [带旁白的蒸汽朋克动画宣传片 · A steampunk anime promo with narration](./steampunk-anime-promo.md)
 
 `30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @maell55 · 0 赞 · 0 收藏 · 466 浏览（2026-12-07 查看）
 
@@ -1015,9 +1015,34 @@ The atmosphere blends technological wonder with approaching danger, suggesting a
 
 </details>
 
-[单页 · Case page](./x-2128668385755992400.md) · [原帖 · Source](https://x.com/maell55/status/2128668385755992400)
+[单页 · Case page](./steampunk-anime-promo.md) · [原帖 · Source](https://x.com/maell55/status/2128668385755992400)
 
-### 16. [游园惊梦：手绘水彩动画（15s） · The Peony Pavilion dream: hand-drawn watercolor animation (15s)](./woshipm-garden-dream-watercolor-15s.md)
+### 16. [针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s） · Needle-felt stop-motion: a seaside sketcher and a fallen old lady (30s)](./needle-felt-seaside-sketcher.md)
+
+`30s · 16:9 · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
+
+中文 30 秒针毡定格风格：全程固定玩偶的手部结构（一根对生拇指 + 四指），白平衡锁在约 5000K，并说明两张参考图只锁定角色设计。
+
+<sub>Chinese 30-second needle-felted stop-motion look: fixes the puppets' hand structure (one opposed thumb, four fingers) for the whole clip, pins white balance near 5000K, and says the two reference images lock character design only.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,364 字符）</summary>
+
+```text
+30秒，16:9，精致针刺羊毛毡定格电影。海湾路边，一个正在写生的青年看见戴安全头盔的老太太骑着哈雷失衡摔倒，扔下画板，上前扶起她。两张参考图只锁定各自人物造型。两具实体偶采用同一套手部造型贯穿全片：每只手一枚对生拇指、四根分开的长指，五指比例固定；握笔、放手和扶人时保持同一只手的结构。允许手指自然相互遮挡。青年短卷发、圆眼镜、蓝绿格纹西装、绿色毛衣披肩；老太太银发、豆绿开衫、梅紫色下装，从骑行到起身都扣好薄荷色摩托安全帽的黑色下颌带。酒红哈雷有胖油箱、宽车把、低鞍座。
+海湾有白沙滩、孔雀蓝浅海、白塔红顶的灯塔；沿岸房屋鳞次栉比，矿物蓝的鱼群涂鸦攀过灰粉和鼠尾草绿的山墙。临海道路从老石拱门外经过，拱门朝陆地的一侧有草地，男青年站在拱门靠道路的出口右侧画灯塔，老太太将停在他前方约三步远的平坦停车带。一块画板，纸用黄铜夹夹牢。薄云天，中性白平衡约5000K；白墙与海浪呈白色，海面反光随波移动，石拱与塔身静止。质地有微缩羊毛颗粒和短绒，景物体积稳定。
+0–10秒：从第一帧到过肩构图为同一条连续穿越机轨迹。摄影机低空顺着浪脊和岸线掠过沙滩，轻轻爬升，红顶灯塔从左侧显露；再沿临海房屋之间的弧线路径转向道路，带出蓝鱼涂鸦和层层屋顶。朝前穿过粗面石门，门内灰石接缝从画面两侧快速滑过。出门前已经能看见男青年的背和他靠右的肩膀。摄影机持续向前，沿弧线降低至他右肩的高度，自然减速到很慢的滑行，顺势越过肩尖，始终向前、没有停顿或剪切。左手托着画板，右手以拇指、食指和中指握铅笔画灯塔。真实灯塔与纸上的小塔在前后景短暂呼应。引擎声从左传来，他停笔抬眼；焦点随视线从纸面移到前方正从左向右骑过的老太太。直到观众已经从他肩后清楚看见骑手和行驶的哈雷，才允许第一处剪切。
+10–16秒：切同一行进方向的侧面全景。老太太跨坐在移动中的车上，双手握把，戴好头盔。车轮经过白线后减速，车架向镜头方向倾斜。她刚伸脚，身体已随油箱一起倾倒。连续拍清车身由直立倾至防摔杠触地，她从低侧座沿滑落，手掌撑地，臀部坐在车外，双腿脱离车身。保留一拍，老太太仍戴帽坐在路肩，哈雷侧躺在她身后，引擎停息。
+16–20秒：切门外侧中全景，先让画面同时容得下青年、石门内的草地和前方坐倒的老太太。他把画板向身后门洞内侧的草地抛下，白纸连同画板落在石墙后，铅笔也松开。两手空着的青年向前快走三步到老太太身边，屈膝蹲下。画板的最终位置固定在他们身后、门洞内侧的草地上。
+20–27秒：切海侧侧前方双人中全景，镜头朝向沿岸远处的岬角，构图包含两人、脚下停车线和后景的倒车，石门及门内草地都在摄影机背后画外；从此直到结束，取景范围始终只覆盖海边这一小段路肩。青年轻声问“能起来吗？”老太太点头说“能。”他伸出右前臂让她左手抓稳，左手托住她左上臂；她右掌压地，两脚收稳，身体向前，臀部离地。他双脚前后站稳，随她慢慢起身。镜头缓缓抬升，保持手臂接触位置与双脚清晰，直到她站稳才松手。哈雷继续侧躺在原地。
+27–30秒：在同一轴线上轻推到两人半身，身后的青蓝海湾和细白浪线构成简洁背景。老太太说“谢谢你。”青年点头，看她已经站稳。风轻动头盔下的银发和披肩边缘，停在这两张脸上结束。音乐为舒缓的指弹吉他与轻弦，音量低于自然普通话、海浪和摩托的现场声。触地时音乐收低，不加字幕或旁白。
+```
+
+</details>
+
+[单页 · Case page](./needle-felt-seaside-sketcher.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+
+### 17. [游园惊梦：手绘水彩动画（15s） · The Peony Pavilion dream: hand-drawn watercolor animation (15s)](./peony-pavilion-watercolor-dream.md)
 
 `15s · 16:9 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -1050,32 +1075,7 @@ The atmosphere blends technological wonder with approaching danger, suggesting a
 
 </details>
 
-[单页 · Case page](./woshipm-garden-dream-watercolor-15s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
-
-### 17. [针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s） · Needle-felt stop-motion: a seaside sketcher and a fallen old lady (30s)](./woshipm-wool-felt-coast-30s.md)
-
-`30s · 16:9 · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
-
-中文 30 秒针毡定格风格：全程固定玩偶的手部结构（一根对生拇指 + 四指），白平衡锁在约 5000K，并说明两张参考图只锁定角色设计。
-
-<sub>Chinese 30-second needle-felted stop-motion look: fixes the puppets' hand structure (one opposed thumb, four fingers) for the whole clip, pins white balance near 5000K, and says the two reference images lock character design only.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（1,364 字符）</summary>
-
-```text
-30秒，16:9，精致针刺羊毛毡定格电影。海湾路边，一个正在写生的青年看见戴安全头盔的老太太骑着哈雷失衡摔倒，扔下画板，上前扶起她。两张参考图只锁定各自人物造型。两具实体偶采用同一套手部造型贯穿全片：每只手一枚对生拇指、四根分开的长指，五指比例固定；握笔、放手和扶人时保持同一只手的结构。允许手指自然相互遮挡。青年短卷发、圆眼镜、蓝绿格纹西装、绿色毛衣披肩；老太太银发、豆绿开衫、梅紫色下装，从骑行到起身都扣好薄荷色摩托安全帽的黑色下颌带。酒红哈雷有胖油箱、宽车把、低鞍座。
-海湾有白沙滩、孔雀蓝浅海、白塔红顶的灯塔；沿岸房屋鳞次栉比，矿物蓝的鱼群涂鸦攀过灰粉和鼠尾草绿的山墙。临海道路从老石拱门外经过，拱门朝陆地的一侧有草地，男青年站在拱门靠道路的出口右侧画灯塔，老太太将停在他前方约三步远的平坦停车带。一块画板，纸用黄铜夹夹牢。薄云天，中性白平衡约5000K；白墙与海浪呈白色，海面反光随波移动，石拱与塔身静止。质地有微缩羊毛颗粒和短绒，景物体积稳定。
-0–10秒：从第一帧到过肩构图为同一条连续穿越机轨迹。摄影机低空顺着浪脊和岸线掠过沙滩，轻轻爬升，红顶灯塔从左侧显露；再沿临海房屋之间的弧线路径转向道路，带出蓝鱼涂鸦和层层屋顶。朝前穿过粗面石门，门内灰石接缝从画面两侧快速滑过。出门前已经能看见男青年的背和他靠右的肩膀。摄影机持续向前，沿弧线降低至他右肩的高度，自然减速到很慢的滑行，顺势越过肩尖，始终向前、没有停顿或剪切。左手托着画板，右手以拇指、食指和中指握铅笔画灯塔。真实灯塔与纸上的小塔在前后景短暂呼应。引擎声从左传来，他停笔抬眼；焦点随视线从纸面移到前方正从左向右骑过的老太太。直到观众已经从他肩后清楚看见骑手和行驶的哈雷，才允许第一处剪切。
-10–16秒：切同一行进方向的侧面全景。老太太跨坐在移动中的车上，双手握把，戴好头盔。车轮经过白线后减速，车架向镜头方向倾斜。她刚伸脚，身体已随油箱一起倾倒。连续拍清车身由直立倾至防摔杠触地，她从低侧座沿滑落，手掌撑地，臀部坐在车外，双腿脱离车身。保留一拍，老太太仍戴帽坐在路肩，哈雷侧躺在她身后，引擎停息。
-16–20秒：切门外侧中全景，先让画面同时容得下青年、石门内的草地和前方坐倒的老太太。他把画板向身后门洞内侧的草地抛下，白纸连同画板落在石墙后，铅笔也松开。两手空着的青年向前快走三步到老太太身边，屈膝蹲下。画板的最终位置固定在他们身后、门洞内侧的草地上。
-20–27秒：切海侧侧前方双人中全景，镜头朝向沿岸远处的岬角，构图包含两人、脚下停车线和后景的倒车，石门及门内草地都在摄影机背后画外；从此直到结束，取景范围始终只覆盖海边这一小段路肩。青年轻声问“能起来吗？”老太太点头说“能。”他伸出右前臂让她左手抓稳，左手托住她左上臂；她右掌压地，两脚收稳，身体向前，臀部离地。他双脚前后站稳，随她慢慢起身。镜头缓缓抬升，保持手臂接触位置与双脚清晰，直到她站稳才松手。哈雷继续侧躺在原地。
-27–30秒：在同一轴线上轻推到两人半身，身后的青蓝海湾和细白浪线构成简洁背景。老太太说“谢谢你。”青年点头，看她已经站稳。风轻动头盔下的银发和披肩边缘，停在这两张脸上结束。音乐为舒缓的指弹吉他与轻弦，音量低于自然普通话、海浪和摩托的现场声。触地时音乐收低，不加字幕或旁白。
-```
-
-</details>
-
-[单页 · Case page](./woshipm-wool-felt-coast-30s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./peony-pavilion-watercolor-dream.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
 
 ## 起始模板 · Starter templates
 

@@ -39,6 +39,7 @@ SOURCE_LABEL = {
     "official-sand-ai-guide": ("官方 · Sand.ai", "Official · Sand.ai"),
     "official-linked-x": ("官方关联账号 · X", "Official-linked account · X"),
 }
+PLATFORM_LABEL = {"x": "X", "higgsfield": "Higgsfield", "runware": "Runware", "woshipm": "人人都是产品经理 · woshipm", "sand.ai": "Sand.ai"}
 LANG_LABEL = {"en": ("英文提示词", "English prompt"), "zh": ("中文提示词", "Chinese prompt"), "ja": ("日文提示词", "Japanese prompt"),
               "en+zh (mixed)": ("中英混合", "EN + ZH mixed")}
 
@@ -349,7 +350,9 @@ class Site:
               f"| 音频 · Audio | {c.get('audio') or ns} |",
               f"| 提示词语言 · Prompt language | {' / '.join(LANG_LABEL[c['language']]) if c.get('language') in LANG_LABEL else (c.get('language') or ns)} |",
               f"| 核对方式 · Verification | {c.get('verification') or ns} |",
-              f"| 案例 ID | `{c['id']}` |", "", "---", "",
+              f"| 来源平台 · Platform | {PLATFORM_LABEL.get(c.get('source_platform'), c.get('source_platform') or ns)} |",
+              f"| 原帖 / 章节 ID · Post or section ID | `{c.get('source_post_id') or ns}` |",
+              f"| 案例 ID · Case ID | `{c['id']}` |", "", "---", "",
               "提示词版权归原作者，此处原文照录并注明出处，仅供学习参考；作者如需修改或下架，请开 issue 附上案例 id。"
               " · The prompt belongs to its author and is quoted verbatim for reference; open an issue with the case id to request changes or removal."
               " [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)", "",
@@ -410,7 +413,7 @@ class Site:
              f"{self.n_cases} real MAGI 2 prompts quoted verbatim from public sources with author, link and known settings; {self.n_preview} have a 2–3 s animated preview.", "",
              f"收录日期 · Collected {self.cdata.get('collected')}. 数据 · Data: [`data/cases.json`](../data/cases.json).", "",
              "```bash", "python3 scripts/build_prompt.py --list-cases --category audio-dialogue",
-             "python3 scripts/build_prompt.py --show-case x-2125373412910747712", "```", "",
+             "python3 scripts/build_prompt.py --show-case fpv-dinosaur-flight", "```", "",
              "## 分类 · Categories", "",
              "| # | 分类 · Category | 案例 · Cases | 有预览 · Preview | 模板 · Templates |", "|---|---|---|---|---|"]
         for slug, items in self.by_cat.items():

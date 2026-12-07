@@ -13,25 +13,25 @@ Emotional drama, suspense and multi-shot narrative shorts with dialogue and dieg
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125849409078645150.md"><img src="../previews/x-2125849409078645150.webp" width="260" alt="末班车"></a><br><a href="../cases/x-2125849409078645150.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125761364677529817.md"><img src="../previews/x-2125761364677529817.webp" width="260" alt="复古港风武侠片段"></a><br><a href="../cases/x-2125761364677529817.md"><b>复古港风武侠片段</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125795305920880995.md"><img src="../previews/x-2125795305920880995.webp" width="260" alt="入夜后的美国火车站"></a><br><a href="../cases/x-2125795305920880995.md"><b>入夜后的美国火车站</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/last-train-home.md"><img src="../previews/last-train-home.webp" width="260" alt="末班车"></a><br><a href="../cases/last-train-home.md"><b>末班车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/vintage-hong-kong-wuxia.md"><img src="../previews/vintage-hong-kong-wuxia.webp" width="260" alt="复古港风武侠片段"></a><br><a href="../cases/vintage-hong-kong-wuxia.md"><b>复古港风武侠片段</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/american-railway-station-night.md"><img src="../previews/american-railway-station-night.webp" width="260" alt="入夜后的美国火车站"></a><br><a href="../cases/american-railway-station-night.md"><b>入夜后的美国火车站</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125640284830835088.md"><img src="../previews/x-2125640284830835088.webp" width="260" alt="大宅大厅里的重逢"></a><br><a href="../cases/x-2125640284830835088.md"><b>大宅大厅里的重逢</b></a><br><sub>20s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125805598239269190.md"><img src="../previews/x-2125805598239269190.webp" width="260" alt="烛光下的三次约会"></a><br><a href="../cases/x-2125805598239269190.md"><b>烛光下的三次约会</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125920173903184107.md"><img src="../previews/x-2125920173903184107.webp" width="260" alt="十三楼选中了你"></a><br><a href="../cases/x-2125920173903184107.md"><b>十三楼选中了你</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/mansion-hall-reunion.md"><img src="../previews/mansion-hall-reunion.webp" width="260" alt="大宅大厅里的重逢"></a><br><a href="../cases/mansion-hall-reunion.md"><b>大宅大厅里的重逢</b></a><br><sub>20s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/three-dates-candlelight.md"><img src="../previews/three-dates-candlelight.webp" width="260" alt="烛光下的三次约会"></a><br><a href="../cases/three-dates-candlelight.md"><b>烛光下的三次约会</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/thirteenth-floor-chooses-you.md"><img src="../previews/thirteenth-floor-chooses-you.webp" width="260" alt="十三楼选中了你"></a><br><a href="../cases/thirteenth-floor-chooses-you.md"><b>十三楼选中了你</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126002009656766654.md"><img src="../previews/x-2126002009656766654.webp" width="260" alt="女儿最后的告别"></a><br><a href="../cases/x-2126002009656766654.md"><b>女儿最后的告别</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125760471340839051.md"><img src="../previews/x-2125760471340839051.webp" width="109" height="146" alt="井底等她的一只鞋"></a><br><a href="../cases/x-2125760471340839051.md"><b>井底等她的一只鞋</b></a><br><sub>30s · 3:4 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125431625991524398.md"><img src="../previews/x-2125431625991524398.webp" width="260" alt="从夜晚操场到黄昏婚礼"></a><br><a href="../cases/x-2125431625991524398.md"><b>从夜晚操场到黄昏婚礼</b></a><br><sub>10s · 16:9 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/daughters-last-goodbye.md"><img src="../previews/daughters-last-goodbye.webp" width="260" alt="女儿最后的告别"></a><br><a href="../cases/daughters-last-goodbye.md"><b>女儿最后的告别</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/missing-shoe-in-well.md"><img src="../previews/missing-shoe-in-well.webp" width="109" height="146" alt="井底等她的一只鞋"></a><br><a href="../cases/missing-shoe-in-well.md"><b>井底等她的一只鞋</b></a><br><sub>30s · 3:4 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/schoolyard-to-sunset-wedding.md"><img src="../previews/schoolyard-to-sunset-wedding.webp" width="260" alt="从夜晚操场到黄昏婚礼"></a><br><a href="../cases/schoolyard-to-sunset-wedding.md"><b>从夜晚操场到黄昏婚礼</b></a><br><sub>10s · 16:9 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [末班车 · The last train home](./x-2125849409078645150.md)
+### 1. [末班车 · The last train home](./last-train-home.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @oggii_0 · 330 赞 · 49 收藏 · 68,992 浏览（2026-12-07 查看）
 
@@ -48,9 +48,9 @@ TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korea
 
 </details>
 
-[单页 · Case page](./x-2125849409078645150.md) · [原帖 · Source](https://x.com/oggii_0/status/2125849409078645150)
+[单页 · Case page](./last-train-home.md) · [原帖 · Source](https://x.com/oggii_0/status/2125849409078645150)
 
-### 2. [复古港风武侠片段 · A vintage Hong Kong wuxia scene](./x-2125761364677529817.md)
+### 2. [复古港风武侠片段 · A vintage Hong Kong wuxia scene](./vintage-hong-kong-wuxia.md)
 
 `30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 203 赞 · 164 收藏 · 17,115 浏览（2026-12-07 查看）
 
@@ -243,9 +243,9 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 </details>
 
-[单页 · Case page](./x-2125761364677529817.md) · [原帖 · Source](https://x.com/abulu8/status/2125761364677529817)
+[单页 · Case page](./vintage-hong-kong-wuxia.md) · [原帖 · Source](https://x.com/abulu8/status/2125761364677529817)
 
-### 3. [入夜后的美国火车站 · After dark at an American railway station](./x-2125795305920880995.md)
+### 3. [入夜后的美国火车站 · After dark at an American railway station](./american-railway-station-night.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @john_my07 · 195 赞 · 81 收藏 · 35,553 浏览（2026-12-07 查看）
 
@@ -268,9 +268,9 @@ NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, in
 
 </details>
 
-[单页 · Case page](./x-2125795305920880995.md) · [原帖 · Source](https://x.com/john_my07/status/2125795305920880995)
+[单页 · Case page](./american-railway-station-night.md) · [原帖 · Source](https://x.com/john_my07/status/2125795305920880995)
 
-### 4. [大宅大厅里的重逢 · A reunion in the mansion hall](./x-2125640284830835088.md)
+### 4. [大宅大厅里的重逢 · A reunion in the mansion hall](./mansion-hall-reunion.md)
 
 `20s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 144 赞 · 38 收藏 · 29,914 浏览（2026-12-07 查看）
 
@@ -343,9 +343,9 @@ ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and s
 
 </details>
 
-[单页 · Case page](./x-2125640284830835088.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125640284830835088)
+[单页 · Case page](./mansion-hall-reunion.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125640284830835088)
 
-### 5. [烛光下的三次约会 · Three dates by candlelight](./x-2125805598239269190.md)
+### 5. [烛光下的三次约会 · Three dates by candlelight](./three-dates-candlelight.md)
 
 `时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @ivanka_humeniuk · 116 赞 · 66 收藏 · 6,671 浏览（2026-12-07 查看）
 
@@ -407,9 +407,9 @@ Restrictions:
 
 </details>
 
-[单页 · Case page](./x-2125805598239269190.md) · [原帖 · Source](https://x.com/ivanka_humeniuk/status/2125805598239269190)
+[单页 · Case page](./three-dates-candlelight.md) · [原帖 · Source](https://x.com/ivanka_humeniuk/status/2125805598239269190)
 
-### 6. [十三楼选中了你 · The thirteenth floor chooses you](./x-2125920173903184107.md)
+### 6. [十三楼选中了你 · The thirteenth floor chooses you](./thirteenth-floor-chooses-you.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 112 赞 · 3 收藏 · 51,865 浏览（2026-12-07 查看）
 
@@ -448,9 +448,9 @@ AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow eff
 
 </details>
 
-[单页 · Case page](./x-2125920173903184107.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2125920173903184107)
+[单页 · Case page](./thirteenth-floor-chooses-you.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2125920173903184107)
 
-### 7. [女儿最后的告别 · A daughter's last goodbye](./x-2126002009656766654.md)
+### 7. [女儿最后的告别 · A daughter's last goodbye](./daughters-last-goodbye.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 96 赞 · 33 收藏 · 27,664 浏览（2026-12-07 查看）
 
@@ -581,9 +581,9 @@ No unnatural animation.
 
 </details>
 
-[单页 · Case page](./x-2126002009656766654.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2126002009656766654)
+[单页 · Case page](./daughters-last-goodbye.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2126002009656766654)
 
-### 8. [井底等她的一只鞋 · A missing shoe at the bottom of the well](./x-2125760471340839051.md)
+### 8. [井底等她的一只鞋 · A missing shoe at the bottom of the well](./missing-shoe-in-well.md)
 
 `30s · 3:4 · 参考驱动 · 中文提示词` · 社区 · X · @john87445528 · 80 赞 · 39 收藏 · 28,479 浏览（2026-12-07 查看）
 
@@ -656,9 +656,9 @@ No unnatural animation.
 
 </details>
 
-[单页 · Case page](./x-2125760471340839051.md) · [原帖 · Source](https://x.com/john87445528/status/2125760471340839051)
+[单页 · Case page](./missing-shoe-in-well.md) · [原帖 · Source](https://x.com/john87445528/status/2125760471340839051)
 
-### 9. [从夜晚操场到黄昏婚礼 · From a night schoolyard to a sunset wedding](./x-2125431625991524398.md)
+### 9. [从夜晚操场到黄昏婚礼 · From a night schoolyard to a sunset wedding](./schoolyard-to-sunset-wedding.md)
 
 `10s · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @TanLuAI · 24 赞 · 6 收藏 · 3,560 浏览（2026-12-07 查看）
 
@@ -739,7 +739,7 @@ No unnatural animation.
 
 </details>
 
-[单页 · Case page](./x-2125431625991524398.md) · [原帖 · Source](https://x.com/TanLuAI/status/2125431625991524398)
+[单页 · Case page](./schoolyard-to-sunset-wedding.md) · [原帖 · Source](https://x.com/TanLuAI/status/2125431625991524398)
 
 ## 起始模板 · Starter templates
 

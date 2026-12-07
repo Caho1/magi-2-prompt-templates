@@ -13,34 +13,34 @@ Product films, UGC-style ads and vlogs, from 12 to 30 seconds.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125844812167569730.md"><img src="../previews/x-2125844812167569730.webp" width="260" alt="相册里的一个冬日"></a><br><a href="../cases/x-2125844812167569730.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125795679201304780.md"><img src="../previews/x-2125795679201304780.webp" width="260" alt="整座城市为一杯巴黎咖啡弯腰"></a><br><a href="../cases/x-2125795679201304780.md"><b>整座城市为一杯巴黎咖啡弯腰</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127994234057765198.md"><img src="../previews/x-2127994234057765198.webp" width="260" alt="喜马拉雅山间的摩托之旅"></a><br><a href="../cases/x-2127994234057765198.md"><b>喜马拉雅山间的摩托之旅</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/winter-day-camera-roll.md"><img src="../previews/winter-day-camera-roll.webp" width="260" alt="相册里的一个冬日"></a><br><a href="../cases/winter-day-camera-roll.md"><b>相册里的一个冬日</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/parisian-coffee-city-bows.md"><img src="../previews/parisian-coffee-city-bows.webp" width="260" alt="整座城市为一杯巴黎咖啡弯腰"></a><br><a href="../cases/parisian-coffee-city-bows.md"><b>整座城市为一杯巴黎咖啡弯腰</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/himalayan-motorcycle-journey.md"><img src="../previews/himalayan-motorcycle-journey.webp" width="260" alt="喜马拉雅山间的摩托之旅"></a><br><a href="../cases/himalayan-motorcycle-journey.md"><b>喜马拉雅山间的摩托之旅</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125557298135245012.md"><img src="../previews/x-2125557298135245012.webp" width="260" alt="One Hit 时装 lookbook"></a><br><a href="../cases/x-2125557298135245012.md"><b>One Hit 时装 lookbook</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125853960187888050.md"><img src="../previews/x-2125853960187888050.webp" width="260" alt="大厨的美食广告"></a><br><a href="../cases/x-2125853960187888050.md"><b>大厨的美食广告</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125869111775461507.md"><img src="../previews/x-2125869111775461507.webp" width="260" alt="十二个家庭录像镜头里的忙碌早晨"></a><br><a href="../cases/x-2125869111775461507.md"><b>十二个家庭录像镜头里的忙碌早晨</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/one-hit-fashion-lookbook.md"><img src="../previews/one-hit-fashion-lookbook.webp" width="260" alt="One Hit 时装 lookbook"></a><br><a href="../cases/one-hit-fashion-lookbook.md"><b>One Hit 时装 lookbook</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/master-chef-food-commercial.md"><img src="../previews/master-chef-food-commercial.webp" width="260" alt="大厨的美食广告"></a><br><a href="../cases/master-chef-food-commercial.md"><b>大厨的美食广告</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/twelve-home-video-shots.md"><img src="../previews/twelve-home-video-shots.webp" width="260" alt="十二个家庭录像镜头里的忙碌早晨"></a><br><a href="../cases/twelve-home-video-shots.md"><b>十二个家庭录像镜头里的忙碌早晨</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125803088523231600.md"><img src="../previews/x-2125803088523231600.webp" width="260" alt="家用摄像机里的济州夏天"></a><br><a href="../cases/x-2125803088523231600.md"><b>家用摄像机里的济州夏天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127493958016090272.md"><img src="../previews/x-2127493958016090272.webp" width="110" height="146" alt="福冈工作室里的创作日常"></a><br><a href="../cases/x-2127493958016090272.md"><b>福冈工作室里的创作日常</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128933879998451879.md"><img src="../previews/x-2128933879998451879.webp" width="82" height="146" alt="五位模特的十二镜头复古时装大片"></a><br><a href="../cases/x-2128933879998451879.md"><b>五位模特的十二镜头复古时装大片</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/jeju-summer-camcorder.md"><img src="../previews/jeju-summer-camcorder.webp" width="260" alt="家用摄像机里的济州夏天"></a><br><a href="../cases/jeju-summer-camcorder.md"><b>家用摄像机里的济州夏天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/fukuoka-studio-creative-life.md"><img src="../previews/fukuoka-studio-creative-life.webp" width="110" height="146" alt="福冈工作室里的创作日常"></a><br><a href="../cases/fukuoka-studio-creative-life.md"><b>福冈工作室里的创作日常</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/retro-fashion-twelve-shots.md"><img src="../previews/retro-fashion-twelve-shots.webp" width="82" height="146" alt="五位模特的十二镜头复古时装大片"></a><br><a href="../cases/retro-fashion-twelve-shots.md"><b>五位模特的十二镜头复古时装大片</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128080448504865092.md"><img src="../previews/x-2128080448504865092.webp" width="110" height="146" alt="首尔录音室里的独立音乐人"></a><br><a href="../cases/x-2128080448504865092.md"><b>首尔录音室里的独立音乐人</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128372104793919518.md"><img src="../previews/x-2128372104793919518.webp" width="82" height="146" alt="男子开箱复合维生素的 UGC 广告"></a><br><a href="../cases/x-2128372104793919518.md"><b>男子开箱复合维生素的 UGC 广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126727124916584781.md"><img src="../previews/x-2126727124916584781.webp" width="260" alt="沙漠中的实拍汽车广告"></a><br><a href="../cases/x-2126727124916584781.md"><b>沙漠中的实拍汽车广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/seoul-musician-recording-studio.md"><img src="../previews/seoul-musician-recording-studio.webp" width="110" height="146" alt="首尔录音室里的独立音乐人"></a><br><a href="../cases/seoul-musician-recording-studio.md"><b>首尔录音室里的独立音乐人</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/multivitamin-unboxing-ugc-ad.md"><img src="../previews/multivitamin-unboxing-ugc-ad.webp" width="82" height="146" alt="男子开箱复合维生素的 UGC 广告"></a><br><a href="../cases/multivitamin-unboxing-ugc-ad.md"><b>男子开箱复合维生素的 UGC 广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/desert-car-commercial.md"><img src="../previews/desert-car-commercial.webp" width="260" alt="沙漠中的实拍汽车广告"></a><br><a href="../cases/desert-car-commercial.md"><b>沙漠中的实拍汽车广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-long-14.md"><img src="../previews/runware-long-14.webp" width="260" alt="一次请求生成 30 秒五镜头广告"></a><br><a href="../cases/runware-long-14.md"><b>一次请求生成 30 秒五镜头广告</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-prompting-18.md"><img src="../previews/runware-prompting-18.webp" width="260" alt="目的、镜头、动作、主体、光线、音频各一句"></a><br><a href="../cases/runware-prompting-18.md"><b>目的、镜头、动作、主体、光线、音频各一句</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/five-shot-ad-one-request.md"><img src="../previews/five-shot-ad-one-request.webp" width="260" alt="一次请求生成 30 秒五镜头广告"></a><br><a href="../cases/five-shot-ad-one-request.md"><b>一次请求生成 30 秒五镜头广告</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/six-clause-prompt-structure.md"><img src="../previews/six-clause-prompt-structure.webp" width="260" alt="目的、镜头、动作、主体、光线、音频各一句"></a><br><a href="../cases/six-clause-prompt-structure.md"><b>目的、镜头、动作、主体、光线、音频各一句</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [相册里的一个冬日 · A winter day from a camera roll](./x-2125844812167569730.md)
+### 1. [相册里的一个冬日 · A winter day from a camera roll](./winter-day-camera-roll.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Ciri_ai · 454 赞 · 70 收藏 · 58,917 浏览（2026-12-07 查看）
 
@@ -73,9 +73,9 @@ Maintain identical facial features, clothing, hairstyle, and body proportions th
 
 </details>
 
-[单页 · Case page](./x-2125844812167569730.md) · [原帖 · Source](https://x.com/Ciri_ai/status/2125844812167569730)
+[单页 · Case page](./winter-day-camera-roll.md) · [原帖 · Source](https://x.com/Ciri_ai/status/2125844812167569730)
 
-### 2. [整座城市为一杯巴黎咖啡弯腰 · The city bows down for a Parisian coffee](./x-2125795679201304780.md)
+### 2. [整座城市为一杯巴黎咖啡弯腰 · The city bows down for a Parisian coffee](./parisian-coffee-city-bows.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Ciri_ai · 248 赞 · 64 收藏 · 58,612 浏览（2026-12-07 查看）
 
@@ -92,9 +92,9 @@ THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create
 
 </details>
 
-[单页 · Case page](./x-2125795679201304780.md) · [原帖 · Source](https://x.com/Ciri_ai/status/2125795679201304780)
+[单页 · Case page](./parisian-coffee-city-bows.md) · [原帖 · Source](https://x.com/Ciri_ai/status/2125795679201304780)
 
-### 3. [喜马拉雅山间的摩托之旅 · Motorcycle journey through the Himalayan mountains](./x-2127994234057765198.md)
+### 3. [喜马拉雅山间的摩托之旅 · Motorcycle journey through the Himalayan mountains](./himalayan-motorcycle-journey.md)
 
 `30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @saniaspeaks_ · 231 赞 · 43 收藏 · 21,715 浏览（2026-12-07 查看）
 
@@ -203,9 +203,9 @@ She looks toward the valley and takes a deep breath.
 
 </details>
 
-[单页 · Case page](./x-2127994234057765198.md) · [原帖 · Source](https://x.com/saniaspeaks_/status/2127994234057765198)
+[单页 · Case page](./himalayan-motorcycle-journey.md) · [原帖 · Source](https://x.com/saniaspeaks_/status/2127994234057765198)
 
-### 4. [One Hit 时装 lookbook · One Hit fashion lookbook](./x-2125557298135245012.md)
+### 4. [One Hit 时装 lookbook · One Hit fashion lookbook](./one-hit-fashion-lookbook.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @joshesye · 218 赞 · 229 收藏 · 19,858 浏览（2026-12-07 查看）
 
@@ -296,9 +296,9 @@ Final result should feel like a high-end Korean fashion campaign mixed with a Y2
 
 </details>
 
-[单页 · Case page](./x-2125557298135245012.md) · [原帖 · Source](https://x.com/joshesye/status/2125557298135245012)
+[单页 · Case page](./one-hit-fashion-lookbook.md) · [原帖 · Source](https://x.com/joshesye/status/2125557298135245012)
 
-### 5. [大厨的美食广告 · A master chef's food commercial](./x-2125853960187888050.md)
+### 5. [大厨的美食广告 · A master chef's food commercial](./master-chef-food-commercial.md)
 
 `15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @ChillaiKalan__ · 201 赞 · 128 收藏 · 25,445 浏览（2026-12-07 查看）
 
@@ -321,9 +321,9 @@ BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzl
 
 </details>
 
-[单页 · Case page](./x-2125853960187888050.md) · [原帖 · Source](https://x.com/ChillaiKalan__/status/2125853960187888050)
+[单页 · Case page](./master-chef-food-commercial.md) · [原帖 · Source](https://x.com/ChillaiKalan__/status/2125853960187888050)
 
-### 6. [十二个家庭录像镜头里的忙碌早晨 · A busy morning in twelve home-video shots](./x-2125869111775461507.md)
+### 6. [十二个家庭录像镜头里的忙碌早晨 · A busy morning in twelve home-video shots](./twelve-home-video-shots.md)
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @john_my07 · 164 赞 · 63 收藏 · 33,875 浏览（2026-12-07 查看）
 
@@ -374,9 +374,9 @@ Consistency and quality: Preserve the woman's identity, clothing, dog appearance
 
 </details>
 
-[单页 · Case page](./x-2125869111775461507.md) · [原帖 · Source](https://x.com/john_my07/status/2125869111775461507)
+[单页 · Case page](./twelve-home-video-shots.md) · [原帖 · Source](https://x.com/john_my07/status/2125869111775461507)
 
-### 7. [家用摄像机里的济州夏天 · A Jeju summer on a family camcorder](./x-2125803088523231600.md)
+### 7. [家用摄像机里的济州夏天 · A Jeju summer on a family camcorder](./jeju-summer-camcorder.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @SimplyAnnisa · 85 赞 · 17 收藏 · 4,681 浏览（2026-12-07 查看）
 
@@ -428,9 +428,9 @@ Overall feeling: A beautiful forgotten summer memory captured on an old family c
 
 </details>
 
-[单页 · Case page](./x-2125803088523231600.md) · [原帖 · Source](https://x.com/SimplyAnnisa/status/2125803088523231600)
+[单页 · Case page](./jeju-summer-camcorder.md) · [原帖 · Source](https://x.com/SimplyAnnisa/status/2125803088523231600)
 
-### 8. [福冈工作室里的创作日常 · A Creative Life in Fukuoka Studio](./x-2127493958016090272.md)
+### 8. [福冈工作室里的创作日常 · A Creative Life in Fukuoka Studio](./fukuoka-studio-creative-life.md)
 
 `30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @PrometheanAIX · 33 赞 · 1 收藏 · 1,373 浏览（2026-12-07 查看）
 
@@ -520,9 +520,9 @@ No subtitles or on-screen text.
 
 </details>
 
-[单页 · Case page](./x-2127493958016090272.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2127493958016090272)
+[单页 · Case page](./fukuoka-studio-creative-life.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2127493958016090272)
 
-### 9. [五位模特的十二镜头复古时装大片 · A twelve-shot retro fashion campaign with five models](./x-2128933879998451879.md)
+### 9. [五位模特的十二镜头复古时装大片 · A twelve-shot retro fashion campaign with five models](./retro-fashion-twelve-shots.md)
 
 `30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @minuitIA · 31 赞 · 1 收藏 · 637 浏览（2026-12-07 查看）
 
@@ -579,9 +579,9 @@ no music, no subtitle
 
 </details>
 
-[单页 · Case page](./x-2128933879998451879.md) · [原帖 · Source](https://x.com/minuitIA/status/2128933879998451879)
+[单页 · Case page](./retro-fashion-twelve-shots.md) · [原帖 · Source](https://x.com/minuitIA/status/2128933879998451879)
 
-### 10. [首尔录音室里的独立音乐人 · An independent musician working in a recording studio](./x-2128080448504865092.md)
+### 10. [首尔录音室里的独立音乐人 · An independent musician working in a recording studio](./seoul-musician-recording-studio.md)
 
 `30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @PrometheanAIX · 30 赞 · 0 收藏 · 2,381 浏览（2026-12-07 查看）
 
@@ -723,9 +723,9 @@ No subtitles, captions or on-screen titles.
 
 </details>
 
-[单页 · Case page](./x-2128080448504865092.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2128080448504865092)
+[单页 · Case page](./seoul-musician-recording-studio.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2128080448504865092)
 
-### 11. [男子开箱复合维生素的 UGC 广告 · UGC ad of a man unboxing multivitamins](./x-2128372104793919518.md)
+### 11. [男子开箱复合维生素的 UGC 广告 · UGC ad of a man unboxing multivitamins](./multivitamin-unboxing-ugc-ad.md)
 
 `15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @abs_crea8or · 18 赞 · 9 收藏 · 1,289 浏览（2026-12-07 查看）
 
@@ -819,9 +819,9 @@ The final result should look like a genuine viral product-review video filmed by
 
 </details>
 
-[单页 · Case page](./x-2128372104793919518.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2128372104793919518)
+[单页 · Case page](./multivitamin-unboxing-ugc-ad.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2128372104793919518)
 
-### 12. [沙漠中的实拍汽车广告 · A live-action car commercial in the desert](./x-2126727124916584781.md)
+### 12. [沙漠中的实拍汽车广告 · A live-action car commercial in the desert](./desert-car-commercial.md)
 
 `15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @shikoba_86 · 13 赞 · 4 收藏 · 582 浏览（2026-12-07 查看）
 
@@ -840,9 +840,9 @@ tested on @YouArtStudio
 
 </details>
 
-[单页 · Case page](./x-2126727124916584781.md) · [原帖 · Source](https://x.com/shikoba_86/status/2126727124916584781)
+[单页 · Case page](./desert-car-commercial.md) · [原帖 · Source](https://x.com/shikoba_86/status/2126727124916584781)
 
-### 13. [一次请求生成 30 秒五镜头广告 · A 30-second, five-shot ad from one request](./runware-long-14.md)
+### 13. [一次请求生成 30 秒五镜头广告 · A 30-second, five-shot ad from one request](./five-shot-ad-one-request.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -859,9 +859,9 @@ A 30-second commercial for a folding electric scooter, five shots joined by hard
 
 </details>
 
-[单页 · Case page](./runware-long-14.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/long-takes-and-multi-shot)
+[单页 · Case page](./five-shot-ad-one-request.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/long-takes-and-multi-shot)
 
-### 14. [目的、镜头、动作、主体、光线、音频各一句 · Purpose, camera, action, subject, light and audio, a clause each](./runware-prompting-18.md)
+### 14. [目的、镜头、动作、主体、光线、音频各一句 · Purpose, camera, action, subject, light and audio, a clause each](./six-clause-prompt-structure.md)
 
 `时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -878,7 +878,7 @@ A product demo for a robot vacuum. A low tracking shot follows the robot at floo
 
 </details>
 
-[单页 · Case page](./runware-prompting-18.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/prompting)
+[单页 · Case page](./six-clause-prompt-structure.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/prompting)
 
 ## 起始模板 · Starter templates
 

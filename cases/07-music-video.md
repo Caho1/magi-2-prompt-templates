@@ -13,20 +13,20 @@ Music-video structure, performance and song-driven timing.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125940739293216834.md"><img src="../previews/x-2125940739293216834.webp" width="260" alt="汴水流"></a><br><a href="../cases/x-2125940739293216834.md"><b>汴水流</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125802832838512782.md"><img src="../previews/x-2125802832838512782.webp" width="260" alt="派对之后的电影感圣诞 MV"></a><br><a href="../cases/x-2125802832838512782.md"><b>派对之后的电影感圣诞 MV</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125918434093310320.md"><img src="../previews/x-2125918434093310320.webp" width="82" height="146" alt="把双人舞迁移到两个新角色"></a><br><a href="../cases/x-2125918434093310320.md"><b>把双人舞迁移到两个新角色</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/along-the-bian.md"><img src="../previews/along-the-bian.webp" width="260" alt="汴水流"></a><br><a href="../cases/along-the-bian.md"><b>汴水流</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/christmas-after-party-mv.md"><img src="../previews/christmas-after-party-mv.webp" width="260" alt="派对之后的电影感圣诞 MV"></a><br><a href="../cases/christmas-after-party-mv.md"><b>派对之后的电影感圣诞 MV</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/duet-transfer-new-characters.md"><img src="../previews/duet-transfer-new-characters.webp" width="82" height="146" alt="把双人舞迁移到两个新角色"></a><br><a href="../cases/duet-transfer-new-characters.md"><b>把双人舞迁移到两个新角色</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125942688122028532.md"><img src="../previews/x-2125942688122028532.webp" width="260" alt="三人组赛博 grunge 说唱 MV"></a><br><a href="../cases/x-2125942688122028532.md"><b>三人组赛博 grunge 说唱 MV</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127593235941851405.md"><img src="../previews/x-2127593235941851405.webp" width="82" height="146" alt="钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）"></a><br><a href="../cases/x-2127593235941851405.md"><b>钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）</b></a><br><sub>30s · 9:16 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125504100670530040.md"><img src="../previews/x-2125504100670530040.webp" width="260" alt="120 BPM 的赛璐璐舞蹈 MV"></a><br><a href="../cases/x-2125504100670530040.md"><b>120 BPM 的赛璐璐舞蹈 MV</b></a><br><sub>8s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/three-member-rap-mv.md"><img src="../previews/three-member-rap-mv.webp" width="260" alt="三人组赛博 grunge 说唱 MV"></a><br><a href="../cases/three-member-rap-mv.md"><b>三人组赛博 grunge 说唱 MV</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/masked-king-velvet-throne.md"><img src="../previews/masked-king-velvet-throne.webp" width="82" height="146" alt="钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）"></a><br><a href="../cases/masked-king-velvet-throne.md"><b>钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）</b></a><br><sub>30s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/cel-animated-dance-120-bpm.md"><img src="../previews/cel-animated-dance-120-bpm.webp" width="260" alt="120 BPM 的赛璐璐舞蹈 MV"></a><br><a href="../cases/cel-animated-dance-120-bpm.md"><b>120 BPM 的赛璐璐舞蹈 MV</b></a><br><sub>8s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [汴水流 · Along the Bian](./x-2125940739293216834.md)
+### 1. [汴水流 · Along the Bian](./along-the-bian.md)
 
 `30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @PixelAigc · 45 赞 · 37 收藏 · 4,821 浏览（2026-12-07 查看）
 
@@ -89,9 +89,9 @@ A：我们去桥上看看。
 
 </details>
 
-[单页 · Case page](./x-2125940739293216834.md) · [原帖 · Source](https://x.com/PixelAigc/status/2125940739293216834)
+[单页 · Case page](./along-the-bian.md) · [原帖 · Source](https://x.com/PixelAigc/status/2125940739293216834)
 
-### 2. [派对之后的电影感圣诞 MV · Cinematic Christmas music video after a party](./x-2125802832838512782.md)
+### 2. [派对之后的电影感圣诞 MV · Cinematic Christmas music video after a party](./christmas-after-party-mv.md)
 
 `30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @harboriis · 37 赞 · 6 收藏 · 6,321 浏览（2026-12-07 查看）
 
@@ -139,9 +139,9 @@ Digital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed b
 
 </details>
 
-[单页 · Case page](./x-2125802832838512782.md) · [原帖 · Source](https://x.com/harboriis/status/2125802832838512782)
+[单页 · Case page](./christmas-after-party-mv.md) · [原帖 · Source](https://x.com/harboriis/status/2125802832838512782)
 
-### 3. [把双人舞迁移到两个新角色 · Transferring a duet to two new characters](./x-2125918434093310320.md)
+### 3. [把双人舞迁移到两个新角色 · Transferring a duet to two new characters](./duet-transfer-new-characters.md)
 
 `15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 19 赞 · 12 收藏 · 3,040 浏览（2026-12-07 查看）
 
@@ -166,9 +166,9 @@ Digital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed b
 
 </details>
 
-[单页 · Case page](./x-2125918434093310320.md) · [原帖 · Source](https://x.com/johnAGI168/status/2125918434093310320)
+[单页 · Case page](./duet-transfer-new-characters.md) · [原帖 · Source](https://x.com/johnAGI168/status/2125918434093310320)
 
-### 4. [三人组赛博 grunge 说唱 MV · Three-Member Rap](./x-2125942688122028532.md)
+### 4. [三人组赛博 grunge 说唱 MV · Three-Member Rap](./three-member-rap-mv.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @poruru_ai · 11 赞 · 4 收藏 · 1,774 浏览（2026-12-07 查看）
 
@@ -253,9 +253,9 @@ Stylish kinetic moving underground fashion magazine spread.
 
 </details>
 
-[单页 · Case page](./x-2125942688122028532.md) · [原帖 · Source](https://x.com/poruru_ai/status/2125942688122028532)
+[单页 · Case page](./three-member-rap-mv.md) · [原帖 · Source](https://x.com/poruru_ai/status/2125942688122028532)
 
-### 5. [钞票雨房间里天鹅绒王座上的面具之王（音乐录影带） · A masked king on a velvet throne in a room of falling cash](./x-2127593235941851405.md)
+### 5. [钞票雨房间里天鹅绒王座上的面具之王（音乐录影带） · A masked king on a velvet throne in a room of falling cash](./masked-king-velvet-throne.md)
 
 `30s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @MaAyyoub · 6 赞 · 0 收藏 · 348 浏览（2026-12-07 查看）
 
@@ -466,9 +466,9 @@ generation_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5�
 
 </details>
 
-[单页 · Case page](./x-2127593235941851405.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2127593235941851405)
+[单页 · Case page](./masked-king-velvet-throne.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2127593235941851405)
 
-### 6. [120 BPM 的赛璐璐舞蹈 MV · A cel-animated dance at 120 BPM](./x-2125504100670530040.md)
+### 6. [120 BPM 的赛璐璐舞蹈 MV · A cel-animated dance at 120 BPM](./cel-animated-dance-120-bpm.md)
 
 `8s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @criscxuan · 4 赞 · 0 收藏 · 3,056 浏览（2026-12-07 查看）
 
@@ -530,7 +530,7 @@ generation_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5�
 
 </details>
 
-[单页 · Case page](./x-2125504100670530040.md) · [原帖 · Source](https://x.com/criscxuan/status/2125504100670530040)
+[单页 · Case page](./cel-animated-dance-120-bpm.md) · [原帖 · Source](https://x.com/criscxuan/status/2125504100670530040)
 
 ## 起始模板 · Starter templates
 

@@ -13,29 +13,29 @@ Physical comedy, sketches and multi-location gag sequences.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126127498358649073.md"><img src="../previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="../cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126304231179309362.md"><img src="../previews/x-2126304231179309362.webp" width="260" alt="里斯本老电车上的猫"></a><br><a href="../cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125909905882415605.md"><img src="../previews/x-2125909905882415605.webp" width="260" alt="三兄弟遇上醉拳师父"></a><br><a href="../cases/x-2125909905882415605.md"><b>三兄弟遇上醉拳师父</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/wedding-banquet-dart-chase.md"><img src="../previews/wedding-banquet-dart-chase.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="../cases/wedding-banquet-dart-chase.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/cat-on-lisbon-tram.md"><img src="../previews/cat-on-lisbon-tram.webp" width="260" alt="里斯本老电车上的猫"></a><br><a href="../cases/cat-on-lisbon-tram.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/three-brothers-drunken-master.md"><img src="../previews/three-brothers-drunken-master.webp" width="260" alt="三兄弟遇上醉拳师父"></a><br><a href="../cases/three-brothers-drunken-master.md"><b>三兄弟遇上醉拳师父</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125945816229859418.md"><img src="../previews/x-2125945816229859418.webp" width="260" alt="伦敦的一天"></a><br><a href="../cases/x-2125945816229859418.md"><b>伦敦的一天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125929153639936164.md"><img src="../previews/x-2125929153639936164.webp" width="260" alt="集市里的求婚"></a><br><a href="../cases/x-2125929153639936164.md"><b>集市里的求婚</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125863211102802157.md"><img src="../previews/x-2125863211102802157.webp" width="260" alt="从卧室一路赶到出租车"></a><br><a href="../cases/x-2125863211102802157.md"><b>从卧室一路赶到出租车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/day-in-london.md"><img src="../previews/day-in-london.webp" width="260" alt="伦敦的一天"></a><br><a href="../cases/day-in-london.md"><b>伦敦的一天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/market-marriage-proposal.md"><img src="../previews/market-marriage-proposal.webp" width="260" alt="集市里的求婚"></a><br><a href="../cases/market-marriage-proposal.md"><b>集市里的求婚</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/bedroom-to-taxi-rush.md"><img src="../previews/bedroom-to-taxi-rush.webp" width="260" alt="从卧室一路赶到出租车"></a><br><a href="../cases/bedroom-to-taxi-rush.md"><b>从卧室一路赶到出租车</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125873134322733507.md"><img src="../previews/x-2125873134322733507.webp" width="260" alt="执法记录仪视角的例行盘查"></a><br><a href="../cases/x-2125873134322733507.md"><b>执法记录仪视角的例行盘查</b></a><br><sub>12s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128088641042043112.md"><img src="../previews/x-2128088641042043112.webp" width="260" alt="第三人称开放世界犯罪游戏喜剧短片"></a><br><a href="../cases/x-2128088641042043112.md"><b>第三人称开放世界犯罪游戏喜剧短片</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126931669081112858.md"><img src="../previews/x-2126931669081112858.webp" width="260" alt="伦敦集市里的冷面喜剧"></a><br><a href="../cases/x-2126931669081112858.md"><b>伦敦集市里的冷面喜剧</b></a><br><sub>5s · 4:3 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/body-camera-routine-stop.md"><img src="../previews/body-camera-routine-stop.webp" width="260" alt="执法记录仪视角的例行盘查"></a><br><a href="../cases/body-camera-routine-stop.md"><b>执法记录仪视角的例行盘查</b></a><br><sub>12s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/open-world-crime-game-comedy.md"><img src="../previews/open-world-crime-game-comedy.webp" width="260" alt="第三人称开放世界犯罪游戏喜剧短片"></a><br><a href="../cases/open-world-crime-game-comedy.md"><b>第三人称开放世界犯罪游戏喜剧短片</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/deadpan-london-market.md"><img src="../previews/deadpan-london-market.webp" width="260" alt="伦敦集市里的冷面喜剧"></a><br><a href="../cases/deadpan-london-market.md"><b>伦敦集市里的冷面喜剧</b></a><br><sub>5s · 4:3 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127559539738415615.md"><img src="../previews/x-2127559539738415615.webp" width="82" height="146" alt="洗衣店里的染色误会变成晚餐邀约"></a><br><a href="../cases/x-2127559539738415615.md"><b>洗衣店里的染色误会变成晚餐邀约</b></a><br><sub>30s · 9:16 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2129523749208621212.md"><img src="../previews/x-2129523749208621212.webp" width="82" height="146" alt="卧室惊吓与好笑的结尾"></a><br><a href="../cases/x-2129523749208621212.md"><b>卧室惊吓与好笑的结尾</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/laundromat-dinner-date.md"><img src="../previews/laundromat-dinner-date.webp" width="82" height="146" alt="洗衣店里的染色误会变成晚餐邀约"></a><br><a href="../cases/laundromat-dinner-date.md"><b>洗衣店里的染色误会变成晚餐邀约</b></a><br><sub>30s · 9:16 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/bedroom-scare-funny-ending.md"><img src="../previews/bedroom-scare-funny-ending.webp" width="82" height="146" alt="卧室惊吓与好笑的结尾"></a><br><a href="../cases/bedroom-scare-funny-ending.md"><b>卧室惊吓与好笑的结尾</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [婚宴大厅里的飞镖与箭一镜到底 · Dart and arrow trend at a wedding banquet](./x-2126127498358649073.md)
+### 1. [婚宴大厅里的飞镖与箭一镜到底 · Dart and arrow trend at a wedding banquet](./wedding-banquet-dart-chase.md)
 
 `30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @VeraVCreates · 171 赞 · 30 收藏 · 65,472 浏览（2026-12-07 查看）
 
@@ -132,9 +132,9 @@ The dart flies one dead-straight line along the aisle's center axis at a constan
 
 </details>
 
-[单页 · Case page](./x-2126127498358649073.md) · [原帖 · Source](https://x.com/VeraVCreates/status/2126127498358649073)
+[单页 · Case page](./wedding-banquet-dart-chase.md) · [原帖 · Source](https://x.com/VeraVCreates/status/2126127498358649073)
 
-### 2. [里斯本老电车上的猫 · A cat on a vintage Lisbon tram](./x-2126304231179309362.md)
+### 2. [里斯本老电车上的猫 · A cat on a vintage Lisbon tram](./cat-on-lisbon-tram.md)
 
 `时长未写 · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @doctorwasif · 274 赞 · 15 收藏 · 71,357 浏览（2026-12-07 查看）
 
@@ -161,9 +161,9 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 
 </details>
 
-[单页 · Case page](./x-2126304231179309362.md) · [原帖 · Source](https://x.com/doctorwasif/status/2126304231179309362)
+[单页 · Case page](./cat-on-lisbon-tram.md) · [原帖 · Source](https://x.com/doctorwasif/status/2126304231179309362)
 
-### 3. [三兄弟遇上醉拳师父 · Three brothers meet a drunken master](./x-2125909905882415605.md)
+### 3. [三兄弟遇上醉拳师父 · Three brothers meet a drunken master](./three-brothers-drunken-master.md)
 
 `30s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 172 赞 · 121 收藏 · 25,334 浏览（2026-12-07 查看）
 
@@ -368,9 +368,9 @@ masterpiece, highest quality，1970 年代香港武侠片质感。
 
 </details>
 
-[单页 · Case page](./x-2125909905882415605.md) · [原帖 · Source](https://x.com/abulu8/status/2125909905882415605)
+[单页 · Case page](./three-brothers-drunken-master.md) · [原帖 · Source](https://x.com/abulu8/status/2125909905882415605)
 
-### 4. [伦敦的一天 · A day in London](./x-2125945816229859418.md)
+### 4. [伦敦的一天 · A day in London](./day-in-london.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithkhan · 137 赞 · 57 收藏 · 28,664 浏览（2026-12-07 查看）
 
@@ -391,9 +391,9 @@ Make this short, cinematic and entertaining, with seven fast-paced London sequen
 
 </details>
 
-[单页 · Case page](./x-2125945816229859418.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125945816229859418)
+[单页 · Case page](./day-in-london.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125945816229859418)
 
-### 5. [集市里的求婚 · A marriage proposal at the market](./x-2125929153639936164.md)
+### 5. [集市里的求婚 · A marriage proposal at the market](./market-marriage-proposal.md)
 
 `时长未写 · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 127 赞 · 57 收藏 · 12,032 浏览（2026-12-07 查看）
 
@@ -610,9 +610,9 @@ masterpiece, highest quality，1970 年代香港武侠片生活段落质感。
 
 </details>
 
-[单页 · Case page](./x-2125929153639936164.md) · [原帖 · Source](https://x.com/abulu8/status/2125929153639936164)
+[单页 · Case page](./market-marriage-proposal.md) · [原帖 · Source](https://x.com/abulu8/status/2125929153639936164)
 
-### 6. [从卧室一路赶到出租车 · In a hurry from bedroom to taxi](./x-2125863211102802157.md)
+### 6. [从卧室一路赶到出租车 · In a hurry from bedroom to taxi](./bedroom-to-taxi-rush.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 105 赞 · 27 收藏 · 34,818 浏览（2026-12-07 查看）
 
@@ -667,9 +667,9 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 </details>
 
-[单页 · Case page](./x-2125863211102802157.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125863211102802157)
+[单页 · Case page](./bedroom-to-taxi-rush.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2125863211102802157)
 
-### 7. [执法记录仪视角的例行盘查 · A routine stop through a body camera](./x-2125873134322733507.md)
+### 7. [执法记录仪视角的例行盘查 · A routine stop through a body camera](./body-camera-routine-stop.md)
 
 `12s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @weiinberg · 60 赞 · 4 收藏 · 3,607 浏览（2026-12-07 查看）
 
@@ -686,9 +686,9 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 </details>
 
-[单页 · Case page](./x-2125873134322733507.md) · [原帖 · Source](https://x.com/weiinberg/status/2125873134322733507)
+[单页 · Case page](./body-camera-routine-stop.md) · [原帖 · Source](https://x.com/weiinberg/status/2125873134322733507)
 
-### 8. [第三人称开放世界犯罪游戏喜剧短片 · Third-person open-world crime game comedy short](./x-2128088641042043112.md)
+### 8. [第三人称开放世界犯罪游戏喜剧短片 · Third-person open-world crime game comedy short](./open-world-crime-game-comedy.md)
 
 `时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @auqibhabib · 58 赞 · 1 收藏 · 2,279 浏览（2026-12-07 查看）
 
@@ -705,9 +705,9 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 
 </details>
 
-[单页 · Case page](./x-2128088641042043112.md) · [原帖 · Source](https://x.com/auqibhabib/status/2128088641042043112)
+[单页 · Case page](./open-world-crime-game-comedy.md) · [原帖 · Source](https://x.com/auqibhabib/status/2128088641042043112)
 
-### 9. [伦敦集市里的冷面喜剧 · Deadpan comedy in a busy London market](./x-2126931669081112858.md)
+### 9. [伦敦集市里的冷面喜剧 · Deadpan comedy in a busy London market](./deadpan-london-market.md)
 
 `5s · 4:3 · 参考驱动 · 英文提示词` · 社区 · X · @meng_dagg695 · 51 赞 · 10 收藏 · 2,145 浏览（2026-12-07 查看）
 
@@ -754,9 +754,9 @@ LOCKS: Exactly one featured person, HERO. Walks RIGHT to LEFT along kerb; umbrel
 
 </details>
 
-[单页 · Case page](./x-2126931669081112858.md) · [原帖 · Source](https://x.com/meng_dagg695/status/2126931669081112858)
+[单页 · Case page](./deadpan-london-market.md) · [原帖 · Source](https://x.com/meng_dagg695/status/2126931669081112858)
 
-### 10. [洗衣店里的染色误会变成晚餐邀约 · A laundromat mix-up turns into a dinner date](./x-2127559539738415615.md)
+### 10. [洗衣店里的染色误会变成晚餐邀约 · A laundromat mix-up turns into a dinner date](./laundromat-dinner-date.md)
 
 `30s · 9:16 · 文生视频 · 中文提示词` · 社区 · X · @Kiber_Alla · 22 赞 · 2 收藏 · 881 浏览（2026-12-07 查看）
 
@@ -993,9 +993,9 @@ generation_requirements:纯文本生成，无输入图像 | 剪切：五次，�
 
 </details>
 
-[单页 · Case page](./x-2127559539738415615.md) · [原帖 · Source](https://x.com/Kiber_Alla/status/2127559539738415615)
+[单页 · Case page](./laundromat-dinner-date.md) · [原帖 · Source](https://x.com/Kiber_Alla/status/2127559539738415615)
 
-### 11. [卧室惊吓与好笑的结尾 · A bedroom scare with a funny ending](./x-2129523749208621212.md)
+### 11. [卧室惊吓与好笑的结尾 · A bedroom scare with a funny ending](./bedroom-scare-funny-ending.md)
 
 `30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @anditiarizki · 0 赞 · 0 收藏 · 112 浏览（2026-12-07 查看）
 
@@ -1044,9 +1044,9 @@ Avoid: a dark room, army green walls, rushed movement, fast motion, skipped reac
 
 </details>
 
-[单页 · Case page](./x-2129523749208621212.md) · [原帖 · Source](https://x.com/anditiarizki/status/2129523749208621212)
+[单页 · Case page](./bedroom-scare-funny-ending.md) · [原帖 · Source](https://x.com/anditiarizki/status/2129523749208621212)
 
-### 12. [便利店喜剧（官方指南，15 秒） · Convenience-store comedy (official guide, 15s)](./sandai-guide-convenience-store.md)
+### 12. [便利店喜剧（官方指南，15 秒） · Convenience-store comedy (official guide, 15s)](./convenience-store-comedy.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 官方 · Sand.ai · Sand.ai (prompt guide) · 无预览
 
@@ -1113,9 +1113,9 @@ with the action. No background music, dialogue, or subtitles.
 
 </details>
 
-[单页 · Case page](./sandai-guide-convenience-store.md) · [原帖 · Source](https://sand.ai/resource/magi-2-prompt-guide/)
+[单页 · Case page](./convenience-store-comedy.md) · [原帖 · Source](https://sand.ai/resource/magi-2-prompt-guide/)
 
-### 13. [修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） · Xianxia light comedy by the stream (15s, reference + style images)](./woshipm-xianxia-monkey-skit-15s.md)
+### 13. [修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考） · Xianxia light comedy by the stream (15s, reference + style images)](./xianxia-stream-comedy.md)
 
 `15s · 16:9 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -1147,7 +1147,7 @@ with the action. No background music, dialogue, or subtitles.
 
 </details>
 
-[单页 · Case page](./woshipm-xianxia-monkey-skit-15s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./xianxia-stream-comedy.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
 
 ---
 

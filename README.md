@@ -8,19 +8,19 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.webp" width="260" alt="A winter day from a camera roll"></a><br><a href="./cases/x-2125844812167569730.md"><b>A winter day from a camera roll</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.webp" width="260" alt="The last train home"></a><br><a href="./cases/x-2125849409078645150.md"><b>The last train home</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.webp" width="260" alt="A blind swordsman in a dark folktale"></a><br><a href="./cases/x-2125791629982437711.md"><b>A blind swordsman in a dark folktale</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.webp" width="260" alt="A winter day from a camera roll"></a><br><a href="./cases/winter-day-camera-roll.md"><b>A winter day from a camera roll</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/last-train-home.md"><img src="./previews/last-train-home.webp" width="260" alt="The last train home"></a><br><a href="./cases/last-train-home.md"><b>The last train home</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.webp" width="260" alt="A blind swordsman in a dark folktale"></a><br><a href="./cases/blind-swordsman-folktale.md"><b>A blind swordsman in a dark folktale</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="260" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/x-2125373412910747712.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="260" alt="A hand-drawn miniature adventurer"></a><br><a href="./cases/x-2125940546598293935.md"><b>A hand-drawn miniature adventurer</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/higgsfield-guide-01.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.webp" width="260" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/fpv-dinosaur-flight.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/hand-drawn-miniature-adventurer.md"><img src="./previews/hand-drawn-miniature-adventurer.webp" width="260" alt="A hand-drawn miniature adventurer"></a><br><a href="./cases/hand-drawn-miniature-adventurer.md"><b>A hand-drawn miniature adventurer</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/character-speaks-real-location.md"><img src="./previews/character-speaks-real-location.webp" width="260" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/character-speaks-real-location.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="260" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/x-2125795267643589086.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/hong-kong-kung-fu-sequence.md"><img src="./previews/hong-kong-kung-fu-sequence.webp" width="260" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/hong-kong-kung-fu-sequence.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/knight-faces-cerberus.md"><img src="./previews/knight-faces-cerberus.webp" width="260" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/knight-faces-cerberus.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/wedding-banquet-dart-chase.md"><img src="./previews/wedding-banquet-dart-chase.webp" width="260" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/wedding-banquet-dart-chase.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
 </tr>
 </table>
 
@@ -40,51 +40,51 @@
 
 ## Featured cases
 
-### [A winter day from a camera roll](./cases/x-2125844812167569730.md)
+### [A winter day from a camera roll](./cases/winter-day-camera-roll.md)
 
-<a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.jpg" width="320" align="right" alt="A winter day from a camera roll"></a>
+<a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.jpg" width="320" align="right" alt="A winter day from a camera roll"></a>
 
 `30s · 16:9 · text-to-video · English prompt` · Community · X · @Ciri_ai · 454 likes · 70 bookmarks · 58,917 views (checked 2026-12-07)
 
 Home-video style: 'Start immediately with...' opens the clip in motion; two quoted lines, one addressed to the person holding the camera; footsteps and street sound are written into the action.
 
-[Read the full prompt →](./cases/x-2125844812167569730.md)
+[Read the full prompt →](./cases/winter-day-camera-roll.md)
 
 <br clear="right">
 
-### [The last train home](./cases/x-2125849409078645150.md)
+### [The last train home](./cases/last-train-home.md)
 
-<a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.jpg" width="320" align="right" alt="The last train home"></a>
+<a href="./cases/last-train-home.md"><img src="./previews/last-train-home.jpg" width="320" align="right" alt="The last train home"></a>
 
 `30s · 16:9 · text-to-video · English prompt` · Community · X · @oggii_0 · 330 likes · 49 bookmarks · 68,992 views (checked 2026-12-07)
 
 Titled 30-second horror: an identity-lock sentence ('Preserve her exact face, hairstyle, body proportions and clothing') followed by 4-second timecoded beats, with sound cues inside each beat.
 
-[Read the full prompt →](./cases/x-2125849409078645150.md)
+[Read the full prompt →](./cases/last-train-home.md)
 
 <br clear="right">
 
-### [A blind swordsman in a dark folktale](./cases/x-2125791629982437711.md)
+### [A blind swordsman in a dark folktale](./cases/blind-swordsman-folktale.md)
 
-<a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.jpg" width="320" align="right" alt="A blind swordsman in a dark folktale"></a>
+<a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.jpg" width="320" align="right" alt="A blind swordsman in a dark folktale"></a>
 
 `15s · 16:9 · text-to-video · English prompt` · Community · X · @oggii_0 · 323 likes · 42 bookmarks · 85,714 views (checked 2026-12-07)
 
 Very short (about 520 characters) yet complete: medium, palette, characters, and a twist. Good proof that a short prompt can work when every clause carries information.
 
-[Read the full prompt →](./cases/x-2125791629982437711.md)
+[Read the full prompt →](./cases/blind-swordsman-folktale.md)
 
 <br clear="right">
 
-### [An FPV flight through the age of dinosaurs](./cases/x-2125373412910747712.md)
+### [An FPV flight through the age of dinosaurs](./cases/fpv-dinosaur-flight.md)
 
-<a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.jpg" width="320" align="right" alt="An FPV flight through the age of dinosaurs"></a>
+<a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.jpg" width="320" align="right" alt="An FPV flight through the age of dinosaurs"></a>
 
 `30s · 16:9 · reference-driven · English prompt` · Community · X · @abulu8 · 164 likes · 97 bookmarks · 21,460 views (checked 2026-12-07)
 
 One continuous FPV shot with a hard 'no cuts' rule, exactly one slow-motion beat allowed, and an explicit non-ending (no escape, no black). A separate camera-capture paragraph pins lens, shutter and grain. Two reference images are cited by number.
 
-[Read the full prompt →](./cases/x-2125373412910747712.md)
+[Read the full prompt →](./cases/fpv-dinosaur-flight.md)
 
 <br clear="right">
 
@@ -92,14 +92,14 @@ One continuous FPV shot with a hard 'no cuts' rule, exactly one slow-motion beat
 
 | Date | Case | Category | Settings | Preview |
 |---|---|---|---|---|
-| 2026-12-06 | [A bedroom scare with a funny ending](./cases/x-2129523749208621212.md) | [04 · Comedy & skits](./cases/04-comedy-skits.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
-| 2026-12-06 | [A needle-felt caravan across 11 Silk Road cities](./cases/x-2129471769249743234.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-12-05 | [A shrine-festival swordswoman against a masked dancer in 25 cuts](./cases/x-2129055603310125203.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 30s · 1:1 · reference-driven · Japanese prompt | ✓ |
-| 2026-12-05 | [A twelve-shot retro fashion campaign with five models](./cases/x-2128933879998451879.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
-| 2026-12-05 | [A rainy night at a countryside train station](./cases/x-2128927343750025564.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · 9:16 · text-to-video · English prompt | ✓ |
-| 2026-12-04 | [A steampunk anime promo with narration](./cases/x-2128668385755992400.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-12-04 | [A silver spacecraft dives into an awakening alien machine](./cases/x-2128634073547473099.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 15s · aspect n/a · text-to-video · English prompt | ✓ |
-| 2026-12-04 | [A beast-girl animated from a Niji still](./cases/x-2128631574497476751.md) | [09 · Image-to-video & keyframes](./cases/09-image-to-video.md) | 15s · 16:9 · image-to-video · Japanese prompt | ✓ |
+| 2026-12-06 | [A needle-felt caravan across 11 Silk Road cities](./cases/needle-felt-silk-road-caravan.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-06 | [A bedroom scare with a funny ending](./cases/bedroom-scare-funny-ending.md) | [04 · Comedy & skits](./cases/04-comedy-skits.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
+| 2026-12-05 | [A shrine-festival swordswoman against a masked dancer in 25 cuts](./cases/shrine-festival-swordswoman.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 30s · 1:1 · reference-driven · Japanese prompt | ✓ |
+| 2026-12-05 | [A twelve-shot retro fashion campaign with five models](./cases/retro-fashion-twelve-shots.md) | [06 · Commercial, UGC & social ads](./cases/06-commercial-ugc.md) | 30s · 9:16 · reference-driven · English prompt | ✓ |
+| 2026-12-05 | [A rainy night at a countryside train station](./cases/rainy-countryside-train-station.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · 9:16 · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A steampunk anime promo with narration](./cases/steampunk-anime-promo.md) | [02 · Anime, 2D & stylized animation](./cases/02-anime-animation.md) | 30s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A silver spacecraft dives into an awakening alien machine](./cases/spacecraft-dives-alien-machine.md) | [03 · Fantasy & surreal worlds](./cases/03-fantasy-surreal.md) | 15s · aspect n/a · text-to-video · English prompt | ✓ |
+| 2026-12-04 | [A beast-girl animated from a Niji still](./cases/beast-girl-niji-still.md) | [09 · Image-to-video & keyframes](./cases/09-image-to-video.md) | 15s · 16:9 · image-to-video · Japanese prompt | ✓ |
 
 ## Browse by what you want to make
 
@@ -111,8 +111,8 @@ One-take FPV chases, racing and creature action with hard physical constraints. 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/x-2125373412910747712.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/x-2125950604694667400.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/fpv-dinosaur-flight.md"><img src="./previews/fpv-dinosaur-flight.webp" width="300" alt="An FPV flight through the age of dinosaurs"></a><br><a href="./cases/fpv-dinosaur-flight.md"><b>An FPV flight through the age of dinosaurs</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/hong-kong-kung-fu-sequence.md"><img src="./previews/hong-kong-kung-fu-sequence.webp" width="300" alt="An old-school Hong Kong kung fu sequence"></a><br><a href="./cases/hong-kong-kung-fu-sequence.md"><b>An old-school Hong Kong kung fu sequence</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
 </tr>
 </table>
 
@@ -124,8 +124,8 @@ Hand-drawn, 3D-animated and mixed-media prompts with locked art direction. **17*
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125791629982437711.md"><img src="./previews/x-2125791629982437711.webp" width="300" alt="A blind swordsman in a dark folktale"></a><br><a href="./cases/x-2125791629982437711.md"><b>A blind swordsman in a dark folktale</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="300" alt="A hand-drawn miniature adventurer"></a><br><a href="./cases/x-2125940546598293935.md"><b>A hand-drawn miniature adventurer</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/blind-swordsman-folktale.md"><img src="./previews/blind-swordsman-folktale.webp" width="300" alt="A blind swordsman in a dark folktale"></a><br><a href="./cases/blind-swordsman-folktale.md"><b>A blind swordsman in a dark folktale</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/hand-drawn-miniature-adventurer.md"><img src="./previews/hand-drawn-miniature-adventurer.webp" width="300" alt="A hand-drawn miniature adventurer"></a><br><a href="./cases/hand-drawn-miniature-adventurer.md"><b>A hand-drawn miniature adventurer</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 </table>
 
@@ -137,8 +137,8 @@ Myth, magic realism, impossible transitions and reference-driven set pieces. **1
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/x-2125795267643589086.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/x-2129055603310125203.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/knight-faces-cerberus.md"><img src="./previews/knight-faces-cerberus.webp" width="300" alt="A knight faces Cerberus on the stone steps"></a><br><a href="./cases/knight-faces-cerberus.md"><b>A knight faces Cerberus on the stone steps</b></a><br><sub>15s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/shrine-festival-swordswoman.md"><img src="./previews/shrine-festival-swordswoman.webp" width="300" alt="A shrine-festival swordswoman against a masked dancer in 25 cuts"></a><br><a href="./cases/shrine-festival-swordswoman.md"><b>A shrine-festival swordswoman against a masked dancer in 25 cuts</b></a><br><sub>30s · 1:1 · reference-driven · Japanese prompt</sub></td>
 </tr>
 </table>
 
@@ -150,8 +150,8 @@ Physical comedy, sketches and multi-location gag sequences. **13** cases (11 wit
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/x-2126127498358649073.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="A cat on a vintage Lisbon tram"></a><br><a href="./cases/x-2126304231179309362.md"><b>A cat on a vintage Lisbon tram</b></a><br><sub>duration n/a · aspect n/a · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/wedding-banquet-dart-chase.md"><img src="./previews/wedding-banquet-dart-chase.webp" width="300" alt="Dart and arrow trend at a wedding banquet"></a><br><a href="./cases/wedding-banquet-dart-chase.md"><b>Dart and arrow trend at a wedding banquet</b></a><br><sub>30s · 16:9 · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/cat-on-lisbon-tram.md"><img src="./previews/cat-on-lisbon-tram.webp" width="300" alt="A cat on a vintage Lisbon tram"></a><br><a href="./cases/cat-on-lisbon-tram.md"><b>A cat on a vintage Lisbon tram</b></a><br><sub>duration n/a · aspect n/a · reference-driven · English prompt</sub></td>
 </tr>
 </table>
 
@@ -163,8 +163,8 @@ Emotional drama, suspense and multi-shot narrative shorts with dialogue and dieg
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125849409078645150.md"><img src="./previews/x-2125849409078645150.webp" width="300" alt="The last train home"></a><br><a href="./cases/x-2125849409078645150.md"><b>The last train home</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125761364677529817.md"><img src="./previews/x-2125761364677529817.webp" width="300" alt="A vintage Hong Kong wuxia scene"></a><br><a href="./cases/x-2125761364677529817.md"><b>A vintage Hong Kong wuxia scene</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/last-train-home.md"><img src="./previews/last-train-home.webp" width="300" alt="The last train home"></a><br><a href="./cases/last-train-home.md"><b>The last train home</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/vintage-hong-kong-wuxia.md"><img src="./previews/vintage-hong-kong-wuxia.webp" width="300" alt="A vintage Hong Kong wuxia scene"></a><br><a href="./cases/vintage-hong-kong-wuxia.md"><b>A vintage Hong Kong wuxia scene</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
 </tr>
 </table>
 
@@ -176,8 +176,8 @@ Product films, UGC-style ads and vlogs, from 12 to 30 seconds. **14** cases (14 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125844812167569730.md"><img src="./previews/x-2125844812167569730.webp" width="300" alt="A winter day from a camera roll"></a><br><a href="./cases/x-2125844812167569730.md"><b>A winter day from a camera roll</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125795679201304780.md"><img src="./previews/x-2125795679201304780.webp" width="300" alt="The city bows down for a Parisian coffee"></a><br><a href="./cases/x-2125795679201304780.md"><b>The city bows down for a Parisian coffee</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/winter-day-camera-roll.md"><img src="./previews/winter-day-camera-roll.webp" width="300" alt="A winter day from a camera roll"></a><br><a href="./cases/winter-day-camera-roll.md"><b>A winter day from a camera roll</b></a><br><sub>30s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/parisian-coffee-city-bows.md"><img src="./previews/parisian-coffee-city-bows.webp" width="300" alt="The city bows down for a Parisian coffee"></a><br><a href="./cases/parisian-coffee-city-bows.md"><b>The city bows down for a Parisian coffee</b></a><br><sub>15s · 16:9 · text-to-video · English prompt</sub></td>
 </tr>
 </table>
 
@@ -189,8 +189,8 @@ Music-video structure, performance and song-driven timing. **6** cases (6 with p
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125940739293216834.md"><img src="./previews/x-2125940739293216834.webp" width="300" alt="Along the Bian"></a><br><a href="./cases/x-2125940739293216834.md"><b>Along the Bian</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125802832838512782.md"><img src="./previews/x-2125802832838512782.webp" width="300" alt="Cinematic Christmas music video after a party"></a><br><a href="./cases/x-2125802832838512782.md"><b>Cinematic Christmas music video after a party</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/along-the-bian.md"><img src="./previews/along-the-bian.webp" width="300" alt="Along the Bian"></a><br><a href="./cases/along-the-bian.md"><b>Along the Bian</b></a><br><sub>30s · 16:9 · text-to-video · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/christmas-after-party-mv.md"><img src="./previews/christmas-after-party-mv.webp" width="300" alt="Cinematic Christmas music video after a party"></a><br><a href="./cases/christmas-after-party-mv.md"><b>Cinematic Christmas music video after a party</b></a><br><sub>30s · aspect n/a · reference-driven · English prompt</sub></td>
 </tr>
 </table>
 
@@ -202,8 +202,8 @@ Quoted lines with speaker and timing, foley-only clips, multilingual speech. **1
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="300" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/higgsfield-guide-01.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126620061158834414.md"><img src="./previews/x-2126620061158834414.webp" width="300" alt="Actor monologue comparison in a therapist office"></a><br><a href="./cases/x-2126620061158834414.md"><b>Actor monologue comparison in a therapist office</b></a><br><sub>4s · aspect n/a · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/character-speaks-real-location.md"><img src="./previews/character-speaks-real-location.webp" width="300" alt="A Character Speaks a Line in a Real Location"></a><br><a href="./cases/character-speaks-real-location.md"><b>A Character Speaks a Line in a Real Location</b></a><br><sub>10s · 16:9 · text-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/therapist-office-monologue.md"><img src="./previews/therapist-office-monologue.webp" width="300" alt="Actor monologue comparison in a therapist office"></a><br><a href="./cases/therapist-office-monologue.md"><b>Actor monologue comparison in a therapist office</b></a><br><sub>4s · aspect n/a · text-to-video · English prompt</sub></td>
 </tr>
 </table>
 
@@ -215,8 +215,8 @@ Start-frame and start/end-frame animation, and style-locked continuation. **7** 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126392321587720222.md"><img src="./previews/x-2126392321587720222.webp" width="300" alt="A 30-second seamless loop that opens on a Midjourney frame"></a><br><a href="./cases/x-2126392321587720222.md"><b>A 30-second seamless loop that opens on a Midjourney frame</b></a><br><sub>30s · 16:9 · image-to-video · English prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126084218660827582.md"><img src="./previews/x-2126084218660827582.webp" width="300" alt="A silver-haired runner in hand-drawn animation"></a><br><a href="./cases/x-2126084218660827582.md"><b>A silver-haired runner in hand-drawn animation</b></a><br><sub>26s · 16:9 · reference-driven · EN + ZH mixed</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/midjourney-frame-seamless-loop.md"><img src="./previews/midjourney-frame-seamless-loop.webp" width="300" alt="A 30-second seamless loop that opens on a Midjourney frame"></a><br><a href="./cases/midjourney-frame-seamless-loop.md"><b>A 30-second seamless loop that opens on a Midjourney frame</b></a><br><sub>30s · 16:9 · image-to-video · English prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/silver-haired-runner.md"><img src="./previews/silver-haired-runner.webp" width="300" alt="A silver-haired runner in hand-drawn animation"></a><br><a href="./cases/silver-haired-runner.md"><b>A silver-haired runner in hand-drawn animation</b></a><br><sub>26s · 16:9 · reference-driven · EN + ZH mixed</sub></td>
 </tr>
 </table>
 
@@ -228,8 +228,8 @@ Prompts that assign roles to uploaded images, video and audio. **11** cases (9 w
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2127737483223826496.md"><img src="./previews/x-2127737483223826496.webp" width="95" height="169" alt="A confident room walk with a locked reference outfit"></a><br><a href="./cases/x-2127737483223826496.md"><b>A confident room walk with a locked reference outfit</b></a><br><sub>15s · 9:16 · reference-driven · Chinese prompt</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2128129144789594215.md"><img src="./previews/x-2128129144789594215.webp" width="95" height="169" alt="A doll-to-human transformation with a locked red-haired character"></a><br><a href="./cases/x-2128129144789594215.md"><b>A doll-to-human transformation with a locked red-haired character</b></a><br><sub>20s · 9:16 · reference-driven · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/room-walk-locked-outfit.md"><img src="./previews/room-walk-locked-outfit.webp" width="95" height="169" alt="A confident room walk with a locked reference outfit"></a><br><a href="./cases/room-walk-locked-outfit.md"><b>A confident room walk with a locked reference outfit</b></a><br><sub>15s · 9:16 · reference-driven · Chinese prompt</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/doll-to-human-red-hair.md"><img src="./previews/doll-to-human-red-hair.webp" width="95" height="169" alt="A doll-to-human transformation with a locked red-haired character"></a><br><a href="./cases/doll-to-human-red-hair.md"><b>A doll-to-human transformation with a locked red-haired character</b></a><br><sub>20s · 9:16 · reference-driven · Chinese prompt</sub></td>
 </tr>
 </table>
 
@@ -321,7 +321,7 @@ python3 scripts/build_prompt.py --show multi-shot-night-market
 
 # Browse the 115 real-world cases and print one
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
-python3 scripts/build_prompt.py --show-case x-2125373412910747712
+python3 scripts/build_prompt.py --show-case fpv-dinosaur-flight
 
 # Lint your own prompt before spending generation credits
 python3 scripts/build_prompt.py --lint "Medium close-up of a barista pouring latte art. Gentle push-in. Audio: steam hiss, ceramic clink, quiet cafe chatter, no background music."

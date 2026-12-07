@@ -13,25 +13,25 @@ Quoted lines with speaker and timing, foley-only clips, multilingual speech.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-01.md"><img src="../previews/higgsfield-guide-01.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="../cases/higgsfield-guide-01.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126620061158834414.md"><img src="../previews/x-2126620061158834414.webp" width="260" alt="心理咨询室里的演员独白对比"></a><br><a href="../cases/x-2126620061158834414.md"><b>心理咨询室里的演员独白对比</b></a><br><sub>4s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125578530272821680.md"><img src="../previews/x-2125578530272821680.webp" width="260" alt="韩式爱情片里的秋日告白"></a><br><a href="../cases/x-2125578530272821680.md"><b>韩式爱情片里的秋日告白</b></a><br><sub>15s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/character-speaks-real-location.md"><img src="../previews/character-speaks-real-location.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="../cases/character-speaks-real-location.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/therapist-office-monologue.md"><img src="../previews/therapist-office-monologue.webp" width="260" alt="心理咨询室里的演员独白对比"></a><br><a href="../cases/therapist-office-monologue.md"><b>心理咨询室里的演员独白对比</b></a><br><sub>4s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/korean-romance-autumn-confession.md"><img src="../previews/korean-romance-autumn-confession.webp" width="260" alt="韩式爱情片里的秋日告白"></a><br><a href="../cases/korean-romance-autumn-confession.md"><b>韩式爱情片里的秋日告白</b></a><br><sub>15s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125722448368951719.md"><img src="../previews/x-2125722448368951719.webp" width="82" height="146" alt="两位棋手和一个熟悉的陷阱"></a><br><a href="../cases/x-2125722448368951719.md"><b>两位棋手和一个熟悉的陷阱</b></a><br><sub>10s · 9:16 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-09.md"><img src="../previews/higgsfield-guide-09.webp" width="260" alt="三个镜头的定时场景"></a><br><a href="../cases/higgsfield-guide-09.md"><b>三个镜头的定时场景</b></a><br><sub>24s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-dialogue-00.md"><img src="../previews/runware-dialogue-00.webp" width="82" height="146" alt="店主对着镜头说话"></a><br><a href="../cases/runware-dialogue-00.md"><b>店主对着镜头说话</b></a><br><sub>8s · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/chess-players-familiar-trap.md"><img src="../previews/chess-players-familiar-trap.webp" width="82" height="146" alt="两位棋手和一个熟悉的陷阱"></a><br><a href="../cases/chess-players-familiar-trap.md"><b>两位棋手和一个熟悉的陷阱</b></a><br><sub>10s · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/shop-owner-to-camera.md"><img src="../previews/shop-owner-to-camera.webp" width="82" height="146" alt="店主对着镜头说话"></a><br><a href="../cases/shop-owner-to-camera.md"><b>店主对着镜头说话</b></a><br><sub>8s · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/spanish-dialogue.md"><img src="../previews/spanish-dialogue.webp" width="82" height="146" alt="西班牙语"></a><br><a href="../cases/spanish-dialogue.md"><b>西班牙语</b></a><br><sub>时长未写 · 9:16 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-dialogue-01.md"><img src="../previews/runware-dialogue-01.webp" width="260" alt="两个人三句台词，各占一个时间段"></a><br><a href="../cases/runware-dialogue-01.md"><b>两个人三句台词，各占一个时间段</b></a><br><sub>12s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-dialogue-02.md"><img src="../previews/runware-dialogue-02.webp" width="260" alt="只有音效，同步拉链和脚步"></a><br><a href="../cases/runware-dialogue-02.md"><b>只有音效，同步拉链和脚步</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-dialogue-04.md"><img src="../previews/runware-dialogue-04.webp" width="82" height="146" alt="西班牙语"></a><br><a href="../cases/runware-dialogue-04.md"><b>西班牙语</b></a><br><sub>时长未写 · 9:16 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/timed-scene-three-shots.md"><img src="../previews/timed-scene-three-shots.webp" width="260" alt="三个镜头的定时场景"></a><br><a href="../cases/timed-scene-three-shots.md"><b>三个镜头的定时场景</b></a><br><sub>24s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/two-speakers-three-lines.md"><img src="../previews/two-speakers-three-lines.webp" width="260" alt="两个人三句台词，各占一个时间段"></a><br><a href="../cases/two-speakers-three-lines.md"><b>两个人三句台词，各占一个时间段</b></a><br><sub>12s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/zipper-sync-effects-only.md"><img src="../previews/zipper-sync-effects-only.webp" width="260" alt="只有音效，同步拉链和脚步"></a><br><a href="../cases/zipper-sync-effects-only.md"><b>只有音效，同步拉链和脚步</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [角色在真实场景里说一句台词 · A Character Speaks a Line in a Real Location](./higgsfield-guide-01.md)
+### 1. [角色在真实场景里说一句台词 · A Character Speaks a Line in a Real Location](./character-speaks-real-location.md)
 
 `10s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -63,9 +63,9 @@ POSITIVE LOCKS: the fire always stays in the right foreground and the man always
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-01.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./character-speaks-real-location.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 2. [心理咨询室里的演员独白对比 · Actor monologue comparison in a therapist office](./x-2126620061158834414.md)
+### 2. [心理咨询室里的演员独白对比 · Actor monologue comparison in a therapist office](./therapist-office-monologue.md)
 
 `4s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @gillesguerraz · 48 赞 · 22 收藏 · 2,442 浏览（2026-12-07 查看）
 
@@ -94,9 +94,9 @@ Performance: understated and restrained, tiredness turning into bitterness, then
 
 </details>
 
-[单页 · Case page](./x-2126620061158834414.md) · [原帖 · Source](https://x.com/gillesguerraz/status/2126620061158834414)
+[单页 · Case page](./therapist-office-monologue.md) · [原帖 · Source](https://x.com/gillesguerraz/status/2126620061158834414)
 
-### 3. [韩式爱情片里的秋日告白 · An autumn confession in a Korean romance](./x-2125578530272821680.md)
+### 3. [韩式爱情片里的秋日告白 · An autumn confession in a Korean romance](./korean-romance-autumn-confession.md)
 
 `15s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @johnAGI168 · 43 赞 · 40 收藏 · 12,562 浏览（2026-12-07 查看）
 
@@ -181,9 +181,9 @@ NEGATIVE / 全片负面约束：
 
 </details>
 
-[单页 · Case page](./x-2125578530272821680.md) · [原帖 · Source](https://x.com/johnAGI168/status/2125578530272821680)
+[单页 · Case page](./korean-romance-autumn-confession.md) · [原帖 · Source](https://x.com/johnAGI168/status/2125578530272821680)
 
-### 4. [两位棋手和一个熟悉的陷阱 · Two chess players and a familiar trap](./x-2125722448368951719.md)
+### 4. [两位棋手和一个熟悉的陷阱 · Two chess players and a familiar trap](./chess-players-familiar-trap.md)
 
 `10s · 9:16 · 文生视频 · 英文提示词` · 社区 · X · @HelmyPad · 16 赞 · 0 收藏 · 326 浏览（2026-12-07 查看）
 
@@ -200,9 +200,47 @@ Two elderly friends play chess on a stone table in a sunny park. One moves a kni
 
 </details>
 
-[单页 · Case page](./x-2125722448368951719.md) · [原帖 · Source](https://x.com/HelmyPad/status/2125722448368951719)
+[单页 · Case page](./chess-players-familiar-trap.md) · [原帖 · Source](https://x.com/HelmyPad/status/2125722448368951719)
 
-### 5. [三个镜头的定时场景 · Timed Scene With Three Shots](./higgsfield-guide-09.md)
+### 5. [店主对着镜头说话 · A shop owner speaking to camera](./shop-owner-to-camera.md)
+
+`8s · 9:16 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
+
+Runware 指南：单人面对镜头；描述了声音（“温暖、不急不慢的美式嗓音”），Audio 行写明“no music, no subtitles”。
+
+<sub>Runware guide: single speaker to camera; the voice is described ('warm, unhurried American voice') and the Audio line says 'no music, no subtitles'.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（608 字符）</summary>
+
+```text
+A vertical testimonial clip for a small business. The owner of a neighborhood bike repair shop, a man in his fifties with a short gray beard, rolled shirt sleeves and a canvas work apron, stands at his workbench with a bicycle on the repair stand behind him. He looks into the camera and says in a warm, unhurried American voice: "Most bikes that come in here just need an hour of love. Bring yours by, we'll get it rolling again." He smiles and pats the saddle. Locked-off camera at chest height, warm workshop light. Audio: his voice close and clear, a faint radio in the back room, no music, no subtitles.
+```
+
+</details>
+
+[单页 · Case page](./shop-owner-to-camera.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
+
+### 6. [西班牙语 · Spanish](./spanish-dialogue.md)
+
+`时长未写 · 9:16 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
+
+Runware 指南：同样的对白写法换成西班牙语。
+
+<sub>Runware guide: the same dialogue pattern in Spanish.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（438 字符）</summary>
+
+```text
+A vertical travel clip. A tour guide in her late twenties with a straw sun hat and a small clip-on microphone stands on a sunny rooftop terrace with the old town behind her and greets the group in front of her with a big smile. Medium shot at eye level, handheld. She says in natural, cheerful Spanish: "¡Bienvenidos! Desde aquí se ve toda la ciudad vieja." Audio: her voice clear, light wind, distant city sounds, no music, no subtitles.
+```
+
+</details>
+
+[单页 · Case page](./spanish-dialogue.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
+
+### 7. [三个镜头的定时场景 · Timed Scene With Three Shots](./timed-scene-three-shots.md)
 
 `24s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -239,28 +277,9 @@ POSITIVE LOCKS: the clerk is always on the left behind the counter and the custo
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-09.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./timed-scene-three-shots.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 6. [店主对着镜头说话 · A shop owner speaking to camera](./runware-dialogue-00.md)
-
-`8s · 9:16 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
-
-Runware 指南：单人面对镜头；描述了声音（“温暖、不急不慢的美式嗓音”），Audio 行写明“no music, no subtitles”。
-
-<sub>Runware guide: single speaker to camera; the voice is described ('warm, unhurried American voice') and the Audio line says 'no music, no subtitles'.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（608 字符）</summary>
-
-```text
-A vertical testimonial clip for a small business. The owner of a neighborhood bike repair shop, a man in his fifties with a short gray beard, rolled shirt sleeves and a canvas work apron, stands at his workbench with a bicycle on the repair stand behind him. He looks into the camera and says in a warm, unhurried American voice: "Most bikes that come in here just need an hour of love. Bring yours by, we'll get it rolling again." He smiles and pats the saddle. Locked-off camera at chest height, warm workshop light. Audio: his voice close and clear, a faint radio in the back room, no music, no subtitles.
-```
-
-</details>
-
-[单页 · Case page](./runware-dialogue-00.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
-
-### 7. [两个人三句台词，各占一个时间段 · Three lines from two speakers, each in its own time slot](./runware-dialogue-01.md)
+### 8. [两个人三句台词，各占一个时间段 · Three lines from two speakers, each in its own time slot](./two-speakers-three-lines.md)
 
 `12s · 画幅未写 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -277,9 +296,9 @@ A short scene for an eyewear store's social ad. 0–4 s: medium shot of a woman 
 
 </details>
 
-[单页 · Case page](./runware-dialogue-01.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
+[单页 · Case page](./two-speakers-three-lines.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
 
-### 8. [只有音效，同步拉链和脚步 · Effects only, synced to the zipper and her steps](./runware-dialogue-02.md)
+### 9. [只有音效，同步拉链和脚步 · Effects only, synced to the zipper and her steps](./zipper-sync-effects-only.md)
 
 `时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -296,60 +315,9 @@ A woman in a red fleece unzips the door of a green dome tent at dawn on a mounta
 
 </details>
 
-[单页 · Case page](./runware-dialogue-02.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
+[单页 · Case page](./zipper-sync-effects-only.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
 
-### 9. [西班牙语 · Spanish](./runware-dialogue-04.md)
-
-`时长未写 · 9:16 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
-
-Runware 指南：同样的对白写法换成西班牙语。
-
-<sub>Runware guide: the same dialogue pattern in Spanish.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（438 字符）</summary>
-
-```text
-A vertical travel clip. A tour guide in her late twenties with a straw sun hat and a small clip-on microphone stands on a sunny rooftop terrace with the old town behind her and greets the group in front of her with a big smile. Medium shot at eye level, handheld. She says in natural, cheerful Spanish: "¡Bienvenidos! Desde aquí se ve toda la ciudad vieja." Audio: her voice clear, light wind, distant city sounds, no music, no subtitles.
-```
-
-</details>
-
-[单页 · Case page](./runware-dialogue-04.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/dialogue-and-sound)
-
-### 10. [只有拟音的特写 · Foley-Only Close-Up](./higgsfield-guide-02.md)
-
-`6s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
-
-每个声音绑定一个可见的接触动作并有独立时间段，“no speech, no music”让音轨只保留拟音。
-
-<sub>Guide says: Each sound is tied to a visible contact with its own time range, and “no speech, no music” keeps the track to foley alone.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（2,780 字符）</summary>
-
-```text
-SCENE CONTEXT: a 6-second foley-only macro shot at a dark bar counter: a bartender's hands crack a clear ice block, drop the ice into a crystal glass, pour whisky and stir. Every sound comes from a visible contact.
-LOOK: real close-up footage from a professional digital cinema camera, real textures, fine grain, slightly underexposed, not over-graded; no on-screen text, no labels, no logos.
-LOCATION MAP: a black marble bar counter with thin white veins; on it, left to right: a small block of crystal-clear ice on a folded white linen towel (x 20% to 40%), a heavy cut-crystal rocks glass (x 48% to 62%), a plain dark-glass bottle with no label, its top cut off by the frame (x 70% to 80%); dark wooden shelves far behind, fully out of focus.
-HANDS: only a bartender's hands: rolled-up white shirt cuffs, a thin silver ring on the right middle finger, short clean nails; a steel ice pick in the right hand.
-CAMERA AND LENS: locked tripod at counter height about 60 cm away, 29-degree macro-capable lens at T2.8, shallow depth of field; the frame holds only the hands, the ice, the glass and the bottle neck; no movement, no zoom, no cuts.
-ACTION TIMING:
-0.0s to 1.6s: the ice pick taps the ice block three times; on the third tap a clear chunk splits off with a clean crack and tiny ice chips skitter onto the towel.
-1.6s to 2.8s: the left hand drops the clear chunk into the crystal glass; it lands with a heavy clunk and spins once.
-2.8s to 4.3s: the right hand tilts the bottle and pours a thin stream of amber whisky over the ice; the ice crackles and pops as the liquid hits it.
-4.3s to 6.0s: a long silver bar spoon slides into the glass and stirs three slow circles; the ice turns and rattles softly against the crystal; one drop of condensation runs down the outside of the glass.
-PHYSICS: the ice is heavy and perfectly clear; chips land only on the towel; the whisky leaves only from the bottle mouth in one continuous stream into the glass and never splashes outside it; the liquid swirls with the spoon and settles.
-LIGHTING: one warm pendant lamp above and slightly behind on screen-left, never in frame: it backlights the ice so it glows and makes the whisky shine amber; a thin highlight line along the crystal edges; deep shadows everywhere else.
-AUDIO: foley only, close and crisp, perfectly synced to every contact, loudest first: the three sharp taps and the crack of the ice; the heavy clunk of the ice in the crystal glass; the glug of the pour and the fizzing crackle of the ice; the delicate rattle of ice and spoon against crystal; a soft tap of the bottle set down on marble. Under it, a very quiet room tone. No speech, no music.
-POSITIVE LOCKS: only hands in frame, never a face; the same glass, bottle and ice for the whole shot; no text, no labels.
-```
-
-</details>
-
-[单页 · Case page](./higgsfield-guide-02.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
-
-### 11. [只有环境音的场景 · Ambient-Only Scene](./higgsfield-guide-03.md)
+### 10. [只有环境音的场景 · Ambient-Only Scene](./ambient-only-scene.md)
 
 `10s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -373,9 +341,9 @@ POSITIVE LOCKS: no people; no text or letters anywhere; the pool stays turquoise
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-03.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./ambient-only-scene.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 12. [父亲接到噩耗的电话（15s，英语对白，35mm 胶片） · A father takes the phone call with bad news (15s, English dialogue, 35mm film)](./woshipm-father-phone-call-15s.md)
+### 11. [父亲接到噩耗的电话（15s，英语对白，35mm 胶片） · A father takes the phone call with bad news (15s, English dialogue, 35mm film)](./father-bad-news-call.md)
 
 `15s · 16:9 · 文生视频 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -409,7 +377,39 @@ POSITIVE LOCKS: no people; no text or letters anywhere; the pool stays turquoise
 
 </details>
 
-[单页 · Case page](./woshipm-father-phone-call-15s.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./father-bad-news-call.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+
+### 12. [只有拟音的特写 · Foley-Only Close-Up](./foley-only-close-up.md)
+
+`6s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
+
+每个声音绑定一个可见的接触动作并有独立时间段，“no speech, no music”让音轨只保留拟音。
+
+<sub>Guide says: Each sound is tied to a visible contact with its own time range, and “no speech, no music” keeps the track to foley alone.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,780 字符）</summary>
+
+```text
+SCENE CONTEXT: a 6-second foley-only macro shot at a dark bar counter: a bartender's hands crack a clear ice block, drop the ice into a crystal glass, pour whisky and stir. Every sound comes from a visible contact.
+LOOK: real close-up footage from a professional digital cinema camera, real textures, fine grain, slightly underexposed, not over-graded; no on-screen text, no labels, no logos.
+LOCATION MAP: a black marble bar counter with thin white veins; on it, left to right: a small block of crystal-clear ice on a folded white linen towel (x 20% to 40%), a heavy cut-crystal rocks glass (x 48% to 62%), a plain dark-glass bottle with no label, its top cut off by the frame (x 70% to 80%); dark wooden shelves far behind, fully out of focus.
+HANDS: only a bartender's hands: rolled-up white shirt cuffs, a thin silver ring on the right middle finger, short clean nails; a steel ice pick in the right hand.
+CAMERA AND LENS: locked tripod at counter height about 60 cm away, 29-degree macro-capable lens at T2.8, shallow depth of field; the frame holds only the hands, the ice, the glass and the bottle neck; no movement, no zoom, no cuts.
+ACTION TIMING:
+0.0s to 1.6s: the ice pick taps the ice block three times; on the third tap a clear chunk splits off with a clean crack and tiny ice chips skitter onto the towel.
+1.6s to 2.8s: the left hand drops the clear chunk into the crystal glass; it lands with a heavy clunk and spins once.
+2.8s to 4.3s: the right hand tilts the bottle and pours a thin stream of amber whisky over the ice; the ice crackles and pops as the liquid hits it.
+4.3s to 6.0s: a long silver bar spoon slides into the glass and stirs three slow circles; the ice turns and rattles softly against the crystal; one drop of condensation runs down the outside of the glass.
+PHYSICS: the ice is heavy and perfectly clear; chips land only on the towel; the whisky leaves only from the bottle mouth in one continuous stream into the glass and never splashes outside it; the liquid swirls with the spoon and settles.
+LIGHTING: one warm pendant lamp above and slightly behind on screen-left, never in frame: it backlights the ice so it glows and makes the whisky shine amber; a thin highlight line along the crystal edges; deep shadows everywhere else.
+AUDIO: foley only, close and crisp, perfectly synced to every contact, loudest first: the three sharp taps and the crack of the ice; the heavy clunk of the ice in the crystal glass; the glug of the pour and the fizzing crackle of the ice; the delicate rattle of ice and spoon against crystal; a soft tap of the bottle set down on marble. Under it, a very quiet room tone. No speech, no music.
+POSITIVE LOCKS: only hands in frame, never a face; the same glass, bottle and ice for the whole shot; no text, no labels.
+```
+
+</details>
+
+[单页 · Case page](./foley-only-close-up.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
 ## 起始模板 · Starter templates
 

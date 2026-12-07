@@ -107,7 +107,9 @@
   ],
   "cases": [
     {
-      "id": "x-2125373412910747712",
+      "id": "fpv-dinosaur-flight",
+      "source_platform": "x",
+      "source_post_id": "2125373412910747712",
       "title": "An FPV flight through the age of dinosaurs",
       "title_zh": "恐龙时代的 FPV 穿越",
       "title_en": "An FPV flight through the age of dinosaurs",
@@ -134,8 +136,8 @@
       "highlight": "One continuous FPV shot with a hard 'no cuts' rule, exactly one slow-motion beat allowed, and an explicit non-ending (no escape, no black). A separate camera-capture paragraph pins lens, shutter and grain. Two reference images are cited by number.",
       "highlight_zh": "一条连续 FPV 镜头，硬性规定“不许剪切”，只允许一次慢动作，并明确写出不收尾（不逃脱、不黑场）。单独一段写拍摄参数（镜头、快门、颗粒），两张参考图按编号引用。",
       "preview": {
-        "animated": "previews/x-2125373412910747712.webp",
-        "poster": "previews/x-2125373412910747712.jpg",
+        "animated": "previews/fpv-dinosaur-flight.webp",
+        "poster": "previews/fpv-dinosaur-flight.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/abulu8/status/2125373412910747712"
@@ -143,7 +145,9 @@
       "featured": 4
     },
     {
-      "id": "x-2125537498659225849",
+      "id": "cheetah-savannah-chase",
+      "source_platform": "x",
+      "source_post_id": "2125537498659225849",
       "title": "A cheetah chase across the savannah",
       "title_zh": "草原上的猎豹追逐",
       "title_en": "A cheetah chase across the savannah",
@@ -170,8 +174,8 @@
       "highlight": "Same family as the dinosaur FPV prompt: a hard 'ground lock' constraint first (what the subject must keep doing), then the capture paragraph, then a global style lock.",
       "highlight_zh": "与恐龙 FPV 同一套写法：先写硬约束“贴地锁定”（主体必须一直在做什么），再写拍摄参数段，最后是全局风格锁定。",
       "preview": {
-        "animated": "previews/x-2125537498659225849.webp",
-        "poster": "previews/x-2125537498659225849.jpg",
+        "animated": "previews/cheetah-savannah-chase.webp",
+        "poster": "previews/cheetah-savannah-chase.jpg",
         "width": 640,
         "height": 274,
         "clip_from": "https://x.com/abulu8/status/2125537498659225849"
@@ -179,7 +183,9 @@
       "featured": null
     },
     {
-      "id": "x-2125719013473014266",
+      "id": "mountain-scree-chase",
+      "source_platform": "x",
+      "source_post_id": "2125719013473014266",
       "title": "A mountain chase down a scree chute",
       "title_zh": "碎石坡上的山地追逐",
       "title_en": "A mountain chase down a scree chute",
@@ -206,8 +212,8 @@
       "highlight": "Uses a 'DOWNHILL LOCK' paragraph to forbid the most likely physics mistake (things rising instead of falling), plus a single allowed half-second slow-motion beat.",
       "highlight_zh": "用一段“DOWNHILL LOCK”禁止最容易出错的物理现象（东西往上飘而不是往下落），并只允许一个半秒的慢动作。",
       "preview": {
-        "animated": "previews/x-2125719013473014266.webp",
-        "poster": "previews/x-2125719013473014266.jpg",
+        "animated": "previews/mountain-scree-chase.webp",
+        "poster": "previews/mountain-scree-chase.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/abulu8/status/2125719013473014266"
@@ -215,7 +221,9 @@
       "featured": null
     },
     {
-      "id": "x-2126045556946731324",
+      "id": "racing-final-milliseconds",
+      "source_platform": "x",
+      "source_post_id": "2126045556946731324",
       "title": "A racing final decided in milliseconds",
       "title_zh": "毫秒定胜负的赛车决赛",
       "title_en": "A racing final decided in milliseconds",
@@ -242,8 +250,8 @@
       "highlight": "Header block (GENRE / DURATION / STYLE), then five time-stamped shots and two quoted lines; 'natural real-time motion, no slow motion' is stated up front.",
       "highlight_zh": "先写头部信息块（类型 / 时长 / 风格），再写五个带时间戳的镜头和两句台词；开头就声明“真实速度，不要慢动作”。",
       "preview": {
-        "animated": "previews/x-2126045556946731324.webp",
-        "poster": "previews/x-2126045556946731324.jpg",
+        "animated": "previews/racing-final-milliseconds.webp",
+        "poster": "previews/racing-final-milliseconds.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Hope_Ai01/status/2126045556946731324"
@@ -251,7 +259,9 @@
       "featured": null
     },
     {
-      "id": "x-2125654313825628182",
+      "id": "miniature-explorer-live-city",
+      "source_platform": "x",
+      "source_post_id": "2125654313825628182",
       "title": "A miniature explorer in a live-action city",
       "title_zh": "实拍城市里的迷你探险家",
       "title_en": "A miniature explorer in a live-action city",
@@ -278,8 +288,8 @@
       "highlight": "Mixed medium: a hand-drawn character moving through a photoreal city, written as a numbered scene sequence with an audio section.",
       "highlight_zh": "混合媒介：手绘角色穿行在写实城市中，按编号场景顺序写，并带一段音频说明。",
       "preview": {
-        "animated": "previews/x-2125654313825628182.webp",
-        "poster": "previews/x-2125654313825628182.jpg",
+        "animated": "previews/miniature-explorer-live-city.webp",
+        "poster": "previews/miniature-explorer-live-city.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/john_my07/status/2125654313825628182"
@@ -287,7 +297,9 @@
       "featured": null
     },
     {
-      "id": "x-2125522773258952776",
+      "id": "dads-little-sous-chef",
+      "source_platform": "x",
+      "source_post_id": "2125522773258952776",
       "title": "Dad's little sous-chef",
       "title_zh": "爸爸的小帮厨",
       "title_en": "Dad's little sous-chef",
@@ -314,8 +326,8 @@
       "highlight": "3D family comedy with three quoted lines. Note the prompt says 'vertical 16:9', which is self-contradictory; pick one aspect ratio in the generator.",
       "highlight_zh": "3D 家庭喜剧，三句引号台词。注意原提示词写了“vertical 16:9”，自相矛盾，生成时请只选一个画幅。",
       "preview": {
-        "animated": "previews/x-2125522773258952776.webp",
-        "poster": "previews/x-2125522773258952776.jpg",
+        "animated": "previews/dads-little-sous-chef.webp",
+        "poster": "previews/dads-little-sous-chef.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AIwithkhan/status/2125522773258952776"
@@ -323,7 +335,9 @@
       "featured": null
     },
     {
-      "id": "x-2125940546598293935",
+      "id": "hand-drawn-miniature-adventurer",
+      "source_platform": "x",
+      "source_post_id": "2125940546598293935",
       "title": "A hand-drawn miniature adventurer",
       "title_zh": "手绘迷你冒险家",
       "title_en": "A hand-drawn miniature adventurer",
@@ -350,8 +364,8 @@
       "highlight": "Opens with a long style paragraph (hand-drawn, parallax, feature-film polish) before any story; includes an audio section and two spoken lines.",
       "highlight_zh": "先用一大段风格描述（手绘、视差、院线级质感），再讲故事；包含音频段和两句台词。",
       "preview": {
-        "animated": "previews/x-2125940546598293935.webp",
-        "poster": "previews/x-2125940546598293935.jpg",
+        "animated": "previews/hand-drawn-miniature-adventurer.webp",
+        "poster": "previews/hand-drawn-miniature-adventurer.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/john_my07/status/2125940546598293935"
@@ -359,7 +373,9 @@
       "featured": 5
     },
     {
-      "id": "x-2125791629982437711",
+      "id": "blind-swordsman-folktale",
+      "source_platform": "x",
+      "source_post_id": "2125791629982437711",
       "title": "A blind swordsman in a dark folktale",
       "title_zh": "暗黑民间故事里的盲剑客",
       "title_en": "A blind swordsman in a dark folktale",
@@ -386,8 +402,8 @@
       "highlight": "Very short (about 520 characters) yet complete: medium, palette, characters, and a twist. Good proof that a short prompt can work when every clause carries information.",
       "highlight_zh": "很短（约 520 字符）但完整：媒介、色板、角色和反转都有。证明只要每个分句都有信息量，短提示词也能成立。",
       "preview": {
-        "animated": "previews/x-2125791629982437711.webp",
-        "poster": "previews/x-2125791629982437711.jpg",
+        "animated": "previews/blind-swordsman-folktale.webp",
+        "poster": "previews/blind-swordsman-folktale.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/oggii_0/status/2125791629982437711"
@@ -395,7 +411,9 @@
       "featured": 3
     },
     {
-      "id": "woshipm-wool-felt-coast-30s",
+      "id": "needle-felt-seaside-sketcher",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-wool-felt-coast-30s",
       "title": "针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s）",
       "title_zh": "针刺羊毛毡定格：海边写生青年与摔倒的老太太（30s）",
       "title_en": "Needle-felt stop-motion: a seaside sketcher and a fallen old lady (30s)",
@@ -425,7 +443,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-garden-dream-watercolor-15s",
+      "id": "peony-pavilion-watercolor-dream",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-garden-dream-watercolor-15s",
       "title": "游园惊梦：手绘水彩动画（15s）",
       "title_zh": "游园惊梦：手绘水彩动画（15s）",
       "title_en": "The Peony Pavilion dream: hand-drawn watercolor animation (15s)",
@@ -455,7 +475,9 @@
       "featured": null
     },
     {
-      "id": "x-2125658296052813844",
+      "id": "five-art-styles-one-take",
+      "source_platform": "x",
+      "source_post_id": "2125658296052813844",
       "title": "Five art styles in one continuous take",
       "title_zh": "一镜到底的五种画风",
       "title_en": "Five art styles in one continuous take",
@@ -482,8 +504,8 @@
       "highlight": "Five art styles in one clip with a fixed subject (a kite) as the continuity anchor; timestamps mark each style change.",
       "highlight_zh": "一条片子里切五种画风，用固定主体（一只风筝）做连续性锚点，时间戳标出每次画风切换。",
       "preview": {
-        "animated": "previews/x-2125658296052813844.webp",
-        "poster": "previews/x-2125658296052813844.jpg",
+        "animated": "previews/five-art-styles-one-take.webp",
+        "poster": "previews/five-art-styles-one-take.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Dheepanratnam/status/2125658296052813844"
@@ -491,7 +513,9 @@
       "featured": null
     },
     {
-      "id": "x-2125795267643589086",
+      "id": "knight-faces-cerberus",
+      "source_platform": "x",
+      "source_post_id": "2125795267643589086",
       "title": "A knight faces Cerberus on the stone steps",
       "title_zh": "石阶上骑士对决地狱三头犬",
       "title_en": "A knight faces Cerberus on the stone steps",
@@ -518,8 +542,8 @@
       "highlight": "Header states settings (16:9 / 1080p / 15 s / audio on / prompt enhance off). @Image1-3 each get a job; @Image3 is a 3x3 grid of depth maps in time order used to control camera framing.",
       "highlight_zh": "开头写明设置（16:9 / 1080p / 15 秒 / 开音频 / 关提示词增强）。@Image1-3 各有分工，其中 @Image3 是按时间顺序排列的 3x3 深度图网格，用来控制镜头构图。",
       "preview": {
-        "animated": "previews/x-2125795267643589086.webp",
-        "poster": "previews/x-2125795267643589086.jpg",
+        "animated": "previews/knight-faces-cerberus.webp",
+        "poster": "previews/knight-faces-cerberus.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AwajiAqua/status/2125795267643589086"
@@ -527,7 +551,9 @@
       "featured": 8
     },
     {
-      "id": "x-2125650981350428965",
+      "id": "door-in-the-sky",
+      "source_platform": "x",
+      "source_post_id": "2125650981350428965",
       "title": "The door in the sky",
       "title_zh": "天上的门",
       "title_en": "The door in the sky",
@@ -554,8 +580,8 @@
       "highlight": "Short (about 1,100 characters), titled 15-second fantasy with four timestamps, one quoted line and an explicit orchestral score.",
       "highlight_zh": "较短（约 1,100 字符）的 15 秒奇幻短片，四个时间戳、一句台词，并明确写出管弦配乐。",
       "preview": {
-        "animated": "previews/x-2125650981350428965.webp",
-        "poster": "previews/x-2125650981350428965.jpg",
+        "animated": "previews/door-in-the-sky.webp",
+        "poster": "previews/door-in-the-sky.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Naiknelofar788/status/2125650981350428965"
@@ -563,7 +589,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-fall-through-six-materials-15s",
+      "id": "six-materials-falling-take",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-fall-through-six-materials-15s",
       "title": "一镜到底坠穿六种材质（15s 垂直俯拍）",
       "title_zh": "一镜到底坠穿六种材质（15s 垂直俯拍）",
       "title_en": "One take falling through six materials (15s, top-down vertical)",
@@ -593,7 +621,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-10",
+      "id": "thirty-second-single-take",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-10",
       "title": "30-Second Single Take",
       "title_zh": "30 秒一镜到底",
       "title_en": "30-Second Single Take",
@@ -617,7 +647,9 @@
       "featured": null
     },
     {
-      "id": "x-2125909905882415605",
+      "id": "three-brothers-drunken-master",
+      "source_platform": "x",
+      "source_post_id": "2125909905882415605",
       "title": "Three brothers meet a drunken master",
       "title_zh": "三兄弟遇上醉拳师父",
       "title_en": "Three brothers meet a drunken master",
@@ -644,8 +676,8 @@
       "highlight": "Chinese prompt: a global look block comes first (1970s Hong Kong wuxia stock, practical effects only, no energy VFX), then ten timestamped beats.",
       "highlight_zh": "中文提示词：先写全局质感块（70 年代香港武侠胶片、只用实拍特效、不要能量特效），再写十个带时间戳的节拍。",
       "preview": {
-        "animated": "previews/x-2125909905882415605.webp",
-        "poster": "previews/x-2125909905882415605.jpg",
+        "animated": "previews/three-brothers-drunken-master.webp",
+        "poster": "previews/three-brothers-drunken-master.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/abulu8/status/2125909905882415605"
@@ -653,7 +685,9 @@
       "featured": null
     },
     {
-      "id": "x-2125945816229859418",
+      "id": "day-in-london",
+      "source_platform": "x",
+      "source_post_id": "2125945816229859418",
       "title": "A day in London",
       "title_zh": "伦敦的一天",
       "title_en": "A day in London",
@@ -680,8 +714,8 @@
       "highlight": "About 960 characters for a 30-second British comedy: one rule (a chain of accidents follows the woman through London), seamless continuity inside each location, hard cuts between locations, and an explicit 'No dialogue, narration, subtitles or background music'.",
       "highlight_zh": "约 960 字符的 30 秒英式喜剧：一条规则（一连串意外跟着女主穿过伦敦），每个地点内部无缝衔接。",
       "preview": {
-        "animated": "previews/x-2125945816229859418.webp",
-        "poster": "previews/x-2125945816229859418.jpg",
+        "animated": "previews/day-in-london.webp",
+        "poster": "previews/day-in-london.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AIwithkhan/status/2125945816229859418"
@@ -689,7 +723,9 @@
       "featured": null
     },
     {
-      "id": "x-2126304231179309362",
+      "id": "cat-on-lisbon-tram",
+      "source_platform": "x",
+      "source_post_id": "2126304231179309362",
       "title": "A cat on a vintage Lisbon tram",
       "title_zh": "里斯本老电车上的猫",
       "title_en": "A cat on a vintage Lisbon tram",
@@ -716,8 +752,8 @@
       "highlight": "Korean-language dialogue with a face reference (Image 1): six quoted Korean lines, hard cuts back to 'the exact same locked framing', and an audio paragraph stating that the lines are live, frontal, lips visible, no voiceover.",
       "highlight_zh": "韩语对白 + 人脸参考图（Image 1）：六句韩语台词，硬切回“完全相同的锁定构图”，再加一段音频说明。",
       "preview": {
-        "animated": "previews/x-2126304231179309362.webp",
-        "poster": "previews/x-2126304231179309362.jpg",
+        "animated": "previews/cat-on-lisbon-tram.webp",
+        "poster": "previews/cat-on-lisbon-tram.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/doctorwasif/status/2126304231179309362"
@@ -725,7 +761,9 @@
       "featured": null
     },
     {
-      "id": "x-2125863211102802157",
+      "id": "bedroom-to-taxi-rush",
+      "source_platform": "x",
+      "source_post_id": "2125863211102802157",
       "title": "In a hurry from bedroom to taxi",
       "title_zh": "从卧室一路赶到出租车",
       "title_en": "In a hurry from bedroom to taxi",
@@ -752,8 +790,8 @@
       "highlight": "Route-chain prompt: an ENVIRONMENT list of 16 locations and a MOOD ARC, so the model gets the whole journey as a progression.",
       "highlight_zh": "路线链写法：ENVIRONMENT 列出 16 个地点，再加一条 MOOD ARC，让模型把整段路程理解为递进。",
       "preview": {
-        "animated": "previews/x-2125863211102802157.webp",
-        "poster": "previews/x-2125863211102802157.jpg",
+        "animated": "previews/bedroom-to-taxi-rush.webp",
+        "poster": "previews/bedroom-to-taxi-rush.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AIwithSynthia/status/2125863211102802157"
@@ -761,7 +799,9 @@
       "featured": null
     },
     {
-      "id": "x-2125873134322733507",
+      "id": "body-camera-routine-stop",
+      "source_platform": "x",
+      "source_post_id": "2125873134322733507",
       "title": "A routine stop through a body camera",
       "title_zh": "执法记录仪视角的例行盘查",
       "title_en": "A routine stop through a body camera",
@@ -788,8 +828,8 @@
       "highlight": "Bodycam format specified first (camera type, aspect, length), then time ranges, then an Audio line. Under 900 characters.",
       "highlight_zh": "先定执法记录仪格式（机型、画幅、时长），再写时间段，最后一行 Audio。不到 900 字符。",
       "preview": {
-        "animated": "previews/x-2125873134322733507.webp",
-        "poster": "previews/x-2125873134322733507.jpg",
+        "animated": "previews/body-camera-routine-stop.webp",
+        "poster": "previews/body-camera-routine-stop.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/weiinberg/status/2125873134322733507"
@@ -797,7 +837,9 @@
       "featured": null
     },
     {
-      "id": "sandai-guide-convenience-store",
+      "id": "convenience-store-comedy",
+      "source_platform": "sand.ai",
+      "source_post_id": "sandai-guide-convenience-store",
       "title": "Convenience-store comedy (official guide, 15s)",
       "title_zh": "便利店喜剧（官方指南，15 秒）",
       "title_en": "Convenience-store comedy (official guide, 15s)",
@@ -821,7 +863,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-xianxia-monkey-skit-15s",
+      "id": "xianxia-stream-comedy",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-xianxia-monkey-skit-15s",
       "title": "修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考）",
       "title_zh": "修仙轻喜剧：溪边师兄师妹（15s，参考图 + 风格参考）",
       "title_en": "Xianxia light comedy by the stream (15s, reference + style images)",
@@ -851,7 +895,9 @@
       "featured": null
     },
     {
-      "id": "x-2125849409078645150",
+      "id": "last-train-home",
+      "source_platform": "x",
+      "source_post_id": "2125849409078645150",
       "title": "The last train home",
       "title_zh": "末班车",
       "title_en": "The last train home",
@@ -878,8 +924,8 @@
       "highlight": "Titled 30-second horror: an identity-lock sentence ('Preserve her exact face, hairstyle, body proportions and clothing') followed by 4-second timecoded beats, with sound cues inside each beat.",
       "highlight_zh": "30 秒恐怖短片：一句身份锁定（“保持她的脸、发型、身材比例和服装完全一致”），再按每 4 秒一个时间码写节拍。",
       "preview": {
-        "animated": "previews/x-2125849409078645150.webp",
-        "poster": "previews/x-2125849409078645150.jpg",
+        "animated": "previews/last-train-home.webp",
+        "poster": "previews/last-train-home.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/oggii_0/status/2125849409078645150"
@@ -887,7 +933,9 @@
       "featured": 2
     },
     {
-      "id": "x-2125761364677529817",
+      "id": "vintage-hong-kong-wuxia",
+      "source_platform": "x",
+      "source_post_id": "2125761364677529817",
       "title": "A vintage Hong Kong wuxia scene",
       "title_zh": "复古港风武侠片段",
       "title_en": "A vintage Hong Kong wuxia scene",
@@ -914,8 +962,8 @@
       "highlight": "Chinese prompt: global look block, two named character blocks with strict height proportions, 12 timestamped beats, and a long closing list of exclusions (the most negative-heavy example in this set).",
       "highlight_zh": "中文提示词：全局质感块、两个角色块（严格规定身高比例）、12 个时间戳节拍，最后是一长串排除项。",
       "preview": {
-        "animated": "previews/x-2125761364677529817.webp",
-        "poster": "previews/x-2125761364677529817.jpg",
+        "animated": "previews/vintage-hong-kong-wuxia.webp",
+        "poster": "previews/vintage-hong-kong-wuxia.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/abulu8/status/2125761364677529817"
@@ -923,7 +971,9 @@
       "featured": null
     },
     {
-      "id": "x-2125795305920880995",
+      "id": "american-railway-station-night",
+      "source_platform": "x",
+      "source_post_id": "2125795305920880995",
       "title": "After dark at an American railway station",
       "title_zh": "入夜后的美国火车站",
       "title_en": "After dark at an American railway station",
@@ -950,8 +1000,8 @@
       "highlight": "Atmospheric single-location suspense with a dedicated audio section.",
       "highlight_zh": "单场景氛围悬疑，带独立的音频段。",
       "preview": {
-        "animated": "previews/x-2125795305920880995.webp",
-        "poster": "previews/x-2125795305920880995.jpg",
+        "animated": "previews/american-railway-station-night.webp",
+        "poster": "previews/american-railway-station-night.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/john_my07/status/2125795305920880995"
@@ -959,7 +1009,9 @@
       "featured": null
     },
     {
-      "id": "x-2125640284830835088",
+      "id": "mansion-hall-reunion",
+      "source_platform": "x",
+      "source_post_id": "2125640284830835088",
       "title": "A reunion in the mansion hall",
       "title_zh": "大宅大厅里的重逢",
       "title_en": "A reunion in the mansion hall",
@@ -986,8 +1038,8 @@
       "highlight": "Eight numbered shots with hard cuts; 'No background music or score, only natural diegetic sound' is stated before the first shot.",
       "highlight_zh": "八个编号镜头硬切；第一个镜头之前就写明“不要背景音乐，只保留画内自然声”。",
       "preview": {
-        "animated": "previews/x-2125640284830835088.webp",
-        "poster": "previews/x-2125640284830835088.jpg",
+        "animated": "previews/mansion-hall-reunion.webp",
+        "poster": "previews/mansion-hall-reunion.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AIwithkhan/status/2125640284830835088"
@@ -995,7 +1047,9 @@
       "featured": null
     },
     {
-      "id": "x-2126002009656766654",
+      "id": "daughters-last-goodbye",
+      "source_platform": "x",
+      "source_post_id": "2126002009656766654",
       "title": "A daughter's last goodbye",
       "title_zh": "女儿最后的告别",
       "title_en": "A daughter's last goodbye",
@@ -1022,8 +1076,8 @@
       "highlight": "30-second emotional drama built on silence plus four short quoted lines.",
       "highlight_zh": "30 秒情感剧，靠沉默加四句短台词撑起来。",
       "preview": {
-        "animated": "previews/x-2126002009656766654.webp",
-        "poster": "previews/x-2126002009656766654.jpg",
+        "animated": "previews/daughters-last-goodbye.webp",
+        "poster": "previews/daughters-last-goodbye.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/AIwithSynthia/status/2126002009656766654"
@@ -1031,7 +1085,9 @@
       "featured": null
     },
     {
-      "id": "x-2125920173903184107",
+      "id": "thirteenth-floor-chooses-you",
+      "source_platform": "x",
+      "source_post_id": "2125920173903184107",
       "title": "The thirteenth floor chooses you",
       "title_zh": "十三楼选中了你",
       "title_en": "The thirteenth floor chooses you",
@@ -1058,8 +1114,8 @@
       "highlight": "Header block (GENRE / DURATION / STYLE), five timed shots and six quoted lines; same template family as the racing prompt.",
       "highlight_zh": "头部信息块（类型 / 时长 / 风格）+ 五个定时镜头 + 六句台词；和赛车那条是同一套模板。",
       "preview": {
-        "animated": "previews/x-2125920173903184107.webp",
-        "poster": "previews/x-2125920173903184107.jpg",
+        "animated": "previews/thirteenth-floor-chooses-you.webp",
+        "poster": "previews/thirteenth-floor-chooses-you.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Hope_Ai01/status/2125920173903184107"
@@ -1067,7 +1123,9 @@
       "featured": null
     },
     {
-      "id": "x-2125853960187888050",
+      "id": "master-chef-food-commercial",
+      "source_platform": "x",
+      "source_post_id": "2125853960187888050",
       "title": "A master chef's food commercial",
       "title_zh": "大厨的美食广告",
       "title_en": "A master chef's food commercial",
@@ -1094,8 +1152,8 @@
       "highlight": "Short (about 970 characters) food commercial in a 'SHOT 01 | 0-3 s' format with a BGM line.",
       "highlight_zh": "较短（约 970 字符）的美食广告，用“SHOT 01 | 0-3 s”格式，并有一行 BGM。",
       "preview": {
-        "animated": "previews/x-2125853960187888050.webp",
-        "poster": "previews/x-2125853960187888050.jpg",
+        "animated": "previews/master-chef-food-commercial.webp",
+        "poster": "previews/master-chef-food-commercial.jpg",
         "width": 640,
         "height": 362,
         "clip_from": "https://x.com/ChillaiKalan__/status/2125853960187888050"
@@ -1103,7 +1161,9 @@
       "featured": null
     },
     {
-      "id": "x-2127994234057765198",
+      "id": "himalayan-motorcycle-journey",
+      "source_platform": "x",
+      "source_post_id": "2127994234057765198",
       "title": "Motorcycle journey through the Himalayan mountains",
       "title_zh": "喜马拉雅山间的摩托之旅",
       "title_en": "Motorcycle journey through the Himalayan mountains",
@@ -1130,8 +1190,8 @@
       "highlight": "30-second travel film in six time-coded scenes; opens with story rules ('a real story, natural human behavior... avoid generic travel footage'), then a character-and-motorcycle block.",
       "highlight_zh": "30 秒旅行片，六个时间码场景；开头先写故事规则（“真实故事、自然的人物行为……避免泛泛的旅行素材”），再写人物和摩托车块。",
       "preview": {
-        "animated": "previews/x-2127994234057765198.webp",
-        "poster": "previews/x-2127994234057765198.jpg",
+        "animated": "previews/himalayan-motorcycle-journey.webp",
+        "poster": "previews/himalayan-motorcycle-journey.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/saniaspeaks_/status/2127994234057765198"
@@ -1139,7 +1199,9 @@
       "featured": null
     },
     {
-      "id": "x-2125557298135245012",
+      "id": "one-hit-fashion-lookbook",
+      "source_platform": "x",
+      "source_post_id": "2125557298135245012",
       "title": "One Hit fashion lookbook",
       "title_zh": "One Hit 时装 lookbook",
       "title_en": "One Hit fashion lookbook",
@@ -1166,8 +1228,8 @@
       "highlight": "Non-narrative 15-second beat-synced fashion lookbook: structure line first (locked camera, typography reveal, rapid look switches, hero ending), then 11 time ranges down to 1.5 s, and a closing exclusion list.",
       "highlight_zh": "非叙事的 15 秒卡点时装 lookbook：先写结构（固定机位、字体揭示、快速换装、高光收尾），再写 11 个最短 1.5 秒的时间段，最后是排除清单。",
       "preview": {
-        "animated": "previews/x-2125557298135245012.webp",
-        "poster": "previews/x-2125557298135245012.jpg",
+        "animated": "previews/one-hit-fashion-lookbook.webp",
+        "poster": "previews/one-hit-fashion-lookbook.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/joshesye/status/2125557298135245012"
@@ -1175,7 +1237,9 @@
       "featured": null
     },
     {
-      "id": "x-2125844812167569730",
+      "id": "winter-day-camera-roll",
+      "source_platform": "x",
+      "source_post_id": "2125844812167569730",
       "title": "A winter day from a camera roll",
       "title_zh": "相册里的一个冬日",
       "title_en": "A winter day from a camera roll",
@@ -1202,8 +1266,8 @@
       "highlight": "Home-video style: 'Start immediately with...' opens the clip in motion; two quoted lines, one addressed to the person holding the camera; footsteps and street sound are written into the action.",
       "highlight_zh": "家庭录像风格：用“Start immediately with...”让片子一开始就在动；两句台词，其中一句是对拿相机的人说的；脚步声和街道声直接写进动作里。",
       "preview": {
-        "animated": "previews/x-2125844812167569730.webp",
-        "poster": "previews/x-2125844812167569730.jpg",
+        "animated": "previews/winter-day-camera-roll.webp",
+        "poster": "previews/winter-day-camera-roll.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Ciri_ai/status/2125844812167569730"
@@ -1211,7 +1275,9 @@
       "featured": 1
     },
     {
-      "id": "x-2125795679201304780",
+      "id": "parisian-coffee-city-bows",
+      "source_platform": "x",
+      "source_post_id": "2125795679201304780",
       "title": "The city bows down for a Parisian coffee",
       "title_zh": "整座城市为一杯巴黎咖啡弯腰",
       "title_en": "The city bows down for a Parisian coffee",
@@ -1238,8 +1304,8 @@
       "highlight": "Clip 2 of a series: continuity is held by a character-sheet reference image and by stating that the clip follows clip 1.",
       "highlight_zh": "系列第 2 条：靠一张角色设定参考图和“本条接第 1 条”的说明保持连续性。",
       "preview": {
-        "animated": "previews/x-2125795679201304780.webp",
-        "poster": "previews/x-2125795679201304780.jpg",
+        "animated": "previews/parisian-coffee-city-bows.webp",
+        "poster": "previews/parisian-coffee-city-bows.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/Ciri_ai/status/2125795679201304780"
@@ -1247,7 +1313,9 @@
       "featured": null
     },
     {
-      "id": "x-2128372104793919518",
+      "id": "multivitamin-unboxing-ugc-ad",
+      "source_platform": "x",
+      "source_post_id": "2128372104793919518",
       "title": "UGC ad of a man unboxing multivitamins",
       "title_zh": "男子开箱复合维生素的 UGC 广告",
       "title_en": "UGC ad of a man unboxing multivitamins",
@@ -1274,8 +1342,8 @@
       "highlight": "UGC unboxing ad: smartphone-footage look, rapid jump cuts, six time ranges and eight quoted lines.",
       "highlight_zh": "UGC 开箱广告：手机拍摄质感、快速跳剪、六个时间段和八句台词。",
       "preview": {
-        "animated": "previews/x-2128372104793919518.webp",
-        "poster": "previews/x-2128372104793919518.jpg",
+        "animated": "previews/multivitamin-unboxing-ugc-ad.webp",
+        "poster": "previews/multivitamin-unboxing-ugc-ad.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://x.com/abs_crea8or/status/2128372104793919518"
@@ -1283,7 +1351,9 @@
       "featured": null
     },
     {
-      "id": "x-2126727124916584781",
+      "id": "desert-car-commercial",
+      "source_platform": "x",
+      "source_post_id": "2126727124916584781",
       "title": "A live-action car commercial in the desert",
       "title_zh": "沙漠中的实拍汽车广告",
       "title_en": "A live-action car commercial in the desert",
@@ -1310,8 +1380,8 @@
       "highlight": "Only about 740 characters: format, film stock, edit rhythm ('hard cuts every 1-2 seconds') and four quick cuts.",
       "highlight_zh": "只有约 740 字符：格式、胶片、剪辑节奏（“每 1-2 秒硬切”）和四个快切镜头。",
       "preview": {
-        "animated": "previews/x-2126727124916584781.webp",
-        "poster": "previews/x-2126727124916584781.jpg",
+        "animated": "previews/desert-car-commercial.webp",
+        "poster": "previews/desert-car-commercial.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/shikoba_86/status/2126727124916584781"
@@ -1319,7 +1389,9 @@
       "featured": null
     },
     {
-      "id": "runware-long-14",
+      "id": "five-shot-ad-one-request",
+      "source_platform": "runware",
+      "source_post_id": "runware-long-14",
       "title": "A 30-second, five-shot ad from one request",
       "title_zh": "一次请求生成 30 秒五镜头广告",
       "title_en": "A 30-second, five-shot ad from one request",
@@ -1340,8 +1412,8 @@
       "highlight": "Runware guide example: a 30-second, five-shot ad whose cuts are placed at stated seconds (5, 11, 17, 24) with the same rider described in every shot.",
       "highlight_zh": "Runware 指南示例：30 秒五镜头广告，剪切点写在第 5、11、17、24 秒，每个镜头都重复描述同一位骑手。",
       "preview": {
-        "animated": "previews/runware-long-14.webp",
-        "poster": "previews/runware-long-14.jpg",
+        "animated": "previews/five-shot-ad-one-request.webp",
+        "poster": "previews/five-shot-ad-one-request.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://runware.ai/docs/assets/hero.BJACdvWE.mp4"
@@ -1349,7 +1421,9 @@
       "featured": null
     },
     {
-      "id": "runware-prompting-18",
+      "id": "six-clause-prompt-structure",
+      "source_platform": "runware",
+      "source_post_id": "runware-prompting-18",
       "title": "Purpose, camera, action, subject, light and audio, a clause each",
       "title_zh": "目的、镜头、动作、主体、光线、音频各一句",
       "title_en": "Purpose, camera, action, subject, light and audio, a clause each",
@@ -1370,8 +1444,8 @@
       "highlight": "Runware prompting-guide example: purpose, camera, action, subject, light and audio each get roughly one clause (robot-vacuum demo, about 510 characters).",
       "highlight_zh": "Runware 提示词指南示例：目的、镜头、动作、主体、光线和音频大约各占一个分句（扫地机器人演示，约 510 字符）。",
       "preview": {
-        "animated": "previews/runware-prompting-18.webp",
-        "poster": "previews/runware-prompting-18.jpg",
+        "animated": "previews/six-clause-prompt-structure.webp",
+        "poster": "previews/six-clause-prompt-structure.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://runware.ai/docs/assets/output-anatomy.DR01jo5n.mp4"
@@ -1379,7 +1453,9 @@
       "featured": null
     },
     {
-      "id": "x-2125802832838512782",
+      "id": "christmas-after-party-mv",
+      "source_platform": "x",
+      "source_post_id": "2125802832838512782",
       "title": "Cinematic Christmas music video after a party",
       "title_zh": "派对之后的电影感圣诞 MV",
       "title_en": "Cinematic Christmas music video after a party",
@@ -1406,8 +1482,8 @@
       "highlight": "30-second music video using a supplied character reference; five time ranges; explicit 'no on-screen titles or subtitles'.",
       "highlight_zh": "30 秒 MV，使用角色参考图；五个时间段；明确写“不要屏幕标题或字幕”。",
       "preview": {
-        "animated": "previews/x-2125802832838512782.webp",
-        "poster": "previews/x-2125802832838512782.jpg",
+        "animated": "previews/christmas-after-party-mv.webp",
+        "poster": "previews/christmas-after-party-mv.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/harboriis/status/2125802832838512782"
@@ -1415,7 +1491,9 @@
       "featured": null
     },
     {
-      "id": "x-2125940739293216834",
+      "id": "along-the-bian",
+      "source_platform": "x",
+      "source_post_id": "2125940739293216834",
       "title": "Along the Bian",
       "title_zh": "汴水流",
       "title_en": "Along the Bian",
@@ -1442,8 +1520,8 @@
       "highlight": "Chinese prompt with a global tone block, a character sheet for two women, and eight timecoded segments each tagged with a camera type; asks for lip sync and no subtitles/watermark.",
       "highlight_zh": "中文提示词：全局基调块、两位女性的角色设定，以及八个时间码段落（每段标注机位类型）；要求对口型、不要字幕和水印。",
       "preview": {
-        "animated": "previews/x-2125940739293216834.webp",
-        "poster": "previews/x-2125940739293216834.jpg",
+        "animated": "previews/along-the-bian.webp",
+        "poster": "previews/along-the-bian.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/PixelAigc/status/2125940739293216834"
@@ -1451,7 +1529,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-01",
+      "id": "character-speaks-real-location",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-01",
       "title": "A Character Speaks a Line in a Real Location",
       "title_zh": "角色在真实场景里说一句台词",
       "title_en": "A Character Speaks a Line in a Real Location",
@@ -1472,8 +1552,8 @@
       "highlight": " Guide says: Each spoken line is quoted and given its own time range, so lip-sync has a clear start and end. Every sound is named and tied to a movement, with “no music” stated outright.",
       "highlight_zh": "每句台词加引号并给出独立时间段，口型有明确起止；每个声音都有名字并绑定到一个动作，且直接写明“no music”。",
       "preview": {
-        "animated": "previews/higgsfield-guide-01.webp",
-        "poster": "previews/higgsfield-guide-01.jpg",
+        "animated": "previews/character-speaks-real-location.webp",
+        "poster": "previews/character-speaks-real-location.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://cdn.sanity.io/files/s479xw3z/production/46e8bc39ba37d02da5cee8a205b9ccb7099218fd.mp4"
@@ -1481,7 +1561,9 @@
       "featured": 6
     },
     {
-      "id": "higgsfield-guide-02",
+      "id": "foley-only-close-up",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-02",
       "title": "Foley-Only Close-Up",
       "title_zh": "只有拟音的特写",
       "title_en": "Foley-Only Close-Up",
@@ -1505,7 +1587,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-03",
+      "id": "ambient-only-scene",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-03",
       "title": "Ambient-Only Scene",
       "title_zh": "只有环境音的场景",
       "title_en": "Ambient-Only Scene",
@@ -1529,7 +1613,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-09",
+      "id": "timed-scene-three-shots",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-09",
       "title": "Timed Scene With Three Shots",
       "title_zh": "三个镜头的定时场景",
       "title_en": "Timed Scene With Three Shots",
@@ -1550,8 +1636,8 @@
       "highlight": " Guide says: Exact cut times, dialogue placed inside each shot, and characters locked to one side of the frame keep the scene consistent across cuts.",
       "highlight_zh": "精确的剪切时间、台词放在各自镜头内、角色固定在画面一侧，保证多次剪切后场景一致。",
       "preview": {
-        "animated": "previews/higgsfield-guide-09.webp",
-        "poster": "previews/higgsfield-guide-09.jpg",
+        "animated": "previews/timed-scene-three-shots.webp",
+        "poster": "previews/timed-scene-three-shots.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://cdn.sanity.io/files/s479xw3z/production/8874c33c43d77c13dfeda6e49abe57886964a36e.mp4"
@@ -1559,7 +1645,9 @@
       "featured": null
     },
     {
-      "id": "runware-dialogue-00",
+      "id": "shop-owner-to-camera",
+      "source_platform": "runware",
+      "source_post_id": "runware-dialogue-00",
       "title": "A shop owner speaking to camera",
       "title_zh": "店主对着镜头说话",
       "title_en": "A shop owner speaking to camera",
@@ -1580,8 +1668,8 @@
       "highlight": "Runware guide: single speaker to camera; the voice is described ('warm, unhurried American voice') and the Audio line says 'no music, no subtitles'.",
       "highlight_zh": "Runware 指南：单人面对镜头；描述了声音（“温暖、不急不慢的美式嗓音”），Audio 行写明“no music, no subtitles”。",
       "preview": {
-        "animated": "previews/runware-dialogue-00.webp",
-        "poster": "previews/runware-dialogue-00.jpg",
+        "animated": "previews/shop-owner-to-camera.webp",
+        "poster": "previews/shop-owner-to-camera.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://runware.ai/docs/assets/hero.D9eK0e_R.mp4"
@@ -1589,7 +1677,9 @@
       "featured": null
     },
     {
-      "id": "runware-dialogue-01",
+      "id": "two-speakers-three-lines",
+      "source_platform": "runware",
+      "source_post_id": "runware-dialogue-01",
       "title": "Three lines from two speakers, each in its own time slot",
       "title_zh": "两个人三句台词，各占一个时间段",
       "title_en": "Three lines from two speakers, each in its own time slot",
@@ -1610,8 +1700,8 @@
       "highlight": "Runware guide: three lines from two speakers, each in its own 4-second slot, with 'only one person speaks at a time'.",
       "highlight_zh": "Runware 指南：两人三句台词，各占一个 4 秒时间段，并写明“同一时间只有一个人说话”。",
       "preview": {
-        "animated": "previews/runware-dialogue-01.webp",
-        "poster": "previews/runware-dialogue-01.jpg",
+        "animated": "previews/two-speakers-three-lines.webp",
+        "poster": "previews/two-speakers-three-lines.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://runware.ai/docs/assets/output-conversation.Bv9RkPfq.mp4"
@@ -1619,7 +1709,9 @@
       "featured": null
     },
     {
-      "id": "runware-dialogue-02",
+      "id": "zipper-sync-effects-only",
+      "source_platform": "runware",
+      "source_post_id": "runware-dialogue-02",
       "title": "Effects only, synced to the zipper and her steps",
       "title_zh": "只有音效，同步拉链和脚步",
       "title_en": "Effects only, synced to the zipper and her steps",
@@ -1640,8 +1732,8 @@
       "highlight": "Runware guide: effects-only audio synced to a zipper and footsteps, no speech.",
       "highlight_zh": "Runware 指南：只有音效，与拉链声和脚步同步，没有人声。",
       "preview": {
-        "animated": "previews/runware-dialogue-02.webp",
-        "poster": "previews/runware-dialogue-02.jpg",
+        "animated": "previews/zipper-sync-effects-only.webp",
+        "poster": "previews/zipper-sync-effects-only.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://runware.ai/docs/assets/output-effects.7TjShcZk.mp4"
@@ -1649,7 +1741,9 @@
       "featured": null
     },
     {
-      "id": "runware-dialogue-04",
+      "id": "spanish-dialogue",
+      "source_platform": "runware",
+      "source_post_id": "runware-dialogue-04",
       "title": "Spanish",
       "title_zh": "西班牙语",
       "title_en": "Spanish",
@@ -1670,8 +1764,8 @@
       "highlight": "Runware guide: the same dialogue pattern in Spanish.",
       "highlight_zh": "Runware 指南：同样的对白写法换成西班牙语。",
       "preview": {
-        "animated": "previews/runware-dialogue-04.webp",
-        "poster": "previews/runware-dialogue-04.jpg",
+        "animated": "previews/spanish-dialogue.webp",
+        "poster": "previews/spanish-dialogue.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://runware.ai/docs/assets/output-spanish.BRDI9MFS.mp4"
@@ -1679,7 +1773,9 @@
       "featured": null
     },
     {
-      "id": "x-2125722448368951719",
+      "id": "chess-players-familiar-trap",
+      "source_platform": "x",
+      "source_post_id": "2125722448368951719",
       "title": "Two chess players and a familiar trap",
       "title_zh": "两位棋手和一个熟悉的陷阱",
       "title_en": "Two chess players and a familiar trap",
@@ -1706,8 +1802,8 @@
       "highlight": "The smallest dialogue example (365 characters): two quoted lines, one Audio line, a lens hint.",
       "highlight_zh": "最小的对白示例（365 字符）：两句台词、一行 Audio、一个镜头提示。",
       "preview": {
-        "animated": "previews/x-2125722448368951719.webp",
-        "poster": "previews/x-2125722448368951719.jpg",
+        "animated": "previews/chess-players-familiar-trap.webp",
+        "poster": "previews/chess-players-familiar-trap.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://x.com/HelmyPad/status/2125722448368951719"
@@ -1715,7 +1811,9 @@
       "featured": null
     },
     {
-      "id": "x-2126620061158834414",
+      "id": "therapist-office-monologue",
+      "source_platform": "x",
+      "source_post_id": "2126620061158834414",
       "title": "Actor monologue comparison in a therapist office",
       "title_zh": "心理咨询室里的演员独白对比",
       "title_en": "Actor monologue comparison in a therapist office",
@@ -1742,8 +1840,8 @@
       "highlight": "One continuous static take split into 0-4 s, 4-7 s, 7-12 s beats with five quoted lines; acting direction (flat, worn-out, silence) sits next to each line.",
       "highlight_zh": "一条连续静态长镜头，分成 0-4 秒、4-7 秒、7-12 秒三个节拍，共五句台词；每句旁边都写了表演指导（平淡、疲惫、沉默）。",
       "preview": {
-        "animated": "previews/x-2126620061158834414.webp",
-        "poster": "previews/x-2126620061158834414.jpg",
+        "animated": "previews/therapist-office-monologue.webp",
+        "poster": "previews/therapist-office-monologue.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/gillesguerraz/status/2126620061158834414"
@@ -1751,7 +1849,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-father-phone-call-15s",
+      "id": "father-bad-news-call",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-father-phone-call-15s",
       "title": "父亲接到噩耗的电话（15s，英语对白，35mm 胶片）",
       "title_zh": "父亲接到噩耗的电话（15s，英语对白，35mm 胶片）",
       "title_en": "A father takes the phone call with bad news (15s, English dialogue, 35mm film)",
@@ -1781,7 +1881,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-07",
+      "id": "silent-two-frame-transition",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-07",
       "title": "Silent Transition Between Two Frames",
       "title_zh": "两帧之间的无声过渡",
       "title_en": "Silent Transition Between Two Frames",
@@ -1802,8 +1904,8 @@
       "highlight": "Higgsfield guide: start frame plus end frame, 8 s, audio off. Guide says: The architecture is locked between the two frames, and every person leaves through a real exit, so only the light and people change.",
       "highlight_zh": "Higgsfield 指南：首帧 + 尾帧、8 秒、关音频。建筑在两帧之间锁定，每个人都从真实出口离开，只有光线和人发生变化。",
       "preview": {
-        "animated": "previews/higgsfield-guide-07.webp",
-        "poster": "previews/higgsfield-guide-07.jpg",
+        "animated": "previews/silent-two-frame-transition.webp",
+        "poster": "previews/silent-two-frame-transition.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://cdn.sanity.io/files/s479xw3z/production/32ed4934617b8b9db143eb6c79b5fe1c52135b2f.mp4"
@@ -1811,7 +1913,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-08",
+      "id": "animate-still-image",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-08",
       "title": "Animate a Still Image",
       "title_zh": "让一张静态图动起来",
       "title_en": "Animate a Still Image",
@@ -1835,7 +1939,9 @@
       "featured": null
     },
     {
-      "id": "runware-first-06",
+      "id": "first-last-frame-hero",
+      "source_platform": "runware",
+      "source_post_id": "runware-first-06",
       "title": "Runware first-and-last-frame hero example",
       "title_zh": "Runware 首尾帧主示例",
       "title_en": "Runware first-and-last-frame hero example",
@@ -1856,8 +1962,8 @@
       "highlight": "Runware guide: first- and last-frame mode; the prompt says 'open on the first frame and end exactly on the last frame' and only describes what changes between them.",
       "highlight_zh": "Runware 指南：首尾帧模式；提示词写“从首帧开始、精确结束在尾帧”，只描述两帧之间发生的变化。",
       "preview": {
-        "animated": "previews/runware-first-06.webp",
-        "poster": "previews/runware-first-06.jpg",
+        "animated": "previews/first-last-frame-hero.webp",
+        "poster": "previews/first-last-frame-hero.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://runware.ai/docs/assets/hero.DC6Ngf4a.mp4"
@@ -1865,7 +1971,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-song-painting-ball-i2v",
+      "id": "song-painting-ball-game",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-song-painting-ball-i2v",
       "title": "宋代绢本画：孩童击球（首帧图生视频，15s 1:1）",
       "title_zh": "宋代绢本画：孩童击球（首帧图生视频，15s 1:1）",
       "title_en": "Song-dynasty silk painting: children playing ball (first-frame I2V, 15s, 1:1)",
@@ -1895,7 +2003,9 @@
       "featured": null
     },
     {
-      "id": "x-2126084218660827582",
+      "id": "silver-haired-runner",
+      "source_platform": "x",
+      "source_post_id": "2126084218660827582",
       "title": "A silver-haired runner in hand-drawn animation",
       "title_zh": "手绘动画里的银发跑者",
       "title_en": "A silver-haired runner in hand-drawn animation",
@@ -1922,8 +2032,8 @@
       "highlight": "Start-frame continuation: first sentence tells the model to keep the exact art style, palette and lighting of the start frame, then adds only compositing effects.",
       "highlight_zh": "首帧续写：第一句要求完全保留首帧的画风、色板和光线，之后只增加合成特效。",
       "preview": {
-        "animated": "previews/x-2126084218660827582.webp",
-        "poster": "previews/x-2126084218660827582.jpg",
+        "animated": "previews/silver-haired-runner.webp",
+        "poster": "previews/silver-haired-runner.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://x.com/yachimat_manga/status/2126084218660827582"
@@ -1931,7 +2041,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-04",
+      "id": "product-image-references",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-04",
       "title": "Product With Image References",
       "title_zh": "用图片参考做产品片",
       "title_en": "Product With Image References",
@@ -1952,8 +2064,8 @@
       "highlight": "Higgsfield guide: three reference images, each given a role. Guide says: The prompt tells the model what the references control and what they don’t, and pins the orbit’s start and end to the reference angles.",
       "highlight_zh": "Higgsfield 指南：三张参考图各有分工。提示词说明参考图控制什么、不控制什么，并把环绕镜头的起止角度钉在参考图角度上。",
       "preview": {
-        "animated": "previews/higgsfield-guide-04.webp",
-        "poster": "previews/higgsfield-guide-04.jpg",
+        "animated": "previews/product-image-references.webp",
+        "poster": "previews/product-image-references.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://cdn.sanity.io/files/s479xw3z/production/8d6bc87f4166e360194e933f3b085570a22cce4c.mp4"
@@ -1961,7 +2073,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-05",
+      "id": "consistent-presenter-references",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-05",
       "title": "Consistent Presenter From Person References",
       "title_zh": "用人物参考保持主持人一致",
       "title_en": "Consistent Presenter From Person References",
@@ -1985,7 +2099,9 @@
       "featured": null
     },
     {
-      "id": "higgsfield-guide-06",
+      "id": "copied-camera-move-music",
+      "source_platform": "higgsfield",
+      "source_post_id": "higgsfield-guide-06",
       "title": "Copied Camera Move With Uploaded Music",
       "title_zh": "复刻运镜 + 上传音乐",
       "title_en": "Copied Camera Move With Uploaded Music",
@@ -2006,8 +2122,8 @@
       "highlight": "Higgsfield guide: one video reference plus one audio reference. Guide says: The video reference is limited to the camera path, and the music’s beats are written out as times, so the motion lands on the track.",
       "highlight_zh": "Higgsfield 指南：一个视频参考 + 一个音频参考。视频参考只负责镜头路径，音乐节拍写成具体时间，让运动卡在音乐上。",
       "preview": {
-        "animated": "previews/higgsfield-guide-06.webp",
-        "poster": "previews/higgsfield-guide-06.jpg",
+        "animated": "previews/copied-camera-move-music.webp",
+        "poster": "previews/copied-camera-move-music.jpg",
         "width": 640,
         "height": 360,
         "clip_from": "https://cdn.sanity.io/files/s479xw3z/production/b84fa73ffd108794720ebc0ed797564ed8f143c7.mp4"
@@ -2015,7 +2131,9 @@
       "featured": null
     },
     {
-      "id": "runware-reference-24",
+      "id": "travel-vlog-three-references",
+      "source_platform": "runware",
+      "source_post_id": "runware-reference-24",
       "title": "A travel vlog assembled from three references",
       "title_zh": "用三张参考图拼出旅行 vlog",
       "title_en": "A travel vlog assembled from three references",
@@ -2036,8 +2154,8 @@
       "highlight": "Runware reference-images example: each of three images gets one job (face and outfit / backpack / night-market location) and a 'keep ...' clause; a quoted line is added on top.",
       "highlight_zh": "Runware 参考图示例：三张图各管一件事（脸和服装 / 背包 / 夜市地点），并各带一句“keep ...”；最后再加一句台词。",
       "preview": {
-        "animated": "previews/runware-reference-24.webp",
-        "poster": "previews/runware-reference-24.jpg",
+        "animated": "previews/travel-vlog-three-references.webp",
+        "poster": "previews/travel-vlog-three-references.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://runware.ai/docs/assets/hero.7xrp7Yb7.mp4"
@@ -2045,7 +2163,9 @@
       "featured": null
     },
     {
-      "id": "runware-video-36",
+      "id": "routine-video-new-person",
+      "source_platform": "runware",
+      "source_post_id": "runware-video-36",
       "title": "The routine from the video, a new person, a new place",
       "title_zh": "沿用视频里的动作，换人换地点",
       "title_en": "The routine from the video, a new person, a new place",
@@ -2066,8 +2186,8 @@
       "highlight": "Runware video-reference example: timing, routine and framing come from Video 1, the person from Image 1 and the place from Image 2; a few Audio words and 'no music, no subtitles'.",
       "highlight_zh": "Runware 视频参考示例：节奏、动作和构图来自 Video 1，人物来自 Image 1，地点来自 Image 2；加几句 Audio 描述和“no music, no subtitles”。",
       "preview": {
-        "animated": "previews/runware-video-36.webp",
-        "poster": "previews/runware-video-36.jpg",
+        "animated": "previews/routine-video-new-person.webp",
+        "poster": "previews/routine-video-new-person.jpg",
         "width": 360,
         "height": 640,
         "clip_from": "https://runware.ai/docs/assets/hero.Dqr56qPf.mp4"
@@ -2075,7 +2195,9 @@
       "featured": null
     },
     {
-      "id": "woshipm-perfume-camera-move-clone",
+      "id": "perfume-camera-move-clone",
+      "source_platform": "woshipm",
+      "source_post_id": "woshipm-perfume-camera-move-clone",
       "title": "参考视频复刻运镜：香水商业摄影（15s 竖屏）",
       "title_zh": "参考视频复刻运镜：香水商业摄影（15s 竖屏）",
       "title_en": "Clone a reference video's camera move: perfume commercial (15s vertical)",
@@ -2105,7 +2227,9 @@
       "featured": null
     },
     {
-      "id": "x-2125504100670530040",
+      "id": "cel-animated-dance-120-bpm",
+      "source_platform": "x",
+      "source_post_id": "2125504100670530040",
       "title": "A cel-animated dance at 120 BPM",
       "title_zh": "120 BPM 的赛璐璐舞蹈 MV",
       "title_en": "A cel-animated dance at 120 BPM",
@@ -2132,8 +2256,8 @@
       "highlight": "Global block first (style, tempo, stage, character), then 12 timestamps; the 120 BPM grid (one beat every 0.5 s) is used to pin each move to a beat.",
       "highlight_zh": "先写全局设定（风格、节奏、舞台、角色），再给 12 个时间戳；用 120 BPM（每 0.5 秒一拍）把每个动作钉在鼓点上。",
       "preview": {
-        "animated": "previews/x-2125504100670530040.webp",
-        "poster": "previews/x-2125504100670530040.jpg",
+        "animated": "previews/cel-animated-dance-120-bpm.webp",
+        "poster": "previews/cel-animated-dance-120-bpm.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/criscxuan/status/2125504100670530040"
@@ -2141,7 +2265,9 @@
       "featured": null
     },
     {
-      "id": "x-2125918434093310320",
+      "id": "duet-transfer-new-characters",
+      "source_platform": "x",
+      "source_post_id": "2125918434093310320",
       "title": "Transferring a duet to two new characters",
       "title_zh": "把双人舞迁移到两个新角色",
       "title_en": "Transferring a duet to two new characters",
@@ -2168,8 +2294,8 @@
       "highlight": "Motion transfer: @source is a reference dance video of two white mannequins, @subject1 and @subject2 are character cards; the prompt keeps the 9:16 framing, camera push and choreography and replaces only the two figures.",
       "highlight_zh": "动作迁移：@source 是白色人偶双人舞的参考视频，@subject1/@subject2 是角色卡；要求保留 9:16 构图、推镜和全部舞蹈编排，只替换两个人物。",
       "preview": {
-        "animated": "previews/x-2125918434093310320.webp",
-        "poster": "previews/x-2125918434093310320.jpg",
+        "animated": "previews/duet-transfer-new-characters.webp",
+        "poster": "previews/duet-transfer-new-characters.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/johnAGI168/status/2125918434093310320"
@@ -2177,7 +2303,9 @@
       "featured": null
     },
     {
-      "id": "x-2125942688122028532",
+      "id": "three-member-rap-mv",
+      "source_platform": "x",
+      "source_post_id": "2125942688122028532",
       "title": "Three-Member Rap",
       "title_zh": "三人组赛博 grunge 说唱 MV",
       "title_en": "Three-Member Rap",
@@ -2204,8 +2332,8 @@
       "highlight": "Maps each performer to a numbered reference image in upload order, then runs eight timestamps for a 15 s rap music video; states that all performers are adults.",
       "highlight_zh": "按上传顺序把每位表演者对应到编号参考图，再用八个时间戳写 15 秒说唱 MV；明确所有表演者为成年人。",
       "preview": {
-        "animated": "previews/x-2125942688122028532.webp",
-        "poster": "previews/x-2125942688122028532.jpg",
+        "animated": "previews/three-member-rap-mv.webp",
+        "poster": "previews/three-member-rap-mv.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/poruru_ai/status/2125942688122028532"
@@ -2213,7 +2341,9 @@
       "featured": null
     },
     {
-      "id": "x-2125950604694667400",
+      "id": "hong-kong-kung-fu-sequence",
+      "source_platform": "x",
+      "source_post_id": "2125950604694667400",
       "title": "An old-school Hong Kong kung fu sequence",
       "title_zh": "70 年代港式武侠打斗",
       "title_en": "An old-school Hong Kong kung fu sequence",
@@ -2240,8 +2370,8 @@
       "highlight": "A global look block comes first (Techniscope 2.35:1, faded Eastmancolor, film grain, rain and lantern lighting), then 11 timestamped action beats.",
       "highlight_zh": "先写全局画质块（宽银幕 2.35:1、褪色 Eastmancolor、胶片颗粒、雨夜与灯笼光），再给 11 个带时间戳的动作段。",
       "preview": {
-        "animated": "previews/x-2125950604694667400.webp",
-        "poster": "previews/x-2125950604694667400.jpg",
+        "animated": "previews/hong-kong-kung-fu-sequence.webp",
+        "poster": "previews/hong-kong-kung-fu-sequence.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/abulu8/status/2125950604694667400"
@@ -2249,7 +2379,9 @@
       "featured": 7
     },
     {
-      "id": "x-2127865733858394435",
+      "id": "bus-rescue-bridge-collapse",
+      "source_platform": "x",
+      "source_post_id": "2127865733858394435",
       "title": "Bus rescue on a collapsing bridge",
       "title_zh": "坍塌桥梁上的公交营救",
       "title_en": "Bus rescue on a collapsing bridge",
@@ -2276,8 +2408,8 @@
       "highlight": "One setup paragraph (bridge, rain, a yellow bus labelled \"14\"), four timestamps, and three quoted lines of speech.",
       "highlight_zh": "开头一段交代场景（锈蚀拱桥、暴雨、编号 14 的黄色公交），随后四个时间戳和三句引号台词。",
       "preview": {
-        "animated": "previews/x-2127865733858394435.webp",
-        "poster": "previews/x-2127865733858394435.jpg",
+        "animated": "previews/bus-rescue-bridge-collapse.webp",
+        "poster": "previews/bus-rescue-bridge-collapse.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/Hope_Ai01/status/2127865733858394435"
@@ -2285,7 +2417,9 @@
       "featured": null
     },
     {
-      "id": "x-2126644451611123786",
+      "id": "open-world-game-livestream",
+      "source_platform": "x",
+      "source_post_id": "2126644451611123786",
       "title": "Open world gaming livestream using MAGI-2 on AZ8",
       "title_zh": "开放世界游戏直播画面",
       "title_en": "Open world gaming livestream using MAGI-2 on AZ8",
@@ -2312,8 +2446,8 @@
       "highlight": "Describes a PC game livestream of a desert frontier; 15 s, four timestamps and three quoted lines.",
       "highlight_zh": "描述一段荒漠边境题材的 PC 游戏直播画面；15 秒，四个时间戳，三句引号台词。",
       "preview": {
-        "animated": "previews/x-2126644451611123786.webp",
-        "poster": "previews/x-2126644451611123786.jpg",
+        "animated": "previews/open-world-game-livestream.webp",
+        "poster": "previews/open-world-game-livestream.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/abs_crea8or/status/2126644451611123786"
@@ -2321,7 +2455,9 @@
       "featured": null
     },
     {
-      "id": "x-2125811634476306885",
+      "id": "feet-on-the-ground",
+      "source_platform": "x",
+      "source_post_id": "2125811634476306885",
       "title": "Feet on the Ground",
       "title_zh": "Feet on the Ground：用原片做运动参考",
       "title_en": "Feet on the Ground",
@@ -2348,8 +2484,8 @@
       "highlight": "Post from the official-linked @magiai_hq account. An 18 s anime city clip that uses an uploaded original video as the motion reference; an Overall Requirements block, then eight timestamps.",
       "highlight_zh": "官方关联账号 @magiai_hq 的帖子。18 秒动画风城市片段，以上传的原片作运动参考；先写总体要求，再给八个时间戳。",
       "preview": {
-        "animated": "previews/x-2125811634476306885.webp",
-        "poster": "previews/x-2125811634476306885.jpg",
+        "animated": "previews/feet-on-the-ground.webp",
+        "poster": "previews/feet-on-the-ground.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/magiai_hq/status/2125811634476306885"
@@ -2357,7 +2493,9 @@
       "featured": null
     },
     {
-      "id": "x-2125775625797632020",
+      "id": "robot-boxing-arena",
+      "source_platform": "x",
+      "source_post_id": "2125775625797632020",
       "title": "Robot boxing in an industrial arena",
       "title_zh": "工业场馆里的机器人拳击",
       "title_en": "Robot boxing in an industrial arena",
@@ -2384,8 +2522,8 @@
       "highlight": "Under 850 characters: one arena, two robots, one match. A compact prompt that still reads as a single clear scene.",
       "highlight_zh": "不到 850 字符：一个场馆、两台机器人、一场比赛。很短，但画面清楚。",
       "preview": {
-        "animated": "previews/x-2125775625797632020.webp",
-        "poster": "previews/x-2125775625797632020.jpg",
+        "animated": "previews/robot-boxing-arena.webp",
+        "poster": "previews/robot-boxing-arena.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/VirgowatiShema/status/2125775625797632020"
@@ -2393,7 +2531,9 @@
       "featured": null
     },
     {
-      "id": "x-2125794173051953252",
+      "id": "machines-face-off-neon-rain",
+      "source_platform": "x",
+      "source_post_id": "2125794173051953252",
       "title": "Two machines face off in neon rain",
       "title_zh": "霓虹雨夜里的两台战斗机器",
       "title_en": "Two machines face off in neon rain",
@@ -2420,8 +2560,8 @@
       "highlight": "A 778-character prompt for a single rain-soaked night fight between a silver combat robot and an opponent; no timestamps.",
       "highlight_zh": "778 字符的短提示词：雨夜城市里银色战斗机器人的一场对战；不用时间戳。",
       "preview": {
-        "animated": "previews/x-2125794173051953252.webp",
-        "poster": "previews/x-2125794173051953252.jpg",
+        "animated": "previews/machines-face-off-neon-rain.webp",
+        "poster": "previews/machines-face-off-neon-rain.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/VirgowatiShema/status/2125794173051953252"
@@ -2429,7 +2569,9 @@
       "featured": null
     },
     {
-      "id": "x-2125654127535665301",
+      "id": "desert-action-widescreen",
+      "source_platform": "x",
+      "source_post_id": "2125654127535665301",
       "title": "A desert action sequence in widescreen",
       "title_zh": "宽银幕沙漠动作段落",
       "title_en": "A desert action sequence in widescreen",
@@ -2456,8 +2598,8 @@
       "highlight": "Opens with DURATION and a REFERENCE list (@image1 locks the protagonist), then eight timestamps and an audio section; about 15,000 characters.",
       "highlight_zh": "开头先写 DURATION 和 REFERENCE 清单（@image1 锁定主角），再给八个时间戳和音频段；全文约 1.5 万字符。",
       "preview": {
-        "animated": "previews/x-2125654127535665301.webp",
-        "poster": "previews/x-2125654127535665301.jpg",
+        "animated": "previews/desert-action-widescreen.webp",
+        "poster": "previews/desert-action-widescreen.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/aanggaamc/status/2125654127535665301"
@@ -2465,7 +2607,9 @@
       "featured": null
     },
     {
-      "id": "x-2125811630210777235",
+      "id": "race-car-and-driver-match",
+      "source_platform": "x",
+      "source_post_id": "2125811630210777235",
       "title": "Matching a race car and driver across shots",
       "title_zh": "跨镜头保持赛车与车手一致",
       "title_en": "Matching a race car and driver across shots",
@@ -2492,8 +2636,8 @@
       "highlight": "Post from the official-linked @magiai_hq account. Declares subjects up front (Subject \"race car\" uses Image 1 and keeps its ivory, vermilion and purple livery), then 24 shots.",
       "highlight_zh": "官方关联账号 @magiai_hq 的帖子。开头先声明主体（Subject \"race car\" 用 Image 1，锁定象牙白、朱红、深紫涂装），再写 24 个镜头。",
       "preview": {
-        "animated": "previews/x-2125811630210777235.webp",
-        "poster": "previews/x-2125811630210777235.jpg",
+        "animated": "previews/race-car-and-driver-match.webp",
+        "poster": "previews/race-car-and-driver-match.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/magiai_hq/status/2125811630210777235"
@@ -2501,7 +2645,9 @@
       "featured": null
     },
     {
-      "id": "x-2125953898360029477",
+      "id": "sunken-stone-town",
+      "source_platform": "x",
+      "source_post_id": "2125953898360029477",
       "title": "Sunken Stone Town",
       "title_zh": "沉入浅水的石之城",
       "title_en": "Sunken Stone Town",
@@ -2528,8 +2674,8 @@
       "highlight": "Japanese prompt: 30 s, 16:9, 3DCG blended with a cel look, five reference images; a girl uses a giant creature's jaw, forelegs and neck, a leaning bell tower and arched corridors as footholds.",
       "highlight_zh": "日文提示词：30 秒、16:9，3DCG 与赛璐璐融合，五张参考图；女孩把巨兽的下颚、前肢、脖子和倾斜钟楼、拱廊当作落脚点。",
       "preview": {
-        "animated": "previews/x-2125953898360029477.webp",
-        "poster": "previews/x-2125953898360029477.jpg",
+        "animated": "previews/sunken-stone-town.webp",
+        "poster": "previews/sunken-stone-town.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/akakuma0219/status/2125953898360029477"
@@ -2537,7 +2683,9 @@
       "featured": null
     },
     {
-      "id": "x-2125765023653843175",
+      "id": "skyfall-protocol-ten-shots",
+      "source_platform": "x",
+      "source_post_id": "2125765023653843175",
       "title": "Skyfall Protocol in ten timed shots",
       "title_zh": "Skyfall Protocol：十镜头 21:9 科幻动作",
       "title_en": "Skyfall Protocol in ten timed shots",
@@ -2564,8 +2712,8 @@
       "highlight": "Chinese prompt with # global_caption and core_caption headings: ten shots in 21:9 with nine timed cuts, plus an audio section.",
       "highlight_zh": "中文提示词，用 # global_caption 和 core_caption 分段：十个镜头、21:9、九个定时切点，并带音频段。",
       "preview": {
-        "animated": "previews/x-2125765023653843175.webp",
-        "poster": "previews/x-2125765023653843175.jpg",
+        "animated": "previews/skyfall-protocol-ten-shots.webp",
+        "poster": "previews/skyfall-protocol-ten-shots.jpg",
         "width": 440,
         "height": 188,
         "clip_from": "https://x.com/MaAyyoub/status/2125765023653843175"
@@ -2573,7 +2721,9 @@
       "featured": null
     },
     {
-      "id": "x-2125709346759929957",
+      "id": "wooden-faerie-queen-dawn",
+      "source_platform": "x",
+      "source_post_id": "2125709346759929957",
       "title": "The wooden faerie queen at dawn",
       "title_zh": "黎明林间的木质精灵女王",
       "title_en": "The wooden faerie queen at dawn",
@@ -2600,8 +2750,8 @@
       "highlight": "A [Generation Goal] paragraph first, then ten shots and 15 timestamps in 4:3, with reference images and an audio part.",
       "highlight_zh": "先用 [Generation Goal] 段交代目标，再写十个镜头、15 个时间戳，4:3 画幅，带参考图和音频部分。",
       "preview": {
-        "animated": "previews/x-2125709346759929957.webp",
-        "poster": "previews/x-2125709346759929957.jpg",
+        "animated": "previews/wooden-faerie-queen-dawn.webp",
+        "poster": "previews/wooden-faerie-queen-dawn.jpg",
         "width": 440,
         "height": 330,
         "clip_from": "https://x.com/maxescu/status/2125709346759929957"
@@ -2609,7 +2759,9 @@
       "featured": null
     },
     {
-      "id": "x-2125963692999328074",
+      "id": "giant-black-bird-deck",
+      "source_platform": "x",
+      "source_post_id": "2125963692999328074",
       "title": "A giant black bird on the observation deck",
       "title_zh": "观景台上的巨大黑鸟",
       "title_en": "A giant black bird on the observation deck",
@@ -2636,8 +2788,8 @@
       "highlight": "Japanese, under 900 characters: a look block first (15 s, 16:9, 35 mm anamorphic, 172.8° shutter), then characters, creature and positions, then four timestamps.",
       "highlight_zh": "日文，不到 900 字符：先写画质块（15 秒、16:9、35mm 变形宽银幕、172.8° 快门），再写人物、怪兽与位置，最后四个时间戳。",
       "preview": {
-        "animated": "previews/x-2125963692999328074.webp",
-        "poster": "previews/x-2125963692999328074.jpg",
+        "animated": "previews/giant-black-bird-deck.webp",
+        "poster": "previews/giant-black-bird-deck.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/MinaminAiXX/status/2125963692999328074"
@@ -2645,7 +2797,9 @@
       "featured": null
     },
     {
-      "id": "x-2125578530272821680",
+      "id": "korean-romance-autumn-confession",
+      "source_platform": "x",
+      "source_post_id": "2125578530272821680",
       "title": "An autumn confession in a Korean romance",
       "title_zh": "韩式爱情片里的秋日告白",
       "title_en": "An autumn confession in a Korean romance",
@@ -2672,8 +2826,8 @@
       "highlight": "A header (Duration, Aspect ratio, Overall style), then 15 timestamps with five shot markers and nine quoted lines of dialogue.",
       "highlight_zh": "先写头部信息（Duration、Aspect ratio、Overall style），再写 15 个时间戳、五个镜头标记和九句引号台词。",
       "preview": {
-        "animated": "previews/x-2125578530272821680.webp",
-        "poster": "previews/x-2125578530272821680.jpg",
+        "animated": "previews/korean-romance-autumn-confession.webp",
+        "poster": "previews/korean-romance-autumn-confession.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/johnAGI168/status/2125578530272821680"
@@ -2681,7 +2835,9 @@
       "featured": null
     },
     {
-      "id": "x-2126543884130148365",
+      "id": "romantic-ocean-adventure-2d",
+      "source_platform": "x",
+      "source_post_id": "2126543884130148365",
       "title": "Animated romantic ocean adventure comparison",
       "title_zh": "手绘 2D 浪漫海洋冒险",
       "title_en": "Animated romantic ocean adventure comparison",
@@ -2708,8 +2864,8 @@
       "highlight": "An exactly-30-second hand-painted 2D romance at sea, built from provided reference images, with eight timestamps.",
       "highlight_zh": "整整 30 秒的手绘 2D 海上浪漫冒险，基于提供的参考图，八个时间戳。",
       "preview": {
-        "animated": "previews/x-2126543884130148365.webp",
-        "poster": "previews/x-2126543884130148365.jpg",
+        "animated": "previews/romantic-ocean-adventure-2d.webp",
+        "poster": "previews/romantic-ocean-adventure-2d.jpg",
         "width": 364,
         "height": 440,
         "clip_from": "https://x.com/saniaspeaks_/status/2126543884130148365"
@@ -2717,7 +2873,9 @@
       "featured": null
     },
     {
-      "id": "x-2126127498358649073",
+      "id": "wedding-banquet-dart-chase",
+      "source_platform": "x",
+      "source_post_id": "2126127498358649073",
       "title": "Dart and arrow trend at a wedding banquet",
       "title_zh": "婚宴大厅里的飞镖与箭一镜到底",
       "title_en": "Dart and arrow trend at a wedding banquet",
@@ -2744,8 +2902,8 @@
       "highlight": "SCENE CONTEXT first, then one continuous 30 s chase shot through a banquet hall with 12 timestamps, reference images and sound.",
       "highlight_zh": "先写 SCENE CONTEXT，再用 12 个时间戳写一条穿过婚宴大厅的 30 秒一镜到底追逐，带参考图和声音。",
       "preview": {
-        "animated": "previews/x-2126127498358649073.webp",
-        "poster": "previews/x-2126127498358649073.jpg",
+        "animated": "previews/wedding-banquet-dart-chase.webp",
+        "poster": "previews/wedding-banquet-dart-chase.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/VeraVCreates/status/2126127498358649073"
@@ -2753,7 +2911,9 @@
       "featured": 9
     },
     {
-      "id": "x-2125869111775461507",
+      "id": "twelve-home-video-shots",
+      "source_platform": "x",
+      "source_post_id": "2125869111775461507",
       "title": "A busy morning in twelve home-video shots",
       "title_zh": "十二个家庭录像镜头里的忙碌早晨",
       "title_en": "A busy morning in twelve home-video shots",
@@ -2780,8 +2940,8 @@
       "highlight": "A 12-shot montage in which every shot must use a different angle; 12 timestamps and reference images.",
       "highlight_zh": "十二个镜头的蒙太奇，要求每个镜头角度都不同；12 个时间戳，带参考图。",
       "preview": {
-        "animated": "previews/x-2125869111775461507.webp",
-        "poster": "previews/x-2125869111775461507.jpg",
+        "animated": "previews/twelve-home-video-shots.webp",
+        "poster": "previews/twelve-home-video-shots.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/john_my07/status/2125869111775461507"
@@ -2789,7 +2949,9 @@
       "featured": null
     },
     {
-      "id": "x-2125832298574590127",
+      "id": "tiny-kitchen-crew-breakfast",
+      "source_platform": "x",
+      "source_post_id": "2125832298574590127",
       "title": "A tiny kitchen crew cooks a giant breakfast",
       "title_zh": "小小厨师团队做一份巨大早餐",
       "title_en": "A tiny kitchen crew cooks a giant breakfast",
@@ -2816,8 +2978,8 @@
       "highlight": "30 s, 16:9, 8–10 tiny human characters cooking a giant breakfast; five timestamps and sound.",
       "highlight_zh": "30 秒、16:9，八到十个小人合力做一份巨型早餐；五个时间戳，含声音。",
       "preview": {
-        "animated": "previews/x-2125832298574590127.webp",
-        "poster": "previews/x-2125832298574590127.jpg",
+        "animated": "previews/tiny-kitchen-crew-breakfast.webp",
+        "poster": "previews/tiny-kitchen-crew-breakfast.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/RuzainaMeer/status/2125832298574590127"
@@ -2825,7 +2987,9 @@
       "featured": null
     },
     {
-      "id": "x-2125574502285529485",
+      "id": "tiny-delivery-cyclist",
+      "source_platform": "x",
+      "source_post_id": "2125574502285529485",
       "title": "A tiny delivery cyclist in a giant city",
       "title_zh": "巨大城市里的迷你送货骑手",
       "title_en": "A tiny delivery cyclist in a giant city",
@@ -2852,8 +3016,8 @@
       "highlight": "A mixed-reality idea in 1,337 characters: a hand-drawn 2D girl placed in a real-looking city; sound described, no timestamps.",
       "highlight_zh": "1337 字符的混合现实创意：把手绘 2D 女孩放进写实城市；描述了声音，不用时间戳。",
       "preview": {
-        "animated": "previews/x-2125574502285529485.webp",
-        "poster": "previews/x-2125574502285529485.jpg",
+        "animated": "previews/tiny-delivery-cyclist.webp",
+        "poster": "previews/tiny-delivery-cyclist.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/AIwithSynthia/status/2125574502285529485"
@@ -2861,7 +3025,9 @@
       "featured": null
     },
     {
-      "id": "x-2125869765927596471",
+      "id": "miniature-athlete-sports-shop",
+      "source_platform": "x",
+      "source_post_id": "2125869765927596471",
       "title": "A miniature athlete in a giant sports shop",
       "title_zh": "巨型运动用品店里的迷你运动员",
       "title_en": "A miniature athlete in a giant sports shop",
@@ -2888,8 +3054,8 @@
       "highlight": "STYLE line first (live-action miniature-person VFX, macro photography, ultra-shallow depth of field), then a 30 s scene with two quoted lines.",
       "highlight_zh": "先写 STYLE 行（真人微缩 VFX、微距摄影、极浅景深），再写 30 秒场景和两句引号台词。",
       "preview": {
-        "animated": "previews/x-2125869765927596471.webp",
-        "poster": "previews/x-2125869765927596471.jpg",
+        "animated": "previews/miniature-athlete-sports-shop.webp",
+        "poster": "previews/miniature-athlete-sports-shop.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/AIwithkhan/status/2125869765927596471"
@@ -2897,7 +3063,9 @@
       "featured": null
     },
     {
-      "id": "x-2125929153639936164",
+      "id": "market-marriage-proposal",
+      "source_platform": "x",
+      "source_post_id": "2125929153639936164",
       "title": "A marriage proposal at the market",
       "title_zh": "集市里的求婚",
       "title_en": "A marriage proposal at the market",
@@ -2924,8 +3092,8 @@
       "highlight": "The same 1970s Hong Kong global look block as the kung-fu case, applied to a market comedy; seven timestamps.",
       "highlight_zh": "沿用上一条港式武侠案例的 70 年代全局画质块，用在集市喜剧上；七个时间戳。",
       "preview": {
-        "animated": "previews/x-2125929153639936164.webp",
-        "poster": "previews/x-2125929153639936164.jpg",
+        "animated": "previews/market-marriage-proposal.webp",
+        "poster": "previews/market-marriage-proposal.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/abulu8/status/2125929153639936164"
@@ -2933,7 +3101,9 @@
       "featured": null
     },
     {
-      "id": "x-2125805598239269190",
+      "id": "three-dates-candlelight",
+      "source_platform": "x",
+      "source_post_id": "2125805598239269190",
       "title": "Three dates by candlelight",
       "title_zh": "烛光下的三次约会",
       "title_en": "Three dates by candlelight",
@@ -2960,8 +3130,8 @@
       "highlight": "Starts with a STRICT RULE (no music, only diegetic sound), then 15 timestamps and four quoted lines for a realistic dinner-date episode.",
       "highlight_zh": "开头先写 STRICT RULE（不要音乐，只留现场声），再用 15 个时间戳和四句引号台词写写实约会段落。",
       "preview": {
-        "animated": "previews/x-2125805598239269190.webp",
-        "poster": "previews/x-2125805598239269190.jpg",
+        "animated": "previews/three-dates-candlelight.webp",
+        "poster": "previews/three-dates-candlelight.jpg",
         "width": 440,
         "height": 372,
         "clip_from": "https://x.com/ivanka_humeniuk/status/2125805598239269190"
@@ -2969,7 +3139,9 @@
       "featured": null
     },
     {
-      "id": "x-2125803088523231600",
+      "id": "jeju-summer-camcorder",
+      "source_platform": "x",
+      "source_post_id": "2125803088523231600",
       "title": "A Jeju summer on a family camcorder",
       "title_zh": "家用摄像机里的济州夏天",
       "title_en": "A Jeju summer on a family camcorder",
@@ -2996,8 +3168,8 @@
       "highlight": "Early-2000s DV home-video look at 30 s, 1080p, 16:9; six timestamps and two quoted lines.",
       "highlight_zh": "2000 年代初家用 DV 画质，30 秒、1080p、16:9；六个时间戳、两句引号台词。",
       "preview": {
-        "animated": "previews/x-2125803088523231600.webp",
-        "poster": "previews/x-2125803088523231600.jpg",
+        "animated": "previews/jeju-summer-camcorder.webp",
+        "poster": "previews/jeju-summer-camcorder.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/SimplyAnnisa/status/2125803088523231600"
@@ -3005,7 +3177,9 @@
       "featured": null
     },
     {
-      "id": "x-2125760471340839051",
+      "id": "missing-shoe-in-well",
+      "source_platform": "x",
+      "source_post_id": "2125760471340839051",
       "title": "A missing shoe at the bottom of the well",
       "title_zh": "井底等她的一只鞋",
       "title_en": "A missing shoe at the bottom of the well",
@@ -3032,8 +3206,8 @@
       "highlight": "Chinese; starts with a title and logline, 30 s, 9:16, first person through a character's eyes in one take; five timestamps and reference images.",
       "highlight_zh": "中文；先写片名和一句话梗概，30 秒、9:16，第一人称一镜到底；五个时间戳，带参考图。",
       "preview": {
-        "animated": "previews/x-2125760471340839051.webp",
-        "poster": "previews/x-2125760471340839051.jpg",
+        "animated": "previews/missing-shoe-in-well.webp",
+        "poster": "previews/missing-shoe-in-well.jpg",
         "width": 328,
         "height": 440,
         "clip_from": "https://x.com/john87445528/status/2125760471340839051"
@@ -3041,7 +3215,9 @@
       "featured": null
     },
     {
-      "id": "x-2125779677528863023",
+      "id": "bangkok-night-stalls",
+      "source_platform": "x",
+      "source_post_id": "2125779677528863023",
       "title": "Night stalls in Bangkok",
       "title_zh": "曼谷夜市动画",
       "title_en": "Night stalls in Bangkok",
@@ -3068,8 +3244,8 @@
       "highlight": "Japanese; a mature-audience anime film look with hand-drawn cel, desaturated teal and grey grading, no BGM and no dialogue; reference images.",
       "highlight_zh": "日文；成人向动画电影质感：手绘赛璐璐、低饱和青灰调色，无 BGM、无台词；带参考图。",
       "preview": {
-        "animated": "previews/x-2125779677528863023.webp",
-        "poster": "previews/x-2125779677528863023.jpg",
+        "animated": "previews/bangkok-night-stalls.webp",
+        "poster": "previews/bangkok-night-stalls.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/studio_oneroom/status/2125779677528863023"
@@ -3077,7 +3253,9 @@
       "featured": null
     },
     {
-      "id": "x-2125812181040242977",
+      "id": "dim-corridor-anime-action",
+      "source_platform": "x",
+      "source_post_id": "2125812181040242977",
       "title": "Cinematic action in a dim corridor",
       "title_zh": "昏暗走廊里的动画动作戏",
       "title_en": "Cinematic action in a dim corridor",
@@ -3104,8 +3282,8 @@
       "highlight": "Japanese; high-density theatrical anime action with explicit grading rules (cold green-teal base, desaturated, shadows sunk into green-grey); reference images.",
       "highlight_zh": "日文；高密度剧场版动画动作戏，调色规则写得很细（偏绿的冷青基调、整体低饱和、暗部沉入绿灰）；带参考图。",
       "preview": {
-        "animated": "previews/x-2125812181040242977.webp",
-        "poster": "previews/x-2125812181040242977.jpg",
+        "animated": "previews/dim-corridor-anime-action.webp",
+        "poster": "previews/dim-corridor-anime-action.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/studio_oneroom/status/2125812181040242977"
@@ -3113,7 +3291,9 @@
       "featured": null
     },
     {
-      "id": "x-2126931669081112858",
+      "id": "deadpan-london-market",
+      "source_platform": "x",
+      "source_post_id": "2126931669081112858",
       "title": "Deadpan comedy in a busy London market",
       "title_zh": "伦敦集市里的冷面喜剧",
       "title_en": "Deadpan comedy in a busy London market",
@@ -3140,8 +3320,8 @@
       "highlight": "4:3, 5 s, one continuous take with a [HERO] placeholder for the reference character; very dense timestamps and sound.",
       "highlight_zh": "4:3、5 秒一镜到底，用 [HERO] 占位符指代参考角色；时间戳很密，带声音。",
       "preview": {
-        "animated": "previews/x-2126931669081112858.webp",
-        "poster": "previews/x-2126931669081112858.jpg",
+        "animated": "previews/deadpan-london-market.webp",
+        "poster": "previews/deadpan-london-market.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/meng_dagg695/status/2126931669081112858"
@@ -3149,7 +3329,9 @@
       "featured": null
     },
     {
-      "id": "x-2128088641042043112",
+      "id": "open-world-crime-game-comedy",
+      "source_platform": "x",
+      "source_post_id": "2128088641042043112",
       "title": "Third-person open-world crime game comedy short",
       "title_zh": "第三人称开放世界犯罪游戏喜剧短片",
       "title_en": "Third-person open-world crime game comedy short",
@@ -3176,8 +3358,8 @@
       "highlight": "The full frame is fictional third-person open-world game footage; 15 timestamps and 16 quoted lines of dialogue.",
       "highlight_zh": "整个画面是虚构的第三人称开放世界游戏录屏；15 个时间戳、16 句引号台词。",
       "preview": {
-        "animated": "previews/x-2128088641042043112.webp",
-        "poster": "previews/x-2128088641042043112.jpg",
+        "animated": "previews/open-world-crime-game-comedy.webp",
+        "poster": "previews/open-world-crime-game-comedy.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/auqibhabib/status/2128088641042043112"
@@ -3185,7 +3367,9 @@
       "featured": null
     },
     {
-      "id": "x-2127493958016090272",
+      "id": "fukuoka-studio-creative-life",
+      "source_platform": "x",
+      "source_post_id": "2127493958016090272",
       "title": "A Creative Life in Fukuoka Studio",
       "title_zh": "福冈工作室里的创作日常",
       "title_en": "A Creative Life in Fukuoka Studio",
@@ -3212,8 +3396,8 @@
       "highlight": "A structured brief (Model, Duration, Location, Character), then eight timestamps and ten quoted lines.",
       "highlight_zh": "结构化 brief（Model、Duration、Location、Character），再写八个时间戳和十句引号台词。",
       "preview": {
-        "animated": "previews/x-2127493958016090272.webp",
-        "poster": "previews/x-2127493958016090272.jpg",
+        "animated": "previews/fukuoka-studio-creative-life.webp",
+        "poster": "previews/fukuoka-studio-creative-life.jpg",
         "width": 330,
         "height": 440,
         "clip_from": "https://x.com/PrometheanAIX/status/2127493958016090272"
@@ -3221,7 +3405,9 @@
       "featured": null
     },
     {
-      "id": "x-2128080448504865092",
+      "id": "seoul-musician-recording-studio",
+      "source_platform": "x",
+      "source_post_id": "2128080448504865092",
       "title": "An independent musician working in a recording studio",
       "title_zh": "首尔录音室里的独立音乐人",
       "title_en": "An independent musician working in a recording studio",
@@ -3248,8 +3434,8 @@
       "highlight": "The same brief format as the Fukuoka case (Model, Duration, Location, Time, Character), then eight timestamps and eight quoted lines.",
       "highlight_zh": "格式与福冈案例相同（Model、Duration、Location、Time、Character），再写八个时间戳和八句引号台词。",
       "preview": {
-        "animated": "previews/x-2128080448504865092.webp",
-        "poster": "previews/x-2128080448504865092.jpg",
+        "animated": "previews/seoul-musician-recording-studio.webp",
+        "poster": "previews/seoul-musician-recording-studio.jpg",
         "width": 330,
         "height": 440,
         "clip_from": "https://x.com/PrometheanAIX/status/2128080448504865092"
@@ -3257,7 +3443,9 @@
       "featured": null
     },
     {
-      "id": "x-2125431625991524398",
+      "id": "schoolyard-to-sunset-wedding",
+      "source_platform": "x",
+      "source_post_id": "2125431625991524398",
       "title": "From a night schoolyard to a sunset wedding",
       "title_zh": "从夜晚操场到黄昏婚礼",
       "title_en": "From a night schoolyard to a sunset wedding",
@@ -3284,8 +3472,8 @@
       "highlight": "Chinese; \"image style, highest priority\" comes first, then a rule to light only with real sources in the scene, and a low-angle ending; three quoted lines.",
       "highlight_zh": "中文；开头就是“影像风格——全片最高优先级”，随后规定只用场景中真实存在的光源，并要求结尾低角度；三句引号台词。",
       "preview": {
-        "animated": "previews/x-2125431625991524398.webp",
-        "poster": "previews/x-2125431625991524398.jpg",
+        "animated": "previews/schoolyard-to-sunset-wedding.webp",
+        "poster": "previews/schoolyard-to-sunset-wedding.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/TanLuAI/status/2125431625991524398"
@@ -3293,7 +3481,9 @@
       "featured": null
     },
     {
-      "id": "x-2127711810220601643",
+      "id": "superheroine-vs-giant-creature",
+      "source_platform": "x",
+      "source_post_id": "2127711810220601643",
       "title": "A superheroine against a giant creature in 24 shots",
       "title_zh": "超级英雄女主对抗巨型怪兽（24 个镜头）",
       "title_en": "A superheroine against a giant creature in 24 shots",
@@ -3320,8 +3510,8 @@
       "highlight": "A one-line format header lists every cut point (2.0 s to 28.0 s), then a READ THIS FIRST block fixes the shot count; 'No speech, no music' is stated up front.",
       "highlight_zh": "开头一行格式头把所有切点列全（2.0 秒到 28.0 秒），随后用 READ THIS FIRST 段锁死镜头数；一开始就声明“无台词、无音乐”。",
       "preview": {
-        "animated": "previews/x-2127711810220601643.webp",
-        "poster": "previews/x-2127711810220601643.jpg",
+        "animated": "previews/superheroine-vs-giant-creature.webp",
+        "poster": "previews/superheroine-vs-giant-creature.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/anditiarizki/status/2127711810220601643"
@@ -3329,7 +3519,9 @@
       "featured": null
     },
     {
-      "id": "x-2128074198404997574",
+      "id": "night-motorcycle-chase-one-take",
+      "source_platform": "x",
+      "source_post_id": "2128074198404997574",
       "title": "A night motorcycle chase in one unbroken take",
       "title_zh": "夜路摩托追逐一镜到底",
       "title_en": "A night motorcycle chase in one unbroken take",
@@ -3356,8 +3548,8 @@
       "highlight": "Opens with ONE SINGLE CONTINUOUS TAKE - ZERO CUTS, then a numbered list of 8 HARD REQUIREMENTS (for example all vehicles travel the same direction and the bikes start behind the car).",
       "highlight_zh": "开头就是 ONE SINGLE CONTINUOUS TAKE - ZERO CUTS，再列 8 条编号硬性要求（例如所有车辆同向行驶、摩托从轿车身后出发）。",
       "preview": {
-        "animated": "previews/x-2128074198404997574.webp",
-        "poster": "previews/x-2128074198404997574.jpg",
+        "animated": "previews/night-motorcycle-chase-one-take.webp",
+        "poster": "previews/night-motorcycle-chase-one-take.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/anditiarizki/status/2128074198404997574"
@@ -3365,7 +3557,9 @@
       "featured": null
     },
     {
-      "id": "x-2129523749208621212",
+      "id": "bedroom-scare-funny-ending",
+      "source_platform": "x",
+      "source_post_id": "2129523749208621212",
       "title": "A bedroom scare with a funny ending",
       "title_zh": "卧室惊吓与好笑的结尾",
       "title_en": "A bedroom scare with a funny ending",
@@ -3392,8 +3586,8 @@
       "highlight": "9:16 handheld, nine scenes with cuts listed at 4 to 27.5 s; a PACE rule (unhurried, normal real-life speed) comes first, then @Image1 is named as a character with face, hair and outfit locked.",
       "highlight_zh": "9:16 手持，九个场景，切点列在 4 到 27.5 秒；先写 PACE 规则（不急不躁、真实生活速度），再把 @Image1 设为角色并锁定脸、发型和服装。",
       "preview": {
-        "animated": "previews/x-2129523749208621212.webp",
-        "poster": "previews/x-2129523749208621212.jpg",
+        "animated": "previews/bedroom-scare-funny-ending.webp",
+        "poster": "previews/bedroom-scare-funny-ending.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/anditiarizki/status/2129523749208621212"
@@ -3401,7 +3595,9 @@
       "featured": null
     },
     {
-      "id": "x-2128634073547473099",
+      "id": "spacecraft-dives-alien-machine",
+      "source_platform": "x",
+      "source_post_id": "2128634073547473099",
       "title": "A silver spacecraft dives into an awakening alien machine",
       "title_zh": "银色飞船俯冲进苏醒的外星机器",
       "title_en": "A silver spacecraft dives into an awakening alien machine",
@@ -3428,8 +3624,8 @@
       "highlight": "One paragraph describes the subject and scene, then a 15-second timeline written in blocks that start at 0–3s.",
       "highlight_zh": "先用一段话描述主体与场景，再按 0–3s 起头的时间块写 15 秒时间线。",
       "preview": {
-        "animated": "previews/x-2128634073547473099.webp",
-        "poster": "previews/x-2128634073547473099.jpg",
+        "animated": "previews/spacecraft-dives-alien-machine.webp",
+        "poster": "previews/spacecraft-dives-alien-machine.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/AllaAisling/status/2128634073547473099"
@@ -3437,7 +3633,9 @@
       "featured": null
     },
     {
-      "id": "x-2129471769249743234",
+      "id": "needle-felt-silk-road-caravan",
+      "source_platform": "x",
+      "source_post_id": "2129471769249743234",
       "title": "A needle-felt caravan across 11 Silk Road cities",
       "title_zh": "针毡骆驼商队穿越 11 座丝路古城",
       "title_en": "A needle-felt caravan across 11 Silk Road cities",
@@ -3464,8 +3662,8 @@
       "highlight": "A one-line style spec (needle-felt and wool miniature, 30 s, 24 fps), then a numbered list of 11 stops in a fixed east-to-west order, each with named landmarks.",
       "highlight_zh": "先用一行写风格规格（针毡羊毛微缩、30 秒、24fps），再按固定的东到西顺序编号列出 11 站，每站点名地标。",
       "preview": {
-        "animated": "previews/x-2129471769249743234.webp",
-        "poster": "previews/x-2129471769249743234.jpg",
+        "animated": "previews/needle-felt-silk-road-caravan.webp",
+        "poster": "previews/needle-felt-silk-road-caravan.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/doctorwasif/status/2129471769249743234"
@@ -3473,7 +3671,9 @@
       "featured": null
     },
     {
-      "id": "x-2128668385755992400",
+      "id": "steampunk-anime-promo",
+      "source_platform": "x",
+      "source_post_id": "2128668385755992400",
       "title": "A steampunk anime promo with narration",
       "title_zh": "带旁白的蒸汽朋克动画宣传片",
       "title_en": "A steampunk anime promo with narration",
@@ -3500,8 +3700,8 @@
       "highlight": "Style and format lines first, then time-ranged blocks (0:00–0:04 …), each with a heading, a visual paragraph and a quoted Narration line.",
       "highlight_zh": "先写风格和格式行，再用时间区间块（0:00–0:04 …）逐段写，每段有小标题、画面描述和一句带引号的旁白。",
       "preview": {
-        "animated": "previews/x-2128668385755992400.webp",
-        "poster": "previews/x-2128668385755992400.jpg",
+        "animated": "previews/steampunk-anime-promo.webp",
+        "poster": "previews/steampunk-anime-promo.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/maell55/status/2128668385755992400"
@@ -3509,7 +3709,9 @@
       "featured": null
     },
     {
-      "id": "x-2127559539738415615",
+      "id": "laundromat-dinner-date",
+      "source_platform": "x",
+      "source_post_id": "2127559539738415615",
       "title": "A laundromat mix-up turns into a dinner date",
       "title_zh": "洗衣店里的染色误会变成晚餐邀约",
       "title_en": "A laundromat mix-up turns into a dinner date",
@@ -3536,8 +3738,8 @@
       "highlight": "A Chinese prompt with named sections (global_caption, core_caption, format_and_structure, narrative_and_emotional_design): six shots with cut points at 5.0 to 23.0 s, in a 1994 romantic-comedy look.",
       "highlight_zh": "中文提示词，用命名分段（global_caption、core_caption、format_and_structure、narrative_and_emotional_design）：六个镜头，切点在 5.0 到 23.0 秒，1994 年浪漫喜剧质感。",
       "preview": {
-        "animated": "previews/x-2127559539738415615.webp",
-        "poster": "previews/x-2127559539738415615.jpg",
+        "animated": "previews/laundromat-dinner-date.webp",
+        "poster": "previews/laundromat-dinner-date.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/Kiber_Alla/status/2127559539738415615"
@@ -3545,7 +3747,9 @@
       "featured": null
     },
     {
-      "id": "x-2127593235941851405",
+      "id": "masked-king-velvet-throne",
+      "source_platform": "x",
+      "source_post_id": "2127593235941851405",
       "title": "A masked king on a velvet throne in a room of falling cash",
       "title_zh": "钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）",
       "title_en": "A masked king on a velvet throne in a room of falling cash",
@@ -3572,8 +3776,8 @@
       "highlight": "Eight shots cut on beat points (4.0 to 26.0 s) under the same section layout as the laundromat case; the author notes the reference images came from Midjourney v7.",
       "highlight_zh": "八个镜头按卡点切换（4.0 到 26.0 秒），分段结构与洗衣店案例相同；作者注明参考图来自 Midjourney v7。",
       "preview": {
-        "animated": "previews/x-2127593235941851405.webp",
-        "poster": "previews/x-2127593235941851405.jpg",
+        "animated": "previews/masked-king-velvet-throne.webp",
+        "poster": "previews/masked-king-velvet-throne.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/MaAyyoub/status/2127593235941851405"
@@ -3581,7 +3785,9 @@
       "featured": null
     },
     {
-      "id": "x-2127737483223826496",
+      "id": "room-walk-locked-outfit",
+      "source_platform": "x",
+      "source_post_id": "2127737483223826496",
       "title": "A confident room walk with a locked reference outfit",
       "title_zh": "锁定参考服装的自信室内走位",
       "title_en": "A confident room walk with a locked reference outfit",
@@ -3608,8 +3814,8 @@
       "highlight": "A header (Duration, Aspect ratio, Reference, Audio, Overall style), then GLOBAL CONTINUITY (setting and props); after the Reference line the body refers to the character by name instead of @图片1.",
       "highlight_zh": "先写头部（Duration、Aspect ratio、Reference、Audio、Overall style），再写 GLOBAL CONTINUITY（场景与道具）；Reference 之后正文一律用角色名，不再写 @图片1。",
       "preview": {
-        "animated": "previews/x-2127737483223826496.webp",
-        "poster": "previews/x-2127737483223826496.jpg",
+        "animated": "previews/room-walk-locked-outfit.webp",
+        "poster": "previews/room-walk-locked-outfit.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/johnAGI168/status/2127737483223826496"
@@ -3617,7 +3823,9 @@
       "featured": null
     },
     {
-      "id": "x-2128129144789594215",
+      "id": "doll-to-human-red-hair",
+      "source_platform": "x",
+      "source_post_id": "2128129144789594215",
       "title": "A doll-to-human transformation with a locked red-haired character",
       "title_zh": "手办娃娃变真人：锁定红发角色",
       "title_en": "A doll-to-human transformation with a locked red-haired character",
@@ -3644,8 +3852,8 @@
       "highlight": "Same director-prompt template; the Reference line also tells the model to ignore the three-view layout and grey background of the character sheet, and to switch outfits right after the tear-open moment.",
       "highlight_zh": "沿用同一导演提示词模板；Reference 行额外要求忽略角色卡的三视图分栏和灰底，并在撕衣之后严格切换服装。",
       "preview": {
-        "animated": "previews/x-2128129144789594215.webp",
-        "poster": "previews/x-2128129144789594215.jpg",
+        "animated": "previews/doll-to-human-red-hair.webp",
+        "poster": "previews/doll-to-human-red-hair.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/johnAGI168/status/2128129144789594215"
@@ -3653,7 +3861,9 @@
       "featured": null
     },
     {
-      "id": "x-2127860449534202061",
+      "id": "eyewitness-giant-ship-nyc",
+      "source_platform": "x",
+      "source_post_id": "2127860449534202061",
       "title": "Eyewitness phone footage of a giant ship over New York",
       "title_zh": "目击者手机拍下的纽约上空巨舰",
       "title_en": "Eyewitness phone footage of a giant ship over New York",
@@ -3680,8 +3890,8 @@
       "highlight": "Settings sit in a bracket before the prompt (30 s, 9:16, ship as Image 1, enhancer off); the Style line asks for five raw handheld phone videos with no grading.",
       "highlight_zh": "设置写在提示词前的括号里（30 秒、9:16、飞船作 Image 1、关闭增强）；Style 行要求五段无调色的手持手机视频。",
       "preview": {
-        "animated": "previews/x-2127860449534202061.webp",
-        "poster": "previews/x-2127860449534202061.jpg",
+        "animated": "previews/eyewitness-giant-ship-nyc.webp",
+        "poster": "previews/eyewitness-giant-ship-nyc.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/Nick_mmmAI/status/2127860449534202061"
@@ -3689,7 +3899,9 @@
       "featured": null
     },
     {
-      "id": "x-2128927343750025564",
+      "id": "rainy-countryside-train-station",
+      "source_platform": "x",
+      "source_post_id": "2128927343750025564",
       "title": "A rainy night at a countryside train station",
       "title_zh": "乡间小站的雨夜",
       "title_en": "A rainy night at a countryside train station",
@@ -3716,8 +3928,8 @@
       "highlight": "Labelled blocks STYLE, FORMAT and SCENE CONTEXT, then seven shots with timed cuts; the author's post calls it 30 seconds of anime with zero dialogue.",
       "highlight_zh": "用 STYLE、FORMAT、SCENE CONTEXT 三个标签块，再写七个定时切换的镜头；作者称其为 30 秒、无对白的动画。",
       "preview": {
-        "animated": "previews/x-2128927343750025564.webp",
-        "poster": "previews/x-2128927343750025564.jpg",
+        "animated": "previews/rainy-countryside-train-station.webp",
+        "poster": "previews/rainy-countryside-train-station.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/LudovicCreator/status/2128927343750025564"
@@ -3725,7 +3937,9 @@
       "featured": null
     },
     {
-      "id": "x-2128933879998451879",
+      "id": "retro-fashion-twelve-shots",
+      "source_platform": "x",
+      "source_post_id": "2128933879998451879",
       "title": "A twelve-shot retro fashion campaign with five models",
       "title_zh": "五位模特的十二镜头复古时装大片",
       "title_en": "A twelve-shot retro fashion campaign with five models",
@@ -3752,8 +3966,8 @@
       "highlight": "One opening sentence sets format and look, then @Image1 to @Image5 are assigned to five distinct fashion models, followed by 12 deliberately different shots.",
       "highlight_zh": "开头一句定格式与风格，再把 @Image1 到 @Image5 分给五位模特，随后写 12 个刻意各不相同的镜头。",
       "preview": {
-        "animated": "previews/x-2128933879998451879.webp",
-        "poster": "previews/x-2128933879998451879.jpg",
+        "animated": "previews/retro-fashion-twelve-shots.webp",
+        "poster": "previews/retro-fashion-twelve-shots.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/minuitIA/status/2128933879998451879"
@@ -3761,7 +3975,9 @@
       "featured": null
     },
     {
-      "id": "x-2127813168533762239",
+      "id": "selfie-shoot-forty-thousand-feet",
+      "source_platform": "x",
+      "source_post_id": "2127813168533762239",
       "title": "A selfie shoot at 40,000 feet",
       "title_zh": "万米高空的自拍拍摄",
       "title_en": "A selfie shoot at 40,000 feet",
@@ -3788,8 +4004,8 @@
       "highlight": "Too long for one post, so the author split it into Part 1 (references and the first 3 seconds) and Part 2 (cabin, pose, style); the two replies are joined here in order. It opens with per-image rules, for example that the woman must exactly match Image1.",
       "highlight_zh": "太长，作者拆成 Part 1（参考图与前 3 秒）和 Part 2（机舱、姿势、风格）两条回复；这里按顺序拼接。开头先按图写规则，例如女主必须与 Image1 完全一致。",
       "preview": {
-        "animated": "previews/x-2127813168533762239.webp",
-        "poster": "previews/x-2127813168533762239.jpg",
+        "animated": "previews/selfie-shoot-forty-thousand-feet.webp",
+        "poster": "previews/selfie-shoot-forty-thousand-feet.jpg",
         "width": 248,
         "height": 440,
         "clip_from": "https://x.com/hubert_adjetey/status/2127813168533762239"
@@ -3797,7 +4013,9 @@
       "featured": null
     },
     {
-      "id": "x-2128419327905046819",
+      "id": "pop-art-paper-collage",
+      "source_platform": "x",
+      "source_post_id": "2128419327905046819",
       "title": "A 30-second pop-art paper collage in motion",
       "title_zh": "30 秒波普拼贴动态图形",
       "title_en": "A 30-second pop-art paper collage in motion",
@@ -3824,8 +4042,8 @@
       "highlight": "Japanese; spec lines (30 s, 16:9), then Visual Style, Color (five named colours) and Material blocks that ask for a thick 3D paper-collage space rather than flat 2D.",
       "highlight_zh": "日文；先写规格（30 秒、16:9），再用 Visual Style、Color（五种指定颜色）、Material 三块要求做出有厚度的 3D 纸拼贴空间，而不是平面 2D。",
       "preview": {
-        "animated": "previews/x-2128419327905046819.webp",
-        "poster": "previews/x-2128419327905046819.jpg",
+        "animated": "previews/pop-art-paper-collage.webp",
+        "poster": "previews/pop-art-paper-collage.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/su_nagomi/status/2128419327905046819"
@@ -3833,7 +4051,9 @@
       "featured": null
     },
     {
-      "id": "x-2128631574497476751",
+      "id": "beast-girl-niji-still",
+      "source_platform": "x",
+      "source_post_id": "2128631574497476751",
       "title": "A beast-girl animated from a Niji still",
       "title_zh": "用 Niji 静帧驱动的兽族少女",
       "title_en": "A beast-girl animated from a Niji still",
@@ -3860,8 +4080,8 @@
       "highlight": "Image-to-video: the character comes from a Niji-made reference image; the prompt keeps face, hair, asymmetrical eyes, ears and colours fixed and lets the girl's actions trigger the forest's transformations.",
       "highlight_zh": "图生视频：角色来自 Niji 生成的参考图；提示词锁定脸、发型、左右不对称的眼睛、耳朵和配色，让少女的动作触发森林变形。",
       "preview": {
-        "animated": "previews/x-2128631574497476751.webp",
-        "poster": "previews/x-2128631574497476751.jpg",
+        "animated": "previews/beast-girl-niji-still.webp",
+        "poster": "previews/beast-girl-niji-still.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/su_nagomi/status/2128631574497476751"
@@ -3869,7 +4089,9 @@
       "featured": null
     },
     {
-      "id": "x-2129055603310125203",
+      "id": "shrine-festival-swordswoman",
+      "source_platform": "x",
+      "source_post_id": "2129055603310125203",
       "title": "A shrine-festival swordswoman against a masked dancer in 25 cuts",
       "title_zh": "神乐祭里的剑士对战黑面舞者（25 个切镜）",
       "title_en": "A shrine-festival swordswoman against a masked dancer in 25 cuts",
@@ -3896,8 +4118,8 @@
       "highlight": "[DECLARATION], [REFERENCE] and [CONDITION] sections; four images (two character sheets, a dancer sheet, a location photo as model) and 25 hard cuts at 1:1; the author notes the image inputs were swapped.",
       "highlight_zh": "分为 [DECLARATION]、[REFERENCE]、[CONDITION] 三段；四张图（两张角色卡、一张舞者卡、一张场景范本照）和 25 个硬切，1:1；作者注明图片输入做过替换。",
       "preview": {
-        "animated": "previews/x-2129055603310125203.webp",
-        "poster": "previews/x-2129055603310125203.jpg",
+        "animated": "previews/shrine-festival-swordswoman.webp",
+        "poster": "previews/shrine-festival-swordswoman.jpg",
         "width": 440,
         "height": 440,
         "clip_from": "https://x.com/ai_lifehack55/status/2129055603310125203"
@@ -3905,7 +4127,9 @@
       "featured": null
     },
     {
-      "id": "x-2126392321587720222",
+      "id": "midjourney-frame-seamless-loop",
+      "source_platform": "x",
+      "source_post_id": "2126392321587720222",
       "title": "A 30-second seamless loop that opens on a Midjourney frame",
       "title_zh": "从 Midjourney 画面起步的 30 秒无缝循环",
       "title_en": "A 30-second seamless loop that opens on a Midjourney frame",
@@ -3932,8 +4156,8 @@
       "highlight": "Starts with 'Use <<<image_1>>> as the opening frame and strict visual style reference' and asks for one continuous shot designed as a perfect loop; everything must stay clearly 2D and painted.",
       "highlight_zh": "开头写明把 <<<image_1>>> 作为开场画面和严格的风格参考，并要求一镜到底、首尾无缝循环；画面必须保持明确的 2D 手绘感。",
       "preview": {
-        "animated": "previews/x-2126392321587720222.webp",
-        "poster": "previews/x-2126392321587720222.jpg",
+        "animated": "previews/midjourney-frame-seamless-loop.webp",
+        "poster": "previews/midjourney-frame-seamless-loop.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/minuitIA/status/2126392321587720222"
@@ -3941,7 +4165,9 @@
       "featured": null
     },
     {
-      "id": "x-2127611809943450073",
+      "id": "ova-sci-fi-fight",
+      "source_platform": "x",
+      "source_post_id": "2127611809943450073",
       "title": "A late-1980s OVA sci-fi fight in 20 shots",
       "title_zh": "80 年代末 OVA 风科幻对战（20 个镜头）",
       "title_en": "A late-1980s OVA sci-fi fight in 20 shots",
@@ -3968,8 +4194,8 @@
       "highlight": "A settings line first (30 s, 1080p, audio on, prompt enhance off) with a reference map (pilot sheet, enemy sheet, location), then a STYLE FIRST paragraph before the shots. The prompt is in English but the spoken line is written in Japanese.",
       "highlight_zh": "先写设置行（30 秒、1080p、开声音、关闭 prompt enhance）和参考图对应（飞行员卡、敌人卡、场景），再用 STYLE FIRST 段定风格，然后写镜头。提示词是英文，但角色的台词用日文写。",
       "preview": {
-        "animated": "previews/x-2127611809943450073.webp",
-        "poster": "previews/x-2127611809943450073.jpg",
+        "animated": "previews/ova-sci-fi-fight.webp",
+        "poster": "previews/ova-sci-fi-fight.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/Iancu_ai/status/2127611809943450073"
@@ -3977,7 +4203,9 @@
       "featured": null
     },
     {
-      "id": "x-2127750955588571286",
+      "id": "stone-beast-downtown-rampage",
+      "source_platform": "x",
+      "source_post_id": "2127750955588571286",
       "title": "A stone beast rampages through a downtown intersection",
       "title_zh": "石兽冲进市中心十字路口",
       "title_en": "A stone beast rampages through a downtown intersection",
@@ -4004,8 +4232,8 @@
       "highlight": "A [Generation Goal] paragraph summarises the whole fight, then nine named beats (BREAKTHROUGH, SMASH, SWIPE, FIRST BREATH, THROW, VOLLEY, BEAM CLASH, FINISH, AFTERMATH) across 0–30 s.",
       "highlight_zh": "先用 [Generation Goal] 段概括整场战斗，再把 0–30 秒分成九个带名字的节拍（BREAKTHROUGH、SMASH、SWIPE、FIRST BREATH、THROW、VOLLEY、BEAM CLASH、FINISH、AFTERMATH）。",
       "preview": {
-        "animated": "previews/x-2127750955588571286.webp",
-        "poster": "previews/x-2127750955588571286.jpg",
+        "animated": "previews/stone-beast-downtown-rampage.webp",
+        "poster": "previews/stone-beast-downtown-rampage.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/0kncn/status/2127750955588571286"
@@ -4013,7 +4241,9 @@
       "featured": null
     },
     {
-      "id": "x-2127854969743352141",
+      "id": "wizard-vs-red-wraith",
+      "source_platform": "x",
+      "source_post_id": "2127854969743352141",
       "title": "A wizard against a red wraith in a twilight meadow",
       "title_zh": "暮色草地上的法师对红色幽灵",
       "title_en": "A wizard against a red wraith in a twilight meadow",
@@ -4040,8 +4270,8 @@
       "highlight": "A header sets genre, 16:9, about 15 s and two 7.5-second shots; a CHARACTERS block says to lock them with reference images, and the same characters, location and grade are required in both shots.",
       "highlight_zh": "头部先写类型、16:9、约 15 秒和两个 7.5 秒镜头；CHARACTERS 段写明用参考图锁定角色，两个镜头必须保持相同角色、场景和调色。",
       "preview": {
-        "animated": "previews/x-2127854969743352141.webp",
-        "poster": "previews/x-2127854969743352141.jpg",
+        "animated": "previews/wizard-vs-red-wraith.webp",
+        "poster": "previews/wizard-vs-red-wraith.jpg",
         "width": 440,
         "height": 248,
         "clip_from": "https://x.com/0xKiriKev/status/2127854969743352141"

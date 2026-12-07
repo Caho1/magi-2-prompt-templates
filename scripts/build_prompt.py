@@ -9,7 +9,7 @@ Usage examples:
   python3 scripts/build_prompt.py --validate-dataset
   python3 scripts/build_prompt.py --render-markdown
   python3 scripts/build_prompt.py --list-cases --category audio-dialogue
-  python3 scripts/build_prompt.py --show-case x-2125373412910747712
+  python3 scripts/build_prompt.py --show-case fpv-dinosaur-flight
   python3 scripts/build_prompt.py --validate-cases
   python3 scripts/build_prompt.py --render-cases
 """
@@ -52,7 +52,10 @@ def load_cases() -> dict:
 
 REQUIRED_CASE_FIELDS = (
     "id", "title", "category", "prompt", "source_type", "source_url", "author", "highlight",
+    "source_platform", "source_post_id",
 )
+CASE_ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+CASE_ID_MAX = 50
 
 
 def validate_cases(cdata: dict) -> int:
@@ -68,6 +71,9 @@ def validate_cases(cdata: dict) -> int:
                 errors += 1
         if cid in seen:
             print(f"[ERROR] duplicate case id: {cid}")
+            errors += 1
+        if cid and (not CASE_ID_RE.match(cid) or len(cid) > CASE_ID_MAX):
+            print(f"[ERROR] {cid}: id must be lowercase kebab-case (a-z, 0-9, hyphens), at most {CASE_ID_MAX} characters")
             errors += 1
         seen.add(cid)
         if item.get("category") not in valid_cats:

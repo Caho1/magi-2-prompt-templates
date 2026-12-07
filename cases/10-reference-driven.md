@@ -13,25 +13,25 @@ Prompts that assign roles to uploaded images, video and audio.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127737483223826496.md"><img src="../previews/x-2127737483223826496.webp" width="82" height="146" alt="锁定参考服装的自信室内走位"></a><br><a href="../cases/x-2127737483223826496.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128129144789594215.md"><img src="../previews/x-2128129144789594215.webp" width="82" height="146" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="../cases/x-2128129144789594215.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125811630210777235.md"><img src="../previews/x-2125811630210777235.webp" width="260" alt="跨镜头保持赛车与车手一致"></a><br><a href="../cases/x-2125811630210777235.md"><b>跨镜头保持赛车与车手一致</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/room-walk-locked-outfit.md"><img src="../previews/room-walk-locked-outfit.webp" width="82" height="146" alt="锁定参考服装的自信室内走位"></a><br><a href="../cases/room-walk-locked-outfit.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/doll-to-human-red-hair.md"><img src="../previews/doll-to-human-red-hair.webp" width="82" height="146" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="../cases/doll-to-human-red-hair.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/feet-on-the-ground.md"><img src="../previews/feet-on-the-ground.webp" width="260" alt="Feet on the Ground：用原片做运动参考"></a><br><a href="../cases/feet-on-the-ground.md"><b>Feet on the Ground：用原片做运动参考</b></a><br><sub>18s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125811634476306885.md"><img src="../previews/x-2125811634476306885.webp" width="260" alt="Feet on the Ground：用原片做运动参考"></a><br><a href="../cases/x-2125811634476306885.md"><b>Feet on the Ground：用原片做运动参考</b></a><br><sub>18s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2127813168533762239.md"><img src="../previews/x-2127813168533762239.webp" width="82" height="146" alt="万米高空的自拍拍摄"></a><br><a href="../cases/x-2127813168533762239.md"><b>万米高空的自拍拍摄</b></a><br><sub>15s · 9:16 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-04.md"><img src="../previews/higgsfield-guide-04.webp" width="260" alt="用图片参考做产品片"></a><br><a href="../cases/higgsfield-guide-04.md"><b>用图片参考做产品片</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/race-car-and-driver-match.md"><img src="../previews/race-car-and-driver-match.webp" width="260" alt="跨镜头保持赛车与车手一致"></a><br><a href="../cases/race-car-and-driver-match.md"><b>跨镜头保持赛车与车手一致</b></a><br><sub>时长未写 · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/selfie-shoot-forty-thousand-feet.md"><img src="../previews/selfie-shoot-forty-thousand-feet.webp" width="82" height="146" alt="万米高空的自拍拍摄"></a><br><a href="../cases/selfie-shoot-forty-thousand-feet.md"><b>万米高空的自拍拍摄</b></a><br><sub>15s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/copied-camera-move-music.md"><img src="../previews/copied-camera-move-music.webp" width="260" alt="复刻运镜 + 上传音乐"></a><br><a href="../cases/copied-camera-move-music.md"><b>复刻运镜 + 上传音乐</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/higgsfield-guide-06.md"><img src="../previews/higgsfield-guide-06.webp" width="260" alt="复刻运镜 + 上传音乐"></a><br><a href="../cases/higgsfield-guide-06.md"><b>复刻运镜 + 上传音乐</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-reference-24.md"><img src="../previews/runware-reference-24.webp" width="82" height="146" alt="用三张参考图拼出旅行 vlog"></a><br><a href="../cases/runware-reference-24.md"><b>用三张参考图拼出旅行 vlog</b></a><br><sub>10s · 9:16 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/runware-video-36.md"><img src="../previews/runware-video-36.webp" width="82" height="146" alt="沿用视频里的动作，换人换地点"></a><br><a href="../cases/runware-video-36.md"><b>沿用视频里的动作，换人换地点</b></a><br><sub>6s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/product-image-references.md"><img src="../previews/product-image-references.webp" width="260" alt="用图片参考做产品片"></a><br><a href="../cases/product-image-references.md"><b>用图片参考做产品片</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/routine-video-new-person.md"><img src="../previews/routine-video-new-person.webp" width="82" height="146" alt="沿用视频里的动作，换人换地点"></a><br><a href="../cases/routine-video-new-person.md"><b>沿用视频里的动作，换人换地点</b></a><br><sub>6s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/travel-vlog-three-references.md"><img src="../previews/travel-vlog-three-references.webp" width="82" height="146" alt="用三张参考图拼出旅行 vlog"></a><br><a href="../cases/travel-vlog-three-references.md"><b>用三张参考图拼出旅行 vlog</b></a><br><sub>10s · 9:16 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
 ## 案例 · Cases
 
-### 1. [锁定参考服装的自信室内走位 · A confident room walk with a locked reference outfit](./x-2127737483223826496.md)
+### 1. [锁定参考服装的自信室内走位 · A confident room walk with a locked reference outfit](./room-walk-locked-outfit.md)
 
 `15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 25 赞 · 18 收藏 · 3,498 浏览（2026-12-07 查看）
 
@@ -106,9 +106,9 @@ Negative:
 
 </details>
 
-[单页 · Case page](./x-2127737483223826496.md) · [原帖 · Source](https://x.com/johnAGI168/status/2127737483223826496)
+[单页 · Case page](./room-walk-locked-outfit.md) · [原帖 · Source](https://x.com/johnAGI168/status/2127737483223826496)
 
-### 2. [手办娃娃变真人：锁定红发角色 · A doll-to-human transformation with a locked red-haired character](./x-2128129144789594215.md)
+### 2. [手办娃娃变真人：锁定红发角色 · A doll-to-human transformation with a locked red-haired character](./doll-to-human-red-hair.md)
 
 `20s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 23 赞 · 12 收藏 · 7,012 浏览（2026-12-07 查看）
 
@@ -175,9 +175,92 @@ Negative:
 
 </details>
 
-[单页 · Case page](./x-2128129144789594215.md) · [原帖 · Source](https://x.com/johnAGI168/status/2128129144789594215)
+[单页 · Case page](./doll-to-human-red-hair.md) · [原帖 · Source](https://x.com/johnAGI168/status/2128129144789594215)
 
-### 3. [跨镜头保持赛车与车手一致 · Matching a race car and driver across shots](./x-2125811630210777235.md)
+### 3. [Feet on the Ground：用原片做运动参考 · Feet on the Ground](./feet-on-the-ground.md)
+
+`18s · 16:9 · 参考驱动 · 英文提示词` · 官方关联账号 · X · @magiai_hq · 2 赞 · 2 收藏 · 677 浏览（2026-12-07 查看）
+
+官方关联账号 @magiai_hq 的帖子。18 秒动画风城市片段，以上传的原片作运动参考；先写总体要求，再给八个时间戳。
+
+<sub>Post from the official-linked @magiai_hq account. An 18 s anime city clip that uses an uploaded original video as the motion reference; an Overall Requirements block, then eight timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（4,406 字符）</summary>
+
+```text
+Overall Requirements
+Create an 18-second, 16:9, 1080p anime-style city video, using the uploaded original as the motion reference for the first half's screen assembly and turn-forward push.
+
+The corrected version's most important requirements: after the bloom transition, the camera must always remain at ground-level walking perspective, and the city must contain clearly visible people with feet on the ground.
+
+No camera rising into the sky, flying, aerial shots, or rooftop overviews; no floating people.
+
+Scene
+A lived-in modern Japanese city street. Warm golden late-afternoon sun, blue sky with white clouds; streetfront shops, cafe terraces, residential buildings, roadside trees, street lamps, benches, bicycle racks, curbs, and sidewalks.
+
+Refined anime hand-painted backgrounds with clean linework and color blocks, soft cel shading.
+
+The street holds a moderate number of adults walking, chatting, waiting to cross, plus a few slow-moving vehicles — full and orderly. No empty streets, no empty plazas.
+
+People
+Once the full streetscape appears, 2–3 adult pedestrians are clearly visible in near-to-mid shots, walking normally on the paved sidewalk, with about 6–10 more passersby active naturally to the sides and in the distance.
+
+Figures follow street perspective; the weight-bearing foot plants truly on the sidewalk or crosswalk surface with no gap between sole and ground, a stable contact shadow underfoot, and natural stepping, weight shifts, and body bounce.
+
+People may scatter naturally — not lined up in a row, no cloned figures, no foot-sliding or floating, no spawning mid-air or dropping from the sky.
+
+The people belong to the scene: some pedestrians are already visible in the earlier city screens; after the transition they still walk naturally in the same ground space.
+
+Timeline
+0–0.3s
+Pure black space.
+
+0.3–2s
+The trapezoid screens of the city sidewalk appear from near to far, keeping the reference's block-by-block assembly rhythm.
+
+2–4.7s
+Rectangular city screens appear one after another on both sides, showing shops, trees, curbs, and walking pedestrians. The camera pushes forward along the curve.
+
+4.7–6.9s
+The upper screens gradually enclose into an incomplete vault; black seams and grids visible.
+
+6.9–10s
+The camera keeps moving through the city-screen tunnel, keeping the original's slight turn but gradually returning to level view. The screens already hold a coherent ground-level streetscape with pedestrians — not an empty city.
+
+10–10.9s
+A soft white-gold bloom spreads along the screen borders, swallowing the black seams; the dividing frames begin to dissolve.
+
+10.9–11.8s
+As the bloom recedes, all grids, frames, tunnel shell, and the central black hole vanish completely; the screen floor seamlessly becomes a real continuous sidewalk, and the image opens into a complete, undivided city streetscape.
+
+Keep the same street, the same people, and the same light as before the transition. No hard cut.
+
+11.8–18s
+The camera sits on the sidewalk at an average adult eye height about 1.5 m above ground, dollying forward at walking pace over the flat pavement. Fixed rig height, level lens, stable horizon.
+
+The near pavement and crisp curb stay visible along the bottom; shops and pedestrians to both sides; extended streets and buildings in mid-to-far view.
+
+2–3 near-to-mid pedestrians fully in frame with feet clearly grounded; other passersby walking, chatting, waiting to cross at the sides. Normal parallax between foreground pedestrians and the street; people must not suddenly enlarge or float.
+
+Show the full streetscape for at least 6 seconds and end on a lively city at ground level — no fade to black.
+
+Final Scene Requirements
+"Complete scene" means an undivided, grid-free, continuous street space — not an aerial panorama looking down over the whole city.
+
+The ending absolutely must not rise up, pull to rooftop height, cross over roofs, or fly out to the river or mid-air. Always at sidewalk height.
+
+Feet-on-ground contact, stable contact shadows, and natural gait are the highest priority.
+
+Forbidden
+Forests, live-action photographic style, floating people, airborne feet, lost contact shadows, foot-sliding, limb deformation, empty uninhabited cities, huge empty lots, aerial cameras, rooftop overviews, camera rising or descending, residual black grid or tunnel after the bloom, overexposed white ending, subtitles, logos, watermarks.
+```
+
+</details>
+
+[单页 · Case page](./feet-on-the-ground.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811634476306885)
+
+### 4. [跨镜头保持赛车与车手一致 · Matching a race car and driver across shots](./race-car-and-driver-match.md)
 
 `时长未写 · 16:9 · 参考驱动 · 英文提示词` · 官方关联账号 · X · @magiai_hq · 2 赞 · 3 收藏 · 1,156 浏览（2026-12-07 查看）
 
@@ -281,92 +364,9 @@ Subject appearance changes, body deformation, livery color change, wheel changes
 
 </details>
 
-[单页 · Case page](./x-2125811630210777235.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811630210777235)
+[单页 · Case page](./race-car-and-driver-match.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811630210777235)
 
-### 4. [Feet on the Ground：用原片做运动参考 · Feet on the Ground](./x-2125811634476306885.md)
-
-`18s · 16:9 · 参考驱动 · 英文提示词` · 官方关联账号 · X · @magiai_hq · 2 赞 · 2 收藏 · 677 浏览（2026-12-07 查看）
-
-官方关联账号 @magiai_hq 的帖子。18 秒动画风城市片段，以上传的原片作运动参考；先写总体要求，再给八个时间戳。
-
-<sub>Post from the official-linked @magiai_hq account. An 18 s anime city clip that uses an uploaded original video as the motion reference; an Overall Requirements block, then eight timestamps.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（4,406 字符）</summary>
-
-```text
-Overall Requirements
-Create an 18-second, 16:9, 1080p anime-style city video, using the uploaded original as the motion reference for the first half's screen assembly and turn-forward push.
-
-The corrected version's most important requirements: after the bloom transition, the camera must always remain at ground-level walking perspective, and the city must contain clearly visible people with feet on the ground.
-
-No camera rising into the sky, flying, aerial shots, or rooftop overviews; no floating people.
-
-Scene
-A lived-in modern Japanese city street. Warm golden late-afternoon sun, blue sky with white clouds; streetfront shops, cafe terraces, residential buildings, roadside trees, street lamps, benches, bicycle racks, curbs, and sidewalks.
-
-Refined anime hand-painted backgrounds with clean linework and color blocks, soft cel shading.
-
-The street holds a moderate number of adults walking, chatting, waiting to cross, plus a few slow-moving vehicles — full and orderly. No empty streets, no empty plazas.
-
-People
-Once the full streetscape appears, 2–3 adult pedestrians are clearly visible in near-to-mid shots, walking normally on the paved sidewalk, with about 6–10 more passersby active naturally to the sides and in the distance.
-
-Figures follow street perspective; the weight-bearing foot plants truly on the sidewalk or crosswalk surface with no gap between sole and ground, a stable contact shadow underfoot, and natural stepping, weight shifts, and body bounce.
-
-People may scatter naturally — not lined up in a row, no cloned figures, no foot-sliding or floating, no spawning mid-air or dropping from the sky.
-
-The people belong to the scene: some pedestrians are already visible in the earlier city screens; after the transition they still walk naturally in the same ground space.
-
-Timeline
-0–0.3s
-Pure black space.
-
-0.3–2s
-The trapezoid screens of the city sidewalk appear from near to far, keeping the reference's block-by-block assembly rhythm.
-
-2–4.7s
-Rectangular city screens appear one after another on both sides, showing shops, trees, curbs, and walking pedestrians. The camera pushes forward along the curve.
-
-4.7–6.9s
-The upper screens gradually enclose into an incomplete vault; black seams and grids visible.
-
-6.9–10s
-The camera keeps moving through the city-screen tunnel, keeping the original's slight turn but gradually returning to level view. The screens already hold a coherent ground-level streetscape with pedestrians — not an empty city.
-
-10–10.9s
-A soft white-gold bloom spreads along the screen borders, swallowing the black seams; the dividing frames begin to dissolve.
-
-10.9–11.8s
-As the bloom recedes, all grids, frames, tunnel shell, and the central black hole vanish completely; the screen floor seamlessly becomes a real continuous sidewalk, and the image opens into a complete, undivided city streetscape.
-
-Keep the same street, the same people, and the same light as before the transition. No hard cut.
-
-11.8–18s
-The camera sits on the sidewalk at an average adult eye height about 1.5 m above ground, dollying forward at walking pace over the flat pavement. Fixed rig height, level lens, stable horizon.
-
-The near pavement and crisp curb stay visible along the bottom; shops and pedestrians to both sides; extended streets and buildings in mid-to-far view.
-
-2–3 near-to-mid pedestrians fully in frame with feet clearly grounded; other passersby walking, chatting, waiting to cross at the sides. Normal parallax between foreground pedestrians and the street; people must not suddenly enlarge or float.
-
-Show the full streetscape for at least 6 seconds and end on a lively city at ground level — no fade to black.
-
-Final Scene Requirements
-"Complete scene" means an undivided, grid-free, continuous street space — not an aerial panorama looking down over the whole city.
-
-The ending absolutely must not rise up, pull to rooftop height, cross over roofs, or fly out to the river or mid-air. Always at sidewalk height.
-
-Feet-on-ground contact, stable contact shadows, and natural gait are the highest priority.
-
-Forbidden
-Forests, live-action photographic style, floating people, airborne feet, lost contact shadows, foot-sliding, limb deformation, empty uninhabited cities, huge empty lots, aerial cameras, rooftop overviews, camera rising or descending, residual black grid or tunnel after the bloom, overexposed white ending, subtitles, logos, watermarks.
-```
-
-</details>
-
-[单页 · Case page](./x-2125811634476306885.md) · [原帖 · Source](https://x.com/magiai_hq/status/2125811634476306885)
-
-### 5. [万米高空的自拍拍摄 · A selfie shoot at 40,000 feet](./x-2127813168533762239.md)
+### 5. [万米高空的自拍拍摄 · A selfie shoot at 40,000 feet](./selfie-shoot-forty-thousand-feet.md)
 
 `15s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @hubert_adjetey · 2 赞 · 0 收藏 · 294 浏览（2026-12-07 查看）
 
@@ -409,9 +409,38 @@ Strict consistency rules: Never mix the identities of the woman and the man. Ima
 
 </details>
 
-[单页 · Case page](./x-2127813168533762239.md) · [原帖 · Source](https://x.com/hubert_adjetey/status/2127813168533762239)
+[单页 · Case page](./selfie-shoot-forty-thousand-feet.md) · [原帖 · Source](https://x.com/hubert_adjetey/status/2127813168533762239)
 
-### 6. [用图片参考做产品片 · Product With Image References](./higgsfield-guide-04.md)
+### 6. [复刻运镜 + 上传音乐 · Copied Camera Move With Uploaded Music](./copied-camera-move-music.md)
+
+`10s · 16:9 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
+
+Higgsfield 指南：一个视频参考 + 一个音频参考。视频参考只负责镜头路径，音乐节拍写成具体时间，让运动卡在音乐上。
+
+<sub>Higgsfield guide: one video reference plus one audio reference. Guide says: The video reference is limited to the camera path, and the music’s beats are written out as times, so the motion lands on the track.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,225 字符）</summary>
+
+```text
+REFERENCES: video 1 is the reference for the camera movement only: copy its camera path, height, speed and timing: 0.0s to 5.0s a fast, low glide straight forward close above the ground; 5.0s to 10.0s a smooth rise upward while tilting down, ending high above, looking down along the path. Do not copy its road, trees, fields, light or colors. Audio 1 is the soundtrack: use the uploaded music as it is from 0.0s to the end; add no other music, no sound effects and no voices.
+RHYTHM: the music is 96 BPM, one beat every 0.625 seconds (0.0s, 0.625s, 1.25s, 1.875s, 2.5s ...), with the drop at exactly 5.0s; the passing elements, the lights and the change of movement land on these beats.
+NEW SCENE: a bird skimming a fast river in a rocky forest gorge in the morning, then rising above the forest.
+LOCATION MAP: on the right, close to the camera and filling the right third of the frame, a steep bank of mossy boulders and overhanging branches; on the left, open and deeper: clear rushing green water with white riffles, the far bank with tall pines in thin mist; far ahead the gorge opens toward mountains.
+FLIGHT TIMING:
+0.0s to 5.0s: the camera skims fast about 1 meter above the water, hugging the right bank about 1 meter away, the vanishing point at about x 40%; a boulder or a branch rushes past on every beat, droplets sparkling.
+5.0s: on the drop, a burst of white spray from the rapids catches a beam of sunlight as the camera swoops upward.
+5.0s to 10.0s: it rises above the pine canopy while tilting down, ending high over the gorge: the river winding below in a silver line, a tall waterfall ahead and blue mountains on the horizon.
+LIGHT: fresh morning sun breaking through mist in soft beams, deep greens, silver water.
+CAMERA AND LENS: professional digital cinema camera look, wide lens (about 84-degree field of view), one continuous take, no cuts, no zoom; asymmetric framing, never centered or mirrored: the camera flies close to one side, the vanishing point sits off-center, and a slight bank of about 6 degrees tilts the horizon like a flying bird.
+POSITIVE LOCKS: one continuous take; the path goes straight ahead without turning; nothing is mirrored; no text, no signs with letters, no logos anywhere.
+```
+
+</details>
+
+[单页 · Case page](./copied-camera-move-music.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+
+### 7. [用图片参考做产品片 · Product With Image References](./product-image-references.md)
 
 `10s · 16:9 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
 
@@ -440,57 +469,9 @@ POSITIVE LOCKS: the same SOLARIO bottle, glass, liquid level, cap and label in e
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-04.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./product-image-references.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 7. [复刻运镜 + 上传音乐 · Copied Camera Move With Uploaded Music](./higgsfield-guide-06.md)
-
-`10s · 16:9 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog)
-
-Higgsfield 指南：一个视频参考 + 一个音频参考。视频参考只负责镜头路径，音乐节拍写成具体时间，让运动卡在音乐上。
-
-<sub>Higgsfield guide: one video reference plus one audio reference. Guide says: The video reference is limited to the camera path, and the music’s beats are written out as times, so the motion lands on the track.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（2,225 字符）</summary>
-
-```text
-REFERENCES: video 1 is the reference for the camera movement only: copy its camera path, height, speed and timing: 0.0s to 5.0s a fast, low glide straight forward close above the ground; 5.0s to 10.0s a smooth rise upward while tilting down, ending high above, looking down along the path. Do not copy its road, trees, fields, light or colors. Audio 1 is the soundtrack: use the uploaded music as it is from 0.0s to the end; add no other music, no sound effects and no voices.
-RHYTHM: the music is 96 BPM, one beat every 0.625 seconds (0.0s, 0.625s, 1.25s, 1.875s, 2.5s ...), with the drop at exactly 5.0s; the passing elements, the lights and the change of movement land on these beats.
-NEW SCENE: a bird skimming a fast river in a rocky forest gorge in the morning, then rising above the forest.
-LOCATION MAP: on the right, close to the camera and filling the right third of the frame, a steep bank of mossy boulders and overhanging branches; on the left, open and deeper: clear rushing green water with white riffles, the far bank with tall pines in thin mist; far ahead the gorge opens toward mountains.
-FLIGHT TIMING:
-0.0s to 5.0s: the camera skims fast about 1 meter above the water, hugging the right bank about 1 meter away, the vanishing point at about x 40%; a boulder or a branch rushes past on every beat, droplets sparkling.
-5.0s: on the drop, a burst of white spray from the rapids catches a beam of sunlight as the camera swoops upward.
-5.0s to 10.0s: it rises above the pine canopy while tilting down, ending high over the gorge: the river winding below in a silver line, a tall waterfall ahead and blue mountains on the horizon.
-LIGHT: fresh morning sun breaking through mist in soft beams, deep greens, silver water.
-CAMERA AND LENS: professional digital cinema camera look, wide lens (about 84-degree field of view), one continuous take, no cuts, no zoom; asymmetric framing, never centered or mirrored: the camera flies close to one side, the vanishing point sits off-center, and a slight bank of about 6 degrees tilts the horizon like a flying bird.
-POSITIVE LOCKS: one continuous take; the path goes straight ahead without turning; nothing is mirrored; no text, no signs with letters, no logos anywhere.
-```
-
-</details>
-
-[单页 · Case page](./higgsfield-guide-06.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
-
-### 8. [用三张参考图拼出旅行 vlog · A travel vlog assembled from three references](./runware-reference-24.md)
-
-`10s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
-
-Runware 参考图示例：三张图各管一件事（脸和服装 / 背包 / 夜市地点），并各带一句“keep ...”；最后再加一句台词。
-
-<sub>Runware reference-images example: each of three images gets one job (face and outfit / backpack / night-market location) and a 'keep ...' clause; a quoted line is added on top.</sub>
-
-<details>
-<summary>提示词原文 · Prompt（557 字符）</summary>
-
-```text
-The woman in Image 1 wears the backpack in Image 2 and walks through the night market in Image 3. Keep her face, hair and outfit from Image 1, the color, buckles and shape of the backpack from Image 2, and the stalls and lanterns from Image 3. Handheld vlog camera moving backward in front of her at chest height. She looks around at the stalls, then turns to the camera and says in a bright, casual American voice: "Okay, this is where I'm eating tonight." Warm lantern light. Audio: her voice, sizzling grills, busy market chatter, no music, no subtitles.
-```
-
-</details>
-
-[单页 · Case page](./runware-reference-24.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/reference-images)
-
-### 9. [沿用视频里的动作，换人换地点 · The routine from the video, a new person, a new place](./runware-video-36.md)
+### 8. [沿用视频里的动作，换人换地点 · The routine from the video, a new person, a new place](./routine-video-new-person.md)
 
 `6s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -507,9 +488,28 @@ Take the routine, its timing and the full-body framing from Video 1. The person 
 
 </details>
 
-[单页 · Case page](./runware-video-36.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/video-and-audio-references)
+[单页 · Case page](./routine-video-new-person.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/video-and-audio-references)
 
-### 10. [用人物参考保持主持人一致 · Consistent Presenter From Person References](./higgsfield-guide-05.md)
+### 9. [用三张参考图拼出旅行 vlog · A travel vlog assembled from three references](./travel-vlog-three-references.md)
+
+`10s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
+
+Runware 参考图示例：三张图各管一件事（脸和服装 / 背包 / 夜市地点），并各带一句“keep ...”；最后再加一句台词。
+
+<sub>Runware reference-images example: each of three images gets one job (face and outfit / backpack / night-market location) and a 'keep ...' clause; a quoted line is added on top.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（557 字符）</summary>
+
+```text
+The woman in Image 1 wears the backpack in Image 2 and walks through the night market in Image 3. Keep her face, hair and outfit from Image 1, the color, buckles and shape of the backpack from Image 2, and the stalls and lanterns from Image 3. Handheld vlog camera moving backward in front of her at chest height. She looks around at the stalls, then turns to the camera and says in a bright, casual American voice: "Okay, this is where I'm eating tonight." Warm lantern light. Audio: her voice, sizzling grills, busy market chatter, no music, no subtitles.
+```
+
+</details>
+
+[单页 · Case page](./travel-vlog-three-references.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/reference-images)
+
+### 10. [用人物参考保持主持人一致 · Consistent Presenter From Person References](./consistent-presenter-references.md)
 
 `10s · 9:16 · 参考驱动 · 英文提示词` · 官方合作方 · Higgsfield · Higgsfield (blog) · 无预览
 
@@ -541,9 +541,9 @@ POSITIVE LOCKS: the same face, hair, makeup and outfit as in the references for 
 
 </details>
 
-[单页 · Case page](./higgsfield-guide-05.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
+[单页 · Case page](./consistent-presenter-references.md) · [原帖 · Source](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work)
 
-### 11. [参考视频复刻运镜：香水商业摄影（15s 竖屏） · Clone a reference video's camera move: perfume commercial (15s vertical)](./woshipm-perfume-camera-move-clone.md)
+### 11. [参考视频复刻运镜：香水商业摄影（15s 竖屏） · Clone a reference video's camera move: perfume commercial (15s vertical)](./perfume-camera-move-clone.md)
 
 `15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · 人人都是产品经理 · 阿真Irene (人人都是产品经理) · 无预览
 
@@ -570,7 +570,7 @@ POSITIVE LOCKS: the same face, hair, makeup and outfit as in the references for 
 
 </details>
 
-[单页 · Case page](./woshipm-perfume-camera-move-clone.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
+[单页 · Case page](./perfume-camera-move-clone.md) · [原帖 · Source](https://www.woshipm.com/ai/6500961.html)
 
 ## 起始模板 · Starter templates
 
