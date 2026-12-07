@@ -23,7 +23,7 @@ Smooth aerial tracking shot following a red vintage passenger train crossing a t
 - **Best for:** Anime shorts, music visualizers, stylized teasers
 
 ```text
-Hand-drawn 2D cel-shaded anime scene with crisp ink linework and warm painted sunset clouds: a young courier rides a turquoise bicycle downhill along a steep seaside town street overlooking the glittering orange ocean, wind whipping her canvas jacket and delivery satchel. Audio: crisp bicycle freewheel clicking, gulls crying in the distance, warm ocean breeze, gentle acoustic guitar strum. Constraints: pure 2D cel animation, no 3D CGI shading, no photorealistic lens blur.
+Hand-drawn 2D cel-shaded anime wide tracking shot with crisp ink linework and warm painted sunset clouds: a young courier rides a turquoise bicycle downhill along a steep seaside town street overlooking the glittering orange ocean, wind whipping her canvas jacket and delivery satchel. Audio: crisp bicycle freewheel clicking, gulls crying in the distance, warm ocean breeze, gentle acoustic guitar strum. Constraints: pure 2D cel animation, no 3D CGI shading, no photorealistic lens blur.
 ```
 
 **Why it works:** Explicitly excludes photorealistic lens terms to keep pure 2D cel-shaded consistency.
@@ -56,7 +56,7 @@ Authentic 16mm Kodak film documentary medium shot with subtle organic grain and 
 - **Best for:** Playful brand shorts, stylized social loops
 
 ```text
-Tactile handcrafted clay and wool-felt stop-motion animation at 12fps aesthetic, warm miniature studio lighting with shallow tilt-shift focus: a tiny felt baker pulls a tray of miniature golden croissants from a brick clay oven as soft cotton-ball steam puffs upward. Audio: playful wooden oven door creak, tiny cheerful bell ding, soft cozy kitchen crackle, light plucked ukulele note.
+Locked medium close-up of tactile handcrafted clay and wool-felt stop-motion animation at 12fps aesthetic, warm miniature studio lighting with shallow tilt-shift focus: a tiny felt baker pulls a tray of miniature golden croissants from a brick clay oven as soft cotton-ball steam puffs upward. Audio: playful wooden oven door creak, tiny cheerful bell ding, soft cozy kitchen crackle, light plucked ukulele note.
 ```
 
 **Why it works:** Calling out '12fps aesthetic' and physical materials ('clay and wool-felt') gives unmistakable miniature charm.
