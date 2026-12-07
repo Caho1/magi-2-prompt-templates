@@ -18,9 +18,9 @@
 <td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/higgsfield-guide-01.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="260" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -112,7 +112,7 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -137,8 +137,8 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 </tr>
 </table>
 
@@ -150,7 +150,7 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例�
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="里斯本老电车上的猫"></a><br><a href="./cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 </table>

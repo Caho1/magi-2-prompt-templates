@@ -13,7 +13,7 @@ Physical comedy, sketches and multi-location gag sequences.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2126127498358649073.md"><img src="../previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="../cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126127498358649073.md"><img src="../previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="../cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126304231179309362.md"><img src="../previews/x-2126304231179309362.webp" width="260" alt="里斯本老电车上的猫"></a><br><a href="../cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125909905882415605.md"><img src="../previews/x-2125909905882415605.webp" width="260" alt="三兄弟遇上醉拳师父"></a><br><a href="../cases/x-2125909905882415605.md"><b>三兄弟遇上醉拳师父</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
@@ -37,7 +37,7 @@ Physical comedy, sketches and multi-location gag sequences.
 
 ### 1. [婚宴大厅里的飞镖与箭一镜到底 · Dart and arrow trend at a wedding banquet](./x-2126127498358649073.md)
 
-`30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @VeraVCreates · 171 赞 · 30 收藏 · 65,472 浏览（2026-12-07 查看）
+`30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @VeraVCreates · 171 赞 · 30 收藏 · 65,472 浏览（2026-12-07 查看）
 
 先写 SCENE CONTEXT，再用 12 个时间戳写一条穿过婚宴大厅的 30 秒一镜到底追逐，带参考图和声音。
 
