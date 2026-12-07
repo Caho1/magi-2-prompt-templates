@@ -12,6 +12,7 @@
   <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/在线体验-Try%20MAGI--2-a3e635?style=flat-square&logoColor=000" alt="在线体验 Try MAGI-2"></a>
   <img src="https://img.shields.io/badge/适配模型-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="MAGI 2 480B MoE">
   <img src="https://img.shields.io/badge/模板数量-26%20套实测模板-2563eb?style=flat-square" alt="26 套模板">
+  <img src="https://img.shields.io/badge/真实案例-61%20条带出处-f59e0b?style=flat-square" alt="61 条带出处案例">
   <img src="https://img.shields.io/badge/工程配套-JSON%20%2B%20CLI-059669?style=flat-square" alt="JSON + CLI">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT 协议"></a>
 </p>
@@ -22,11 +23,11 @@
 
 Sand.ai 发布的 **MAGI 2**（480B MoE，每 token 约 28B 激活参数）与传统静音、单镜头 AI 视频模型有三大核心差异：
 
-1. **支持最高 20,000 字符的脚本级提示词**：可直接按分镜编号写硬切（`Shot 1:` → `Hard cut to Shot 2:`）。
+1. **支持脚本级长提示词**（Sand.ai 文档为最高 20,000 字符，部分服务商限制更低，如 Runware 为 15,000）：可直接按分镜编号写硬切（`Shot 1:` → `Hard cut to Shot 2:`）。
 2. **单次生成原生同步音频**：画面、拟音（foley）、环境底噪、配乐与人物对口型对话一次生成。
 3. **Omni-Reference 多模态参考**：支持首尾帧锁定，以及最多 20 个参考素材（10 图 + 5 视频 + 5 音频）保持角色与风格一致。
 
-传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**4 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
+传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**61 条带出处的真实案例**（提示词原文 + 作者 + 链接）、**5 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
 
 > **不想折腾本地显卡或绑定月付订阅，想立刻试跑这些模板？**
 > 可直接访问 **[trymagi2.com](https://trymagi2.com/)** 在线生成 5 秒 1080p 原生带声音视频（一次性积分包按量付费，无自动续费）。
@@ -47,13 +48,17 @@ magi-2-prompt-templates/
 │   ├── 03-commercial-product.md       # 商业广告、微距质感、腕表/饮品/数码（5 套）
 │   ├── 04-image-to-video-omni.md      # 首帧图生视频、首尾帧过渡、多图角色锁定（5 套）
 │   └── 05-cinematic-stylized.md       # 航拍跟拍、二次元动画、科幻与纪录片风格（5 套）
+├── cases/                             # 61 条真实案例（10 个分类），含出处与版权/下架说明
+│   └── README.md                      # 索引、来源、权利归属与下架方式
 ├── guides/                            # 工程实战与排错手册
+│   ├── official-prompt-guide-digest.md # 官方/合作方提示词写法要点（每条带出处）
 │   ├── prompt-syntax-cheat-sheet.md   # 景别/运镜动词、布光一致性、时间轴写法
 │   ├── negative-prompts.md            # MAGI 2 内联反向约束写法（去水印/去杂音/稳手部）
 │   ├── audio-troubleshooting.md       # 「MAGI-2 无声音」5 步排查与音频优化
 │   └── local-hardware-comfyui.md      # 480B / 114B Preview / MAGI-1 显存与 ComfyUI 对照
 ├── data/
-│   └── prompts.json                   # 机器可读 JSON 模板库（便于接 API、脚本或 ComfyUI 节点）
+│   ├── prompts.json                   # 机器可读 JSON 模板库（便于接 API、脚本或 ComfyUI 节点）
+│   └── cases.json                     # 61 条真实案例（含来源、作者与参数）
 └── scripts/
     └── build_prompt.py                # 零依赖 Python CLI：检索、导出、行前检查提示词
 ```
@@ -124,8 +129,28 @@ Constraints: no on-screen text, no watermarks, consistent wet neon reflections a
 
 ---
 
+## 真实案例
+
+61 条提示词来自 Sand.ai 官方指南、Higgsfield 与 Runware 文档、中文社区文章和公开 X 帖子，均保留原文，并附作者、链接和已知参数。提示词版权归原作者所有，详见[权利归属与下架方式](./cases/README.md#rights-and-takedown)（英文）。
+
+| 分类 | 数量 |
+|---|---|
+| [动作 / 追逐 / 一镜到底](./cases/01-action-single-take.md) | 4 |
+| [动画 / 二次元 / 风格化](./cases/02-anime-animation.md) | 6 |
+| [奇幻 / 超现实](./cases/03-fantasy-surreal.md) | 5 |
+| [喜剧 / 小品](./cases/04-comedy-skits.md) | 7 |
+| [短片 / 剧情 / 悬疑](./cases/05-short-film-drama.md) | 6 |
+| [广告 / UGC / 社媒](./cases/06-commercial-ugc.md) | 9 |
+| [音乐视频](./cases/07-music-video.md) | 2 |
+| [音频 / 对白 / 对口型](./cases/08-audio-dialogue.md) | 11 |
+| [图生视频 / 首尾帧](./cases/09-image-to-video.md) | 5 |
+| [多模态参考（Omni）](./cases/10-reference-driven.md) | 6 |
+
+---
+
 ## 工程指南与排错手册
 
+- **[官方提示词要点汇编](./guides/official-prompt-guide-digest.md)** — 来自 Sand.ai、Higgsfield、Runware 的 27 条带出处的写法建议，另附案例中观察到的写法（英文）。
 - **[提示词语法速查表](./guides/prompt-syntax-cheat-sheet.md)** — 景别、运镜、时间轴与长提示词写法。
 - **[Negative Prompt 内联反向约束](./guides/negative-prompts.md)** — 无需单独负向框，如何写干净的画面与人声排除词。
 - **[音频与无声故障排查](./guides/audio-troubleshooting.md)** — 遇到「MAGI-2 没声音」或音频发糊时的 5 步检查清单。
@@ -138,10 +163,17 @@ Constraints: no on-screen text, no watermarks, consistent wet neon reflections a
 | 版本 | 参数量 | 单段时长 | 原生音频 | 开源协议 | 运行方式 / 硬件门槛 |
 |---|---|---|---|---|---|
 | **MAGI 2 旗舰版** | 480B MoE（约 28B 激活） | 4–30 秒 @ 1080p 25fps | 支持 | 已宣布计划开源（暂未放出） | 云端 API（约 $0.08/秒）或在线托管平台 |
-| **MAGI 2 Preview** | 114B MoE（约 6B 激活） | 最长 10 秒 | 支持 | Apache 2.0（`sand-ai/MAGI-2-preview`） | 单卡 96GB（ComfyUI）或多卡 Hopper 节点 |
+| **MAGI 2 Preview** | 114B MoE（约 6B 激活） | 仅 10 秒 | 支持 | Apache 2.0（`sand-ai/MAGI-2-preview`） | 官方推理代码要求 8 张 NVIDIA Hopper GPU，权重约 307 GB；单卡 / ComfyUI 方案为社区说法，未能核实 |
 | **MAGI-1** | 4.5B / 24B | 短片段 | **不支持** | Apache 2.0 | 消费级/工作站显卡 |
 
 ---
+
+## 官方来源
+
+- **Sand.ai 提示词指南：** <https://sand.ai/resource/magi-2-prompt-guide> · **Skill：** <https://github.com/SandAI-org/magi-skills>
+- **Higgsfield：** [10 个有效提示词与设置](https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work) · [如何使用 MAGI-2](https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-magi-2)
+- **Runware：** <https://runware.ai/docs/models/sandai-magi-2/guides/prompting>
+- **Preview 权重与代码：** <https://huggingface.co/sand-ai/MAGI-2-preview>
 
 ## 配套站点与在线指南
 

@@ -21,3 +21,17 @@ Before opening a Pull Request, please verify your template passes these guidelin
 2. Add the matching Markdown documentation to the appropriate file inside `templates/`.
 3. Run `python3 scripts/build_prompt.py --validate-dataset` and verify zero errors.
 4. Open a PR describing what visual/audio behavior your prompt highlights.
+
+## Add a Community Case
+
+`cases/` and `data/cases.json` hold prompts collected from public sources, as opposed to the author-written templates above.
+
+1. Copy the prompt **verbatim** from a public page or post. Do not paraphrase or "improve" it; put your commentary in the `highlight` field.
+2. Fill `source_url` (a link that shows the prompt), `author`, `posted`, and the settings you know (`mode`, `duration_seconds`, `aspect_ratio`). Use `null` for what the source does not state; do not guess.
+3. Leave out prompts that name real brands, celebrities, or other companies' products, and anything that fails the safety rules above.
+4. Add the entry to `data/cases.json`, then run:
+   ```bash
+   python3 scripts/build_prompt.py --validate-cases
+   python3 scripts/build_prompt.py --render-cases   # regenerates cases/*.md
+   ```
+5. Authors can ask for removal at any time; see [`cases/README.md`](./cases/README.md#rights-and-takedown).
