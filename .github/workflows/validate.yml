@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate datasets
+        run: |
+          python3 scripts/build_prompt.py --validate-dataset
+          python3 scripts/build_prompt.py --validate-cases
+      - name: Generated pages are up to date (READMEs, cases/, previews, links)
+        run: python3 scripts/build_readme.py --check
+      - name: templates/*.md match data/prompts.json
+        run: |
+          python3 scripts/build_prompt.py --render-markdown
+          git diff --exit-code -- templates/
