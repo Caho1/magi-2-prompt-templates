@@ -196,7 +196,8 @@ class Site:
                       b("数据", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT"></a>'
             off = ('<p align="center">官方写法：<a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai 提示词指南</a>'
-                   ' · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a></p>')
+                   ' · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a>'
+                   ' · 在线试用：<a href="https://trymagi2.com/">trymagi2.com</a></p>')
         else:
             badges = [try_online.format(label="Try%20online", msg="trymagi2.com", alt="Try online trymagi2.com"),
                       b("Model", "MAGI%202%20(480B%20MoE)", "111827"), b("Real%20cases", f"{self.n_cases}%20sourced", "f59e0b"),
@@ -204,7 +205,8 @@ class Site:
                       b("Dataset", "JSON%20%2B%20CLI", "059669")]
             lic = '<a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT"></a>'
             off = ('<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a>'
-                   ' · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a></p>')
+                   ' · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a>'
+                   ' · Try online: <a href="https://trymagi2.com/">trymagi2.com</a></p>')
         L += ['<p align="center">', *("  " + x for x in badges + [lic]), "</p>", "", off, "", "---", ""]
 
         # featured

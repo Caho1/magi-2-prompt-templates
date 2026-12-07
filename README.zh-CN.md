@@ -29,7 +29,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT"></a>
 </p>
 
-<p align="center">官方写法：<a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai 提示词指南</a> · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a></p>
+<p align="center">官方写法：<a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai 提示词指南</a> · <a href="https://github.com/SandAI-org/magi-skills">官方 Skill（magi-skills）</a> · 在线试用：<a href="https://trymagi2.com/">trymagi2.com</a></p>
 
 ---
 

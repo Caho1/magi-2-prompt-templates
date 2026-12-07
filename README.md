@@ -29,7 +29,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-6b7280?style=flat-square" alt="MIT"></a>
 </p>
 
-<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a> · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a></p>
+<p align="center">Official guidance: <a href="https://sand.ai/resource/magi-2-prompt-guide">Sand.ai prompt guide</a> · <a href="https://github.com/SandAI-org/magi-skills">official skill (magi-skills)</a> · Try online: <a href="https://trymagi2.com/">trymagi2.com</a></p>
 
 ---
 
