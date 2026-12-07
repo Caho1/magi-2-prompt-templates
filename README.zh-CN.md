@@ -2,7 +2,7 @@
 
 # MAGI 2 提示词与真实案例
 
-<p align="center"><strong>61 条带出处的 MAGI 2 真实提示词（48 条带动图预览）+ 26 套起始模板，按「你想做什么」分类，原文可直接复制。</strong></p>
+<p align="center"><strong>115 条带出处的 MAGI 2 真实提示词（102 条带动图预览）+ 26 套起始模板，按「你想做什么」分类，原文可直接复制。</strong></p>
 
 <p align="center"><a href="./README.md">English</a> &nbsp;|&nbsp; <b>简体中文</b></p>
 
@@ -17,13 +17,18 @@
 <td align="center" valign="top" width="33%"><a href="./cases/x-2125940546598293935.md"><img src="./previews/x-2125940546598293935.webp" width="260" alt="手绘迷你冒险家"></a><br><a href="./cases/x-2125940546598293935.md"><b>手绘迷你冒险家</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="./cases/higgsfield-guide-01.md"><img src="./previews/higgsfield-guide-01.webp" width="260" alt="角色在真实场景里说一句台词"></a><br><a href="./cases/higgsfield-guide-01.md"><b>角色在真实场景里说一句台词</b></a><br><sub>10s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="260" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="260" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+</tr>
 </table>
 
 <p align="center">
   <a href="https://trymagi2.com/"><img src="https://img.shields.io/badge/在线试用-trymagi2.com-64748b?style=flat-square" alt="在线试用 trymagi2.com"></a>
   <img src="https://img.shields.io/badge/适配模型-MAGI%202%20(480B%20MoE)-111827?style=flat-square" alt="适配模型 MAGI 2 (480B MoE)">
-  <img src="https://img.shields.io/badge/真实案例-61%20条带出处-f59e0b?style=flat-square" alt="真实案例 61 条带出处">
-  <img src="https://img.shields.io/badge/动图预览-48%20条-db2777?style=flat-square" alt="动图预览 48 条">
+  <img src="https://img.shields.io/badge/真实案例-115%20条带出处-f59e0b?style=flat-square" alt="真实案例 115 条带出处">
+  <img src="https://img.shields.io/badge/动图预览-102%20条-db2777?style=flat-square" alt="动图预览 102 条">
   <img src="https://img.shields.io/badge/起始模板-26%20套-2563eb?style=flat-square" alt="起始模板 26 套">
   <img src="https://img.shields.io/badge/数据-JSON%20%2B%20CLI-059669?style=flat-square" alt="数据 JSON + CLI">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/协议-MIT-6b7280?style=flat-square" alt="MIT"></a>
@@ -87,35 +92,35 @@
 
 | 日期 | 案例 | 分类 | 参数 | 预览 |
 |---|---|---|---|---|
-| 2026-12-03 | [男子开箱复合维生素的 UGC 广告](./cases/x-2128372104793919518.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 15s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-12-02 | [喜马拉雅山间的摩托之旅](./cases/x-2127994234057765198.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-11-29 | [沙漠中的实拍汽车广告](./cases/x-2126727124916584781.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 15s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-11-28 | [心理咨询室里的演员独白对比](./cases/x-2126620061158834414.md) | [08 · 音频、对白与口型](./cases/08-audio-dialogue.md) | 4s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
-| 2026-11-27 | [里斯本老电车上的猫](./cases/x-2126304231179309362.md) | [04 · 喜剧与段子](./cases/04-comedy-skits.md) | 时长未写 · 画幅未写 · 参考驱动 · 英文提示词 | ✓ |
-| 2026-11-27 | [手绘动画里的银发跑者](./cases/x-2126084218660827582.md) | [09 · 图生视频与首尾帧](./cases/09-image-to-video.md) | 26s · 16:9 · 参考驱动 · 中英混合 | ✓ |
-| 2026-11-27 | [毫秒定胜负的赛车决赛](./cases/x-2126045556946731324.md) | [01 · 动作、追逐与一镜到底](./cases/01-action-single-take.md) | 30s · 16:9 · 文生视频 · 英文提示词 | ✓ |
-| 2026-11-27 | [女儿最后的告别](./cases/x-2126002009656766654.md) | [05 · 短片、剧情与悬疑](./cases/05-short-film-drama.md) | 30s · 16:9 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-06 | [卧室惊吓与好笑的结尾](./cases/x-2129523749208621212.md) | [04 · 喜剧与段子](./cases/04-comedy-skits.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
+| 2026-12-06 | [针毡骆驼商队穿越 11 座丝路古城](./cases/x-2129471769249743234.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-05 | [神乐祭里的剑士对战黑面舞者（25 个切镜）](./cases/x-2129055603310125203.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 30s · 1:1 · 参考驱动 · 日文提示词 | ✓ |
+| 2026-12-05 | [五位模特的十二镜头复古时装大片](./cases/x-2128933879998451879.md) | [06 · 广告、UGC 与社媒短片](./cases/06-commercial-ugc.md) | 30s · 9:16 · 参考驱动 · 英文提示词 | ✓ |
+| 2026-12-05 | [乡间小站的雨夜](./cases/x-2128927343750025564.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 9:16 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [带旁白的蒸汽朋克动画宣传片](./cases/x-2128668385755992400.md) | [02 · 动画、2D 与风格化](./cases/02-anime-animation.md) | 30s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [银色飞船俯冲进苏醒的外星机器](./cases/x-2128634073547473099.md) | [03 · 奇幻与超现实](./cases/03-fantasy-surreal.md) | 15s · 画幅未写 · 文生视频 · 英文提示词 | ✓ |
+| 2026-12-04 | [用 Niji 静帧驱动的兽族少女](./cases/x-2128631574497476751.md) | [09 · 图生视频与首尾帧](./cases/09-image-to-video.md) | 15s · 16:9 · 图生视频 · 日文提示词 | ✓ |
 
 ## 按你想做的事浏览
 
-61 条案例和 26 套模板放在同一套分类里；来源（官方 / 社区）和生成模式只是标签。
+115 条案例和 26 套模板放在同一套分类里；来源（官方 / 社区）和生成模式只是标签。
 
 ### 01 · 动作、追逐与一镜到底
 
-FPV 穿越、赛车、生物追逐，配硬性物理约束。 **4** 条案例（4 条有预览）· **0** 套模板。
+FPV 穿越、赛车、生物追逐，配硬性物理约束。 **13** 条案例（13 条有预览）· **0** 套模板。
 
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125373412910747712.md"><img src="./previews/x-2125373412910747712.webp" width="300" alt="恐龙时代的 FPV 穿越"></a><br><a href="./cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125537498659225849.md"><img src="./previews/x-2125537498659225849.webp" width="300" alt="草原上的猎豹追逐"></a><br><a href="./cases/x-2125537498659225849.md"><b>草原上的猎豹追逐</b></a><br><sub>20s · 21:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2125950604694667400.md"><img src="./previews/x-2125950604694667400.webp" width="300" alt="70 年代港式武侠打斗"></a><br><a href="./cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
-[查看全部 4 条 →](./cases/01-action-single-take.md)
+[查看全部 13 条 →](./cases/01-action-single-take.md)
 
 ### 02 · 动画、2D 与风格化
 
-手绘、3D 动画和混合媒介，画风锁定写法。 **6** 条案例（4 条有预览）· **2** 套模板。
+手绘、3D 动画和混合媒介，画风锁定写法。 **17** 条案例（15 条有预览）· **2** 套模板。
 
 <table>
 <tr>
@@ -124,37 +129,37 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **4** 条案例（
 </tr>
 </table>
 
-[查看全部 6 条 →](./cases/02-anime-animation.md)
+[查看全部 17 条 →](./cases/02-anime-animation.md)
 
 ### 03 · 奇幻与超现实
 
-神话、魔幻现实、不可能的转场和参考图驱动的大场面。 **5** 条案例（3 条有预览）· **1** 套模板。
+神话、魔幻现实、不可能的转场和参考图驱动的大场面。 **13** 条案例（11 条有预览）· **1** 套模板。
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2129055603310125203.md"><img src="./previews/x-2129055603310125203.webp" width="300" alt="神乐祭里的剑士对战黑面舞者（25 个切镜）"></a><br><a href="./cases/x-2129055603310125203.md"><b>神乐祭里的剑士对战黑面舞者（25 个切镜）</b></a><br><sub>30s · 1:1 · 参考驱动 · 日文提示词</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2125795267643589086.md"><img src="./previews/x-2125795267643589086.webp" width="300" alt="石阶上骑士对决地狱三头犬"></a><br><a href="./cases/x-2125795267643589086.md"><b>石阶上骑士对决地狱三头犬</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125650981350428965.md"><img src="./previews/x-2125650981350428965.webp" width="300" alt="天上的门"></a><br><a href="./cases/x-2125650981350428965.md"><b>天上的门</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
-[查看全部 5 条 →](./cases/03-fantasy-surreal.md)
+[查看全部 13 条 →](./cases/03-fantasy-surreal.md)
 
 ### 04 · 喜剧与段子
 
-肢体喜剧、小品和多地点连环笑点。 **7** 条案例（5 条有预览）· **0** 套模板。
+肢体喜剧、小品和多地点连环笑点。 **13** 条案例（11 条有预览）· **0** 套模板。
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126127498358649073.md"><img src="./previews/x-2126127498358649073.webp" width="300" alt="婚宴大厅里的飞镖与箭一镜到底"></a><br><a href="./cases/x-2126127498358649073.md"><b>婚宴大厅里的飞镖与箭一镜到底</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126304231179309362.md"><img src="./previews/x-2126304231179309362.webp" width="300" alt="里斯本老电车上的猫"></a><br><a href="./cases/x-2126304231179309362.md"><b>里斯本老电车上的猫</b></a><br><sub>时长未写 · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/x-2125909905882415605.md"><img src="./previews/x-2125909905882415605.webp" width="300" alt="三兄弟遇上醉拳师父"></a><br><a href="./cases/x-2125909905882415605.md"><b>三兄弟遇上醉拳师父</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
-[查看全部 7 条 →](./cases/04-comedy-skits.md)
+[查看全部 13 条 →](./cases/04-comedy-skits.md)
 
 ### 05 · 短片、剧情与悬疑
 
-情感剧、悬疑和多镜头叙事短片，带台词与画内声。 **6** 条案例（6 条有预览）· **4** 套模板。
+情感剧、悬疑和多镜头叙事短片，带台词与画内声。 **9** 条案例（9 条有预览）· **4** 套模板。
 
 <table>
 <tr>
@@ -163,11 +168,11 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **4** 条案例（
 </tr>
 </table>
 
-[查看全部 6 条 →](./cases/05-short-film-drama.md)
+[查看全部 9 条 →](./cases/05-short-film-drama.md)
 
 ### 06 · 广告、UGC 与社媒短片
 
-产品片、UGC 风格广告和 vlog，12–30 秒。 **9** 条案例（9 条有预览）· **9** 套模板。
+产品片、UGC 风格广告和 vlog，12–30 秒。 **14** 条案例（14 条有预览）· **9** 套模板。
 
 <table>
 <tr>
@@ -176,11 +181,11 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。 **4** 条案例（
 </tr>
 </table>
 
-[查看全部 9 条 →](./cases/06-commercial-ugc.md)
+[查看全部 14 条 →](./cases/06-commercial-ugc.md)
 
 ### 07 · MV 与表演
 
-MV 结构、表演和跟歌曲走的节奏。 **2** 条案例（2 条有预览）· **1** 套模板。
+MV 结构、表演和跟歌曲走的节奏。 **6** 条案例（6 条有预览）· **1** 套模板。
 
 <table>
 <tr>
@@ -189,11 +194,11 @@ MV 结构、表演和跟歌曲走的节奏。 **2** 条案例（2 条有预览�
 </tr>
 </table>
 
-[查看全部 2 条 →](./cases/07-music-video.md)
+[查看全部 6 条 →](./cases/07-music-video.md)
 
 ### 08 · 音频、对白与口型
 
-带说话人和时间的台词、纯拟音片段、多语种对白。 **11** 条案例（8 条有预览）· **4** 套模板。
+带说话人和时间的台词、纯拟音片段、多语种对白。 **12** 条案例（9 条有预览）· **4** 套模板。
 
 <table>
 <tr>
@@ -202,33 +207,33 @@ MV 结构、表演和跟歌曲走的节奏。 **2** 条案例（2 条有预览�
 </tr>
 </table>
 
-[查看全部 11 条 →](./cases/08-audio-dialogue.md)
+[查看全部 12 条 →](./cases/08-audio-dialogue.md)
 
 ### 09 · 图生视频与首尾帧
 
-首帧、首尾帧动画和画风锁定续写。 **5** 条案例（3 条有预览）· **4** 套模板。
+首帧、首尾帧动画和画风锁定续写。 **7** 条案例（5 条有预览）· **4** 套模板。
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2126392321587720222.md"><img src="./previews/x-2126392321587720222.webp" width="300" alt="从 Midjourney 画面起步的 30 秒无缝循环"></a><br><a href="./cases/x-2126392321587720222.md"><b>从 Midjourney 画面起步的 30 秒无缝循环</b></a><br><sub>30s · 16:9 · 图生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="50%"><a href="./cases/x-2126084218660827582.md"><img src="./previews/x-2126084218660827582.webp" width="300" alt="手绘动画里的银发跑者"></a><br><a href="./cases/x-2126084218660827582.md"><b>手绘动画里的银发跑者</b></a><br><sub>26s · 16:9 · 参考驱动 · 中英混合</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-07.md"><img src="./previews/higgsfield-guide-07.webp" width="300" alt="两帧之间的无声过渡"></a><br><a href="./cases/higgsfield-guide-07.md"><b>两帧之间的无声过渡</b></a><br><sub>8s · 16:9 · 首尾帧 · 英文提示词</sub></td>
 </tr>
 </table>
 
-[查看全部 5 条 →](./cases/09-image-to-video.md)
+[查看全部 7 条 →](./cases/09-image-to-video.md)
 
 ### 10 · 参考素材驱动（Omni）
 
-给上传的图片、视频、音频分配角色的写法。 **6** 条案例（4 条有预览）· **1** 套模板。
+给上传的图片、视频、音频分配角色的写法。 **11** 条案例（9 条有预览）· **1** 套模板。
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-04.md"><img src="./previews/higgsfield-guide-04.webp" width="300" alt="用图片参考做产品片"></a><br><a href="./cases/higgsfield-guide-04.md"><b>用图片参考做产品片</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
-<td align="center" valign="top" width="50%"><a href="./cases/higgsfield-guide-06.md"><img src="./previews/higgsfield-guide-06.webp" width="300" alt="复刻运镜 + 上传音乐"></a><br><a href="./cases/higgsfield-guide-06.md"><b>复刻运镜 + 上传音乐</b></a><br><sub>10s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2127737483223826496.md"><img src="./previews/x-2127737483223826496.webp" width="95" height="169" alt="锁定参考服装的自信室内走位"></a><br><a href="./cases/x-2127737483223826496.md"><b>锁定参考服装的自信室内走位</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="50%"><a href="./cases/x-2128129144789594215.md"><img src="./previews/x-2128129144789594215.webp" width="95" height="169" alt="手办娃娃变真人：锁定红发角色"></a><br><a href="./cases/x-2128129144789594215.md"><b>手办娃娃变真人：锁定红发角色</b></a><br><sub>20s · 9:16 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 </table>
 
-[查看全部 6 条 →](./cases/10-reference-driven.md)
+[查看全部 11 条 →](./cases/10-reference-driven.md)
 
 ## 起始模板
 
@@ -314,7 +319,7 @@ python3 scripts/build_prompt.py --category audio-dialogue
 # 按 ID 输出可直接复制的 Prompt
 python3 scripts/build_prompt.py --show multi-shot-night-market
 
-# 浏览 61 条真实案例并输出其中一条
+# 浏览 115 条真实案例并输出其中一条
 python3 scripts/build_prompt.py --list-cases --category audio-dialogue
 python3 scripts/build_prompt.py --show-case x-2125373412910747712
 
@@ -336,10 +341,10 @@ magi-2-prompt-templates/
 README.md                # 英文主页（由脚本生成）
 README.zh-CN.md          # 中文主页（由脚本生成）
 CONTRIBUTING.md          # 如何添加案例、模板和预览
-previews/                # 48 条案例的 2–3 秒静音动图（.webp）+ 海报帧（.jpg）
+previews/                # 102 条案例的 2–3 秒静音动图（.webp）+ 海报帧（.jpg）
 cases/README.md          # 案例索引、来源说明、署名与下架
 cases/NN-<分类>.md         # 10 个分类页：预览墙 + 折叠的提示词原文 + 该分类的起始模板
-cases/<id>.md            # 61 个案例单页
+cases/<id>.md            # 115 个案例单页
 templates/               # 26 套起始模板（按 5 个原始文件存放）
 guides/                  # 写法要点、语法速查、反向约束、音频排错、本地硬件
 data/cases.json          # 案例数据（唯一数据源）
@@ -386,7 +391,7 @@ Sand.ai 发布的 **MAGI 2**（480B MoE，每 token 约 28B 激活参数）与�
 2. **单次生成原生同步音频**：画面、拟音（foley）、环境底噪、配乐与人物对口型对话一次生成。
 3. **Omni-Reference 多模态参考**：支持首尾帧锁定，以及最多 20 个参考素材（10 图 + 5 视频 + 5 音频）保持角色与风格一致。
 
-传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**61 条带出处的真实案例**（提示词原文 + 作者 + 链接）、**5 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
+传统的堆词写法（如 *"cinematic 8k masterpiece"*）不仅浪费了这些能力，还经常导致运镜乱飘或视频无声。本仓库沉淀了 **26 套分类实测提示词模板**、**115 条带出处的真实案例**（提示词原文 + 作者 + 链接）、**5 篇工程与排错指南**、**结构化 `prompts.json` 数据集** 和 **零依赖 Python CLI 提示词体检工具**，方便创作者和开发者直接复用。
 
 > **不想折腾本地显卡或绑定月付订阅，想立刻试跑这些模板？**
 > 可直接访问 **[trymagi2.com](https://trymagi2.com/)** 在线生成 5 秒 1080p 原生带声音视频（一次性积分包按量付费，无自动续费）。

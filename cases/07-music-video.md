@@ -6,7 +6,7 @@ MV 结构、表演和跟歌曲走的节奏。
 
 Music-video structure, performance and song-driven timing.
 
-> **2** 条案例（2 条有预览）· **1** 套起始模板 · 2 cases (2 with preview), 1 starter templates.  
+> **6** 条案例（6 条有预览）· **1** 套起始模板 · 6 cases (6 with preview), 1 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
@@ -15,6 +15,12 @@ Music-video structure, performance and song-driven timing.
 <tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125940739293216834.md"><img src="../previews/x-2125940739293216834.webp" width="260" alt="汴水流"></a><br><a href="../cases/x-2125940739293216834.md"><b>汴水流</b></a><br><sub>30s · 16:9 · 文生视频 · 中文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125802832838512782.md"><img src="../previews/x-2125802832838512782.webp" width="260" alt="派对之后的电影感圣诞 MV"></a><br><a href="../cases/x-2125802832838512782.md"><b>派对之后的电影感圣诞 MV</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125918434093310320.md"><img src="../previews/x-2125918434093310320.webp" width="82" height="146" alt="把双人舞迁移到两个新角色"></a><br><a href="../cases/x-2125918434093310320.md"><b>把双人舞迁移到两个新角色</b></a><br><sub>15s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125942688122028532.md"><img src="../previews/x-2125942688122028532.webp" width="260" alt="三人组赛博 grunge 说唱 MV"></a><br><a href="../cases/x-2125942688122028532.md"><b>三人组赛博 grunge 说唱 MV</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127593235941851405.md"><img src="../previews/x-2127593235941851405.webp" width="82" height="146" alt="钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）"></a><br><a href="../cases/x-2127593235941851405.md"><b>钞票雨房间里天鹅绒王座上的面具之王（音乐录影带）</b></a><br><sub>30s · 9:16 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125504100670530040.md"><img src="../previews/x-2125504100670530040.webp" width="260" alt="120 BPM 的赛璐璐舞蹈 MV"></a><br><a href="../cases/x-2125504100670530040.md"><b>120 BPM 的赛璐璐舞蹈 MV</b></a><br><sub>8s · 16:9 · 文生视频 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -134,6 +140,397 @@ Digital hyper-sharpness, HDR, plastic skin, heavy fog filters, fake distressed b
 </details>
 
 [单页 · Case page](./x-2125802832838512782.md) · [原帖 · Source](https://x.com/harboriis/status/2125802832838512782)
+
+### 3. [把双人舞迁移到两个新角色 · Transferring a duet to two new characters](./x-2125918434093310320.md)
+
+`15s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @johnAGI168 · 19 赞 · 12 收藏 · 3,040 浏览（2026-12-07 查看）
+
+动作迁移：@source 是白色人偶双人舞的参考视频，@subject1/@subject2 是角色卡；要求保留 9:16 构图、推镜和全部舞蹈编排，只替换两个人物。
+
+<sub>Motion transfer: @source is a reference dance video of two white mannequins, @subject1 and @subject2 are character cards; the prompt keeps the 9:16 framing, camera push and choreography and replaces only the two figures.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（1,098 字符）</summary>
+
+```text
+@source：原始15秒竖屏双人舞参考视频 - 蓝灰色纯色棚拍背景中，一男一女两具白色哑光人偶完成15秒暧昧拉扯双人舞。严格保留原视频的9:16构图、焦段、平滑推镜轨迹、全段双人舞蹈编排、手部接触位置、眼神交互与卡点节奏；仅将画面中的男性白模替换为@subject1、女性白模替换为@subject2，并彻底移除原视频的白模材质、光头造型、白色紧身服及底部文字水印。
+@subject1：男主角色卡 - 保留该男性的五官长相、发型、肤色与服装穿搭。仅作为外观与服装参考，完全忽略角色卡原本的背景与平光棚拍打光。
+@subject2：女主角色卡 - 保留该女性的五官长相、发型、肤色与服装穿搭。仅作为外观与服装参考，完全忽略角色卡原本的背景与平光棚拍打光。
+
+写实摄影质感。9:16。15秒。柔和冷蓝灰棚拍背景，电影级柔和侧顶主光，自然肤质与真实织物纹理。仅保留原视频配乐与环境音效。
+
+一镜到底，景别、焦段与机位角度与原视频完全一致。0至5秒中近景下，@subject1站在@subject2身后偏左，双手自然扶住她的腰侧并低头贴近耳畔，@subject2先轻搭其手臂律动，随后闭眼微仰、抬右手划弧并轻抚@subject1右脸颊，第5秒手指滑落肩前准备拉开。第6秒随原视频“One, two, three”节拍，两人同步侧身拉开半步呈男左女右四分之三侧面对视，@subject1抬左手于胸前随重鼓点轻推律动，@subject2眼神锁定对方并随鼓点小幅晃动至第9秒。10至11秒镜头平滑推近至肩胸近景，@subject2面向镜头抬双手轻拂耳侧，后方的@subject1同步做出对称手势，随即@subject2双臂向两侧划开并侧头回眸。12至13秒副歌响起，@subject1右臂越过@subject2右肩上方轻搭停顿，@subject2闭眼轻倚后再将双手收于胸前律动。14至15秒镜头顺势推至双人特写，@subject1从右后方贴近，@subject2转头回望，两人鼻尖几乎相触定格。全片按原视频左上方柔和漫射主光对@subject1与@subject2统一重新打光，皮肤高光柔和，衣料随动作自然起褶，手部触碰腰部、脸颊与肩颈处产生真实柔边接触阴影，背景虚化与轻微胶片颗粒统一，彻底消除抠图边缘与角色卡白底反光。@subject1与@subject2的面部身份、发型与穿搭全程锁死不变，运镜、构图与动作节奏与原视频完全一致，严禁残留任何白色人偶质感、光头轮廓、原白衣或底部水印。
+
+仅保留原视频配乐与环境音效：原视频完整节奏音乐、第6秒人声倒数与重鼓点、第12秒副歌人声，叠加极轻微的衣物摩擦声。
+```
+
+</details>
+
+[单页 · Case page](./x-2125918434093310320.md) · [原帖 · Source](https://x.com/johnAGI168/status/2125918434093310320)
+
+### 4. [三人组赛博 grunge 说唱 MV · Three-Member Rap](./x-2125942688122028532.md)
+
+`15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @poruru_ai · 11 赞 · 4 收藏 · 1,774 浏览（2026-12-07 查看）
+
+按上传顺序把每位表演者对应到编号参考图，再用八个时间戳写 15 秒说唱 MV；明确所有表演者为成年人。
+
+<sub>Maps each performer to a numbered reference image in upload order, then runs eight timestamps for a 15 s rap music video; states that all performers are adults.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,195 字符）</summary>
+
+```text
+15-second photoreal cyber-grunge rap music video, 16:9, original three-member idol group performance, all performers adults aged 20+.
+
+Reference mapping in attached order:
+
+Image 1 = Performer A, long straight black hair with parted wispy fringe and red/navy striped tie.
+
+Image 2 = Performer B, very long straight black hair with full fringe and navy/white striped tie.
+
+Image 3 = typography and visual style reference ONLY, not a person.
+
+Image 4 = Performer C, short dark bob with wispy bangs and navy/white striped tie.
+
+Keep each distinct facial identity, hairstyle, navy cardigan, white shirt, striped tie and neat uniform-inspired outfit consistent.
+
+Do not copy the selfie poses or original backgrounds.
+
+No start frame; all four images are references.
+
+Cohesive trio on an original black/red studio stage, white rim lights, moving graphic panels.
+
+Dark-pop cyber-grunge rap editorial energy, photoreal high-fashion polish, late-1990s/early-2000s underground zine collage, scanned magazine textures, coarse grain, halftone, distressed print edges, subtle scan misregistration.
+
+High contrast red/black/white.
+
+Typography inspired by Image 3, including brief readable MAGI-2 / Made with MAGI-2 on @Higgsfield graphic fragments integrated into performance, never a static title card.
+
+Immediate physical movement from first frame, rapid hard cuts every 1.5–3s, no fades or dissolves, no static poses or frozen beauty shots.
+
+Prioritize faces and upper-body close-ups, intercut medium-close trio shots.
+
+Every shot has visible subject and camera motion.
+
+Audio: original energetic rap beat, punchy bass, syncopated drums, crisp female group rap vocals, clear rhythmic lip sync; no existing song or artist imitation.
+
+0–2s:
+
+Rapid extreme close-ups A/B/C, each lifts chin, direct eye contact, sharp head tilt and rhythmic mouth movement, fast handheld push-ins.
+
+2–4s:
+
+Tight three-quarter shots, A turns toward camera with shoulder roll, B steps confidently and adjusts tie, C angles toward camera with shoulder accent; lateral camera track and brief trio shot.
+
+4–6s:
+
+Medium-close trio walks two synchronized strong steps toward camera, one points toward lens, one sweeps hand downward, one accents shoulder; camera dollies backward.
+
+6–8s:
+
+Rotating close-ups A snaps head left then center, B half-turns shoulders, C locks eyes with lens; quick mini-orbit, beat-synced grunge typography.
+
+8–10s:
+
+Tight side profiles, trio strides past camera in staggered rhythm, each looks back toward lens; camera pans and catches glances.
+
+10–12s:
+
+Alternating close-ups, each leans in and raps a punchy line, sharp hand gestures near face, shoulder drops and weight shifts; brief tight trio framing.
+
+12–15s:
+
+Synchronized step forward, sharp head snaps, direct gaze, decisive hand gesture, final powerful group formation with aggressive camera push-in.
+
+Keep motion until final frame.
+
+Natural hair and fabric movement, realistic weight transfer, hand anatomy, neck and shoulder mechanics, natural facial expression and lip sync.
+
+Maintain distinct identities and recurring trio coverage throughout; never duplicate, swap or morph faces.
+
+Stylish kinetic moving underground fashion magazine spread.
+```
+
+</details>
+
+[单页 · Case page](./x-2125942688122028532.md) · [原帖 · Source](https://x.com/poruru_ai/status/2125942688122028532)
+
+### 5. [钞票雨房间里天鹅绒王座上的面具之王（音乐录影带） · A masked king on a velvet throne in a room of falling cash](./x-2127593235941851405.md)
+
+`30s · 9:16 · 参考驱动 · 中文提示词` · 社区 · X · @MaAyyoub · 6 赞 · 0 收藏 · 348 浏览（2026-12-07 查看）
+
+八个镜头按卡点切换（4.0 到 26.0 秒），分段结构与洗衣店案例相同；作者注明参考图来自 Midjourney v7。
+
+<sub>Eight shots cut on beat points (4.0 to 26.0 s) under the same section layout as the laundromat case; the author notes the reference images came from Midjourney v7.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（7,259 字符）</summary>
+
+```text
+# global_caption
+
+core_caption:一段30秒、由八个镜头组成的音乐录影带片段：戴银色双角面具的男人坐在被钞票淹没、粉色灯光笼罩的房间里的红色天鹅绒王座上，起身后又重新坐下；钞票从天花板不断落下，水晶吊灯随节拍脉动；情绪从冰冷、不祥的静止，转为缓慢的权力展示，再回到冷峻、加冕般的静止。
+format_and_structure:30秒，9:16，实时运动。八个镜头，在4.0秒、7.0秒、10.5秒、13.5秒、17.5秒、21.5秒和26.0秒处以卡点硬切连接。
+narrative_and_emotional_design:钞票房间里一动不动的王者，然后是面具特写，然后从上方展现他财富的规模，然后一个小小的手势就能指挥灯光，然后是他在镜中的双重影像，然后钞票服从他的脚，然后他第一次站起来，最后他若无其事地重新坐下；权力感来自他的静止与飞舞的钞票和灯光之间的对比，情绪由节拍、吊灯的脉动和摄影机承载，绝不依靠被遮住的脸。
+visual_design:真人实拍，35毫米胶片质感，即@Image 1的风格：增感冲洗的Kodak Portra 800，颗粒粗重，每个光源周围都有温暖的光晕，黑位略微提亮，吊灯投下品红粉色与深绯红色调，钞票上带暖绿金色，房间左侧边缘有冷青色溢光；近处物体呈机顶闪光灯质感，柔和地衰减进黑暗；房间镜头用18-24毫米广角镜头，特写用50毫米微距质感；特写浅景深，大全景深焦；空气中漂浮着灰尘和纸屑；时尚大片般的音乐录影带质感。
+audio_design:一段140 BPM的黑暗半速陷阱（trap）纯音乐，厚重滑音808低音、清脆拍手声和低沉的合唱铺底，每一次硬切都落在底鼓上；拟音包括钞票的沙沙声和飘落声、吊灯水晶的叮当声、皮手套手指的轻敲和一次响指；No dialogue，无演唱。
+
+continuity_requirements:戴银色双角面具的男人在每个镜头中都保持@Image 1中的样子：雕花银色面具带两只高耸的尖角和漆黑的眼洞，黑色西装，白衬衫，小小的金色翻领别针，黑色皮手套，白色袜子和黑色乐福鞋；面具从不摘下，脸从不露出 | 房间保持@Image 1的布局：中央是带镀金雕花框架的红色天鹅绒王座，左侧是高大的镀金镜子，右侧是摆满瓷偶和古玩的架子，上方是水晶吊灯，地面铺满钞票 | 吊灯是主光源，始终保持粉品红色 | 钞票在每个镜头中都只从天花板向下落 | 手、腿和面具在每次运动和切换中保持形状
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_masked_man
+reference_type:character
+label:Masked Man
+role:唯一的表演者。@Image 1控制他的面具、西装、手套、袜子、鞋子、体型和坐姿；他完全按照@Image 1中的样子出现。
+description:戴银色双角面具的男人
+appearance_or_design:身形修长、腿长的男人；华丽的雕花银色全脸面具，带两只高耸的尖角、雕刻的眉线和漆黑空洞的眼洞；黑色单排扣西装和黑色马甲，白衬衫扣到领口、不打领带，左翻领上有一枚小金别针；黑色皮手套；黑色裤子裤脚较短，露出白色短袜；锃亮的黑色皮质乐福鞋。
+
+## reference_bank2
+
+reference_identifier:ref_money_room
+reference_type:setting
+label:Money Room
+role:唯一的场景。@Image 1控制它的布局、材质和光源。
+description:粉色灯光的钞票房间
+appearance_or_design:昏暗的小房间；中央是一把红色天鹅绒高背王座，带镀金雕花顶饰和框架；地面和两侧堆满散落的钞票，深及膝盖；左墙是一面高大的镀金镜子，映出第二盏吊灯；右侧是深红色的架子，挤满瓷偶和古玩；黑暗的天花板上挂着水晶饰物，王座上方有一盏发着粉光的大型水晶吊灯。
+
+## reference_bank3
+
+reference_identifier:ref_chandelier
+reference_type:object
+label:Chandelier
+role:主光源，随节拍脉动。
+description:粉色水晶吊灯
+appearance_or_design:大型水晶吊灯，带蜡烛形灯泡和长长的泪滴形水晶，发出粉品红色光芒，在房间里洒下闪烁的光点。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_throne_reveal
+
+time_range_seconds:0.0 | 4.0
+scene_reference_identifier:ref_money_room
+shot_caption:戴银色双角面具的男人完全静止地坐在红色天鹅绒王座上，双腿分开，戴手套的双手搭在扶手上，与@Image 1完全一致；第一批钞票开始从黑暗的天花板落下，粉色水晶吊灯随每一下底鼓变亮；他保持姿势直到切换。
+camera_lighting_and_composition:座椅高度的低角度对称大全景，18毫米质感，开场构图与@Image 1一致；从头到尾缓慢平稳地向王座推进；吊灯光从上方照下，水晶上有粉色光晕，左侧边缘有青色溢光。
+motion_and_physical_logic:他一动不动；落下的钞票边飘边旋转，这是唯一的主要运动；吊灯亮度在1.0秒、2.0秒和3.0秒时脉动。
+
+reference_identifiers:ref_masked_man | ref_money_room | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_money
+
+## shot_timeline2
+
+shot_identifier:shot_02_mask_closeup
+
+time_range_seconds:4.0 | 7.0
+scene_reference_identifier:ref_money_room
+shot_caption:切到戴银色双角面具的男人的银色双角面具大特写；吊灯的粉色反光在雕花金属上滑过，面具缓慢向右倾斜几度后停住；漆黑的眼洞直视镜头。
+camera_lighting_and_composition:正面平视大特写，50毫米微距质感，极浅景深，焦点在面具眉部；固定机位；上方的吊灯光在银面上形成炽亮的高光条纹，背景融化成红黑色的焦外光斑。
+motion_and_physical_logic:4.6秒至5.8秒之间缓慢歪头，之后完全静止；几张钞票在他身后虚焦处飘落。
+
+reference_identifiers:ref_masked_man | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_crystal
+
+## shot_timeline3
+
+shot_identifier:shot_03_top_down_hoard
+
+time_range_seconds:7.0 | 10.5
+scene_reference_identifier:ref_money_room
+shot_caption:切到真正的垂直俯拍：坐在红色王座上的戴银色双角面具的男人，像一座孤岛，被铺满整个地面的钞票海洋包围；钞票继续从镜头旁向他落下。
+camera_lighting_and_composition:90度顶拍，18毫米质感，深焦，王座居中；摄影机绕垂直轴缓慢顺时针旋转；粉色光聚在王座周围，向画面边缘渐暗为深绿金色。
+motion_and_physical_logic:钞票向远离镜头的方向落下，轻轻落在钞票堆上；他保持坐姿静止；9.2秒时一张钞票落在他的膝盖上。
+
+reference_identifiers:ref_masked_man | ref_money_room
+
+audio_event_identifiers:audio_beat | audio_money
+
+## shot_timeline4
+
+shot_identifier:shot_04_glove_snap
+
+time_range_seconds:10.5 | 13.5
+scene_reference_identifier:ref_money_room
+shot_caption:切到戴银色双角面具的男人搭在镀金扶手上的黑色皮手套特写；手指随节拍在木头上敲三下，然后打一个响指，响指瞬间粉色水晶吊灯闪到最亮再回落。
+camera_lighting_and_composition:扶手高度的侧面特写，50毫米质感，浅景深对焦在手指上，背后的红色天鹅绒和金色雕花虚化；固定机位；响指时一次强烈闪光。
+motion_and_physical_logic:敲击在10.9秒、11.4秒和11.9秒；响指在12.5秒，闪光持续约0.2秒；之后手套平放静止。
+
+reference_identifiers:ref_masked_man | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_tap
+
+## shot_timeline5
+
+shot_identifier:shot_05_mirror_double
+
+time_range_seconds:13.5 | 17.5
+scene_reference_identifier:ref_money_room
+shot_caption:切到左墙上高大的镀金镜子：摄影机滑过镜框，镜中映出坐在王座上的戴银色双角面具的男人，被金色镜框和镜中倍增的粉色水晶吊灯双重框住。
+camera_lighting_and_composition:中远景，24毫米质感，在胸部高度沿镜子从左向右平稳横移；结尾时真实的王座从画面右侧进入，镜中影像留在左侧；粉色与绯红色光，镀金镜框上有青色轮廓光。
+motion_and_physical_logic:他在镜中和房间里都保持静止；两处都有钞票持续落下；吊灯水晶轻轻摇晃。
+
+reference_identifiers:ref_masked_man | ref_money_room | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_crystal
+
+## shot_timeline6
+
+shot_identifier:shot_06_floor_stomp
+
+time_range_seconds:17.5 | 21.5
+scene_reference_identifier:ref_money_room
+shot_caption:切到钞票中的地面高度：戴银色双角面具的男人的黑色乐福鞋和白袜占满前景；他随节拍用右脚跺地一次，一团钞票向镜头飞起，然后缓缓落下。
+camera_lighting_and_composition:贴地超低角度广角，18毫米质感，镜头几乎贴着钞票，鞋子在前景很大，王座和吊灯在后方升起；固定机位；强烈的粉色逆光穿过飞舞的钞票。
+motion_and_physical_logic:18.6秒跺脚；钞票作为一个整体向上向外炸开、旋转，然后飘落至21.0秒；脚保持踩地不动。
+
+reference_identifiers:ref_masked_man | ref_money_room | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_money
+
+## shot_timeline7
+
+shot_identifier:shot_07_he_rises
+
+time_range_seconds:21.5 | 26.0
+scene_reference_identifier:ref_money_room
+shot_caption:切到中景：戴银色双角面具的男人第一次从红色王座上站起来，挺直站立，用戴手套的双手缓慢整理西装外套，钞票在他周围的空中盘旋；他面向镜头静立。
+camera_lighting_and_composition:从中景过渡到全景，24毫米质感，胸部高度从右前方到左前方的手持半环绕，缓慢平稳；吊灯光在头顶，面具双角和肩膀上有粉色轮廓光。
+motion_and_physical_logic:21.9秒身体前倾，23.0秒完全站直；23.4秒至24.6秒拉整外套；之后静止到切换；钞票在他周围缓缓盘旋成一个环。
+
+reference_identifiers:ref_masked_man | ref_money_room | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_money
+
+## shot_timeline8
+
+shot_identifier:shot_08_final_crown
+
+time_range_seconds:26.0 | 30.0
+scene_reference_identifier:ref_money_room
+shot_caption:切回开场的对称大全景：戴银色双角面具的男人重新坐回红色王座，右腿搭在左腿上；钞票停止落下，房间灯光暗到全黑，只剩粉色水晶吊灯亮着；最后一秒画面完全静止。
+camera_lighting_and_composition:座椅高度的低角度对称大全景，18毫米质感，与shot_01构图相同；固定机位；结尾时只有吊灯照亮场景，面具捕捉到最后一丝粉色反光。
+motion_and_physical_logic:26.6秒坐下，27.6秒跷腿；最后的钞票在28.4秒前落定；房间灯光在28.4秒至29.0秒之间暗下；29.0秒起完全静止。
+
+reference_identifiers:ref_masked_man | ref_money_room | ref_chandelier
+
+audio_event_identifiers:audio_beat | audio_crystal
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_beat
+event_type:music
+
+time_range_seconds:0.0 | 30.0
+audio_caption:140 BPM的黑暗半速陷阱纯音乐：0.0秒起是低沉的合唱铺底和稀疏的底鼓，7.0秒带滑音808低音和拍手的完整节拍落下，13.5秒起是一段短暂的滤波间奏，17.5秒完整节拍回归，26.0秒最后一记808重击，混响尾音在30.0秒淡出至静音；无人声。
+synchronization_note:每一次硬切都落在底鼓上；节拍爆发落在shot_03。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_money
+event_type:foley
+
+time_range_seconds:0.0 | 21.5
+source_reference_identifier:ref_money_room
+audio_caption:钞票飘落时轻柔的纸张沙沙声，跺脚时钞票向上炸开的密集呼啸与摩擦声，然后是飘落声。
+synchronization_note:炸开声在18.6秒落在跺脚上；在shot_01、shot_03、shot_06和shot_07中出现。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_tap
+event_type:foley
+
+time_range_seconds:10.9 | 12.7
+source_reference_identifier:ref_masked_man
+audio_caption:皮革手指在木头上干脆的三下轻敲，然后一个清脆的响指。
+synchronization_note:轻敲对应三次手指接触，响指对应12.5秒的闪光。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_crystal
+event_type:sound effect
+
+time_range_seconds:4.0 | 30.0
+source_reference_identifier:ref_chandelier
+audio_caption:吊灯水晶纤细的玻璃叮当声，近距离、通透。
+synchronization_note:在shot_02、shot_05和shot_08中出现；随吊灯每次脉动增强。
+
+generation_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5秒、17.5秒、21.5秒、26.0秒，每次都卡在节拍上 | Spoken lines: none. Singing: none | 只有一个戴面具的男人；面具从不摘下，脸从不露出 | @Image 1控制人物、房间、灯光和胶片质感 | 真人实拍35毫米胶片质感，有颗粒和光晕，无CGI光泽 | 无屏幕文字，无标志，钞票上无可辨认的文字
+```
+
+</details>
+
+[单页 · Case page](./x-2127593235941851405.md) · [原帖 · Source](https://x.com/MaAyyoub/status/2127593235941851405)
+
+### 6. [120 BPM 的赛璐璐舞蹈 MV · A cel-animated dance at 120 BPM](./x-2125504100670530040.md)
+
+`8s · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @criscxuan · 4 赞 · 0 收藏 · 3,056 浏览（2026-12-07 查看）
+
+先写全局设定（风格、节奏、舞台、角色），再给 12 个时间戳；用 120 BPM（每 0.5 秒一拍）把每个动作钉在鼓点上。
+
+<sub>Global block first (style, tempo, stage, character), then 12 timestamps; the 120 BPM grid (one beat every 0.5 s) is used to pin each move to a beat.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,503 字符）</summary>
+
+```text
+【全局设定】
+风格与画质：高预算新潮日系 2D 赛璐璐潮流音乐 MV 动画（Trigger 与 MAPPA 顶级作画质感），线条干净锐利，高饱和波普平涂光影，严禁出现 3D 塑料感。
+时长与节奏：8.0秒 | 精准 120 BPM（每0.5秒一拍）高能电子流行舞曲（Punchy Electro-Pop / Future Funk），底鼓与拍手声极其清脆干脆，无人声演唱。
+角色与舞台：深紫午夜色极简几何霓虹舞台背景。一名青春甜酷的二次元美少女舞者：银白发色发梢挑染荧光粉的高双马尾，脖子上挂着黑色猫耳头戴式耳机（初始未发光），身穿亮黄色露腰短款连帽卫衣、黑色百褶短裙、黑白条纹过膝袜。跨镜头严格保持五官、画风与服装一致；除特别说明外，所有切镜均为干脆的帧级硬切（Hard Cut），严禁画面溶解变形。
+【精确到鼓点的动画舞蹈分镜】
+[0.0s - 1.5s]（第1-3拍：转身甩发 + 震胸开场）
+音乐鼓点：0.0s 爆发饱满重低音底鼓叠加清脆拍手声（KICK + CLAP!），紧接轻快电子合成器节拍（0.5s、1.0s 各一轻拍）。
+镜头机位：镜头1，正面中全景固定镜头（膝盖以上）。
+人物舞姿：少女初始背对镜头，精准卡在 0.0s 重拍瞬间，利落 180 度转身面向镜头（银粉双马尾与黑色百褶裙随转身甩出流畅动态弧线），双手叉腰同步完成一次干脆的向上震胸卡点（Chest Pop）；随后踩准 0.5s 左点肩、1.0s 右点肩俏皮律动。
+
+画面文字：0.0s 转身定格瞬间，头顶上方弹出亮粉色波普描边粗体字“START!”，1.5s 时干脆消失。
+[1.5s - 2.0s]（第4拍：极速三连卡点之1——框眼手势）
+音乐鼓点：1.5s 清脆电子拍手声第1击（CLAP 1!）。
+镜头机位：1.5s 帧级硬切至镜头2，胸部以上正面近景镜头。
+人物舞姿：精准卡在 1.5s，少女双手拇指与食指张开成直角取景框架在双眼周围（双手框眼手势），头部向右侧俏皮歪头 15 度定格。
+画面文字：1.5s 瞬间，画面左上角弹出亮青色波普粗体字“POP”（原“START!”完全消失）。
+
+[2.0s - 2.5s]（第5拍：极速三连卡点之2——猫耳手势+爵士顶胯）
+音乐鼓点：2.0s 清脆电子军鼓拍手第2击，音调微升（CLAP 2!）。
+镜头机位：2.0s 帧级硬切至镜头3，侧面斜45度全身低角度仰拍镜头。
+人物舞姿：精准卡在 2.0s，少女双臂举过头顶手腕交叉比出俏皮V字猫耳手势，同时右腿微屈、左胯向侧面猛然发力顶出，完成一次大幅度爵士顶胯卡点（Hip Isolation Hit）。
+画面文字：2.0s 瞬间，画面右上角弹出亮黄色波普粗体字“LOCK”（左上角“POP”立即消失）。
+
+[2.5s - 3.5s]（第6-7拍：极速三连卡点之3——比枪开火+眨眼）
+音乐鼓点：2.5s 重军鼓第3击叠加俏皮电子激光音效（SNARE + PEW!）。
+镜头机位：2.5s 帧级硬切至镜头4，微倾斜荷兰角面部大特写。
+人物舞姿：精准卡在 2.5s，少女右手对准镜头比出标准单手手枪手势（Finger Gun）向前轻推作开火状，左眼单眼眨眼（Wink），嘴角扬起自信甜酷微笑，双马尾发梢因急停惯性轻微晃动。
+画面文字：2.5s 开枪瞬间，指尖旁（画面右下方）炸出带四角星芒装饰的亮粉色粗体字“BANG!”（右上角“LOCK”立即消失）。
+
+[3.5s - 5.5s]（第8-11拍：俯拍高速旋转 + 4.5s Drop 大开姿波浪律动）
+音乐鼓点：3.5s - 4.5s 为密集上扬的电子鼓滚奏蓄力（BUILD-UP ROLL）；精准在 4.5s 爆发超强 Future Bass 重低音高潮律动（HEAVY BASS DROP!）。
+镜头机位：3.5s 帧级硬切至镜头5，90度垂直正上方俯拍镜头；精准在 4.5s Drop 瞬间再次帧级硬切至镜头6，正面广角低机位冲击推镜并锁定。
+人物舞姿：3.5s - 4.5s（俯拍视角）少女单脚为轴顺时针高速原地旋转 360 度，黄色卫衣、黑色百褶裙与银粉双马尾完全甩开呈漂亮圆形；精准在 4.5s Drop 第一拍（切回正面广角瞬间），双脚宽距跳开稳稳踩地、双臂向斜上方飒爽张开卡点，紧接在 5.0s 完成一次丝滑的 S 型身体波浪律动（Body Wave）。
+画面文字：3.5s - 4.5s 旋转期间无文字；精准在 4.5s 踩地瞬间，少女身后的舞台背景墙亮起横跨全屏的巨型白粉渐变粗体字“DANCE”（文字位于人物后方图层，被前景少女身体轮廓自然遮挡）。
+
+[5.5s - 6.5s]（第12-13拍：音乐骤停静音定格陷阱）
+音乐鼓点：5.5s 瞬间所有鼓点与电子伴奏彻底切断归零静音！
+镜头机位：5.5s 帧级硬切至镜头7，正面胸部以上中近景固定镜头。
+人物舞姿：5.5s - 6.0s 少女右手食指竖在嘴唇前做出“嘘”的手势，全身连同发丝绝对静止定格半秒；6.0s - 6.5s 双手轻轻移至右脸颊旁准备收尾。
+画面文字：背景“DANCE”消失，5.5s 仅在嘴角旁浮现小号白色手写体“SHH...”，6.5s 瞬间消失。
+
+[6.5s - 8.0s]（第14-16拍：不切镜急推 + 脸颊比心亮灯绝杀）
+音乐鼓点：精准在 6.5s 爆发清脆闪亮的电子风铃音叠加饱满底鼓拍手（CHIME + KICK-CLAP!），欢快合成器尾音延续至 8.0s。
+镜头机位：保持镜头7不切镜，精准在 6.5s 鼓点瞬间触发一次干脆的镜头快速微推（Snap Zoom-In）并稳定锁死。
+人物舞姿：精准卡在 6.5s 重拍瞬间，少女双手在右脸颊旁拼出标准双手脸颊比心手势（Cheek Heart），双眼弯成月牙灿烂微笑；同一瞬间她脖子上的黑色猫耳耳机骤然亮起粉青双色霓虹光效，保持偶像舞台 Ending Pose 微微呼吸定格至 8.0s。
+画面文字：精准在 6.5s 比心瞬间，画面顶部正中央弹出闪耀亮黄色立体波普粗体大字“PERFECT”，稳定保持至 8.0s 结束。
+```
+
+</details>
+
+[单页 · Case page](./x-2125504100670530040.md) · [原帖 · Source](https://x.com/criscxuan/status/2125504100670530040)
 
 ## 起始模板 · Starter templates
 

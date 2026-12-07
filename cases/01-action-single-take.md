@@ -6,7 +6,7 @@ FPV 穿越、赛车、生物追逐，配硬性物理约束。
 
 One-take FPV chases, racing and creature action with hard physical constraints.
 
-> **4** 条案例（4 条有预览）· **0** 套起始模板 · 4 cases (4 with preview), 0 starter templates.  
+> **13** 条案例（13 条有预览）· **0** 套起始模板 · 13 cases (13 with preview), 0 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
@@ -14,11 +14,26 @@ One-take FPV chases, racing and creature action with hard physical constraints.
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125373412910747712.md"><img src="../previews/x-2125373412910747712.webp" width="260" alt="恐龙时代的 FPV 穿越"></a><br><a href="../cases/x-2125373412910747712.md"><b>恐龙时代的 FPV 穿越</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125950604694667400.md"><img src="../previews/x-2125950604694667400.webp" width="260" alt="70 年代港式武侠打斗"></a><br><a href="../cases/x-2125950604694667400.md"><b>70 年代港式武侠打斗</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 中文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125537498659225849.md"><img src="../previews/x-2125537498659225849.webp" width="260" alt="草原上的猎豹追逐"></a><br><a href="../cases/x-2125537498659225849.md"><b>草原上的猎豹追逐</b></a><br><sub>20s · 21:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2125719013473014266.md"><img src="../previews/x-2125719013473014266.webp" width="260" alt="碎石坡上的山地追逐"></a><br><a href="../cases/x-2125719013473014266.md"><b>碎石坡上的山地追逐</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125719013473014266.md"><img src="../previews/x-2125719013473014266.webp" width="260" alt="碎石坡上的山地追逐"></a><br><a href="../cases/x-2125719013473014266.md"><b>碎石坡上的山地追逐</b></a><br><sub>15s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127865733858394435.md"><img src="../previews/x-2127865733858394435.webp" width="260" alt="坍塌桥梁上的公交营救"></a><br><a href="../cases/x-2127865733858394435.md"><b>坍塌桥梁上的公交营救</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126045556946731324.md"><img src="../previews/x-2126045556946731324.webp" width="260" alt="毫秒定胜负的赛车决赛"></a><br><a href="../cases/x-2126045556946731324.md"><b>毫秒定胜负的赛车决赛</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2126644451611123786.md"><img src="../previews/x-2126644451611123786.webp" width="82" height="146" alt="开放世界游戏直播画面"></a><br><a href="../cases/x-2126644451611123786.md"><b>开放世界游戏直播画面</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125775625797632020.md"><img src="../previews/x-2125775625797632020.webp" width="260" alt="工业场馆里的机器人拳击"></a><br><a href="../cases/x-2125775625797632020.md"><b>工业场馆里的机器人拳击</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125794173051953252.md"><img src="../previews/x-2125794173051953252.webp" width="260" alt="霓虹雨夜里的两台战斗机器"></a><br><a href="../cases/x-2125794173051953252.md"><b>霓虹雨夜里的两台战斗机器</b></a><br><sub>时长未写 · 16:9 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127750955588571286.md"><img src="../previews/x-2127750955588571286.webp" width="260" alt="石兽冲进市中心十字路口"></a><br><a href="../cases/x-2127750955588571286.md"><b>石兽冲进市中心十字路口</b></a><br><sub>30s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128074198404997574.md"><img src="../previews/x-2128074198404997574.webp" width="260" alt="夜路摩托追逐一镜到底"></a><br><a href="../cases/x-2128074198404997574.md"><b>夜路摩托追逐一镜到底</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125654127535665301.md"><img src="../previews/x-2125654127535665301.webp" width="260" alt="宽银幕沙漠动作段落"></a><br><a href="../cases/x-2125654127535665301.md"><b>宽银幕沙漠动作段落</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127711810220601643.md"><img src="../previews/x-2127711810220601643.webp" width="260" alt="超级英雄女主对抗巨型怪兽（24 个镜头）"></a><br><a href="../cases/x-2127711810220601643.md"><b>超级英雄女主对抗巨型怪兽（24 个镜头）</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 </tr>
 </table>
 
@@ -51,7 +66,248 @@ Global style lock: cinematic photoreal FPV documentary footage, consistent creat
 
 [单页 · Case page](./x-2125373412910747712.md) · [原帖 · Source](https://x.com/abulu8/status/2125373412910747712)
 
-### 2. [草原上的猎豹追逐 · A cheetah chase across the savannah](./x-2125537498659225849.md)
+### 2. [70 年代港式武侠打斗 · An old-school Hong Kong kung fu sequence](./x-2125950604694667400.md)
+
+`时长未写 · 16:9 · 文生视频 · 中文提示词` · 社区 · X · @abulu8 · 115 赞 · 43 收藏 · 15,062 浏览（2026-12-07 查看）
+
+先写全局画质块（宽银幕 2.35:1、褪色 Eastmancolor、胶片颗粒、雨夜与灯笼光），再给 11 个带时间戳的动作段。
+
+<sub>A global look block comes first (Techniscope 2.35:1, faded Eastmancolor, film grain, rain and lantern lighting), then 11 timestamped action beats.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（6,115 字符）</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。
+
+夜景是那个年代的摄影棚做法：深蓝色滤光的夜色，雨塔浇下的人造大雨，雨丝在逆光中呈亮白色的斜线；巷子里的灯笼与面摊的炉火提供暖橙色的点光源，与冷蓝的夜色形成强烈对比。硬光、强轮廓光，人物脸上有明显的油彩妆感，被雨水打湿后泛着光。
+
+所有特效都是实拍物理效果：吊威亚的腾跃与跨屋顶飞跃、真实碎裂飞溅的瓦片、兵器撞击的火星、溅起的水花。全片绝对没有能量光效、气功光或数字特效。
+
+声音是那个年代的后期配音质感：兵器碰撞声、瓦片碎裂声略微过响、过干净；每一次重击配一记鼓点；哗哗的雨声、巷子里面锅的咕嘟声与紧张急促的古筝配乐从第一帧贯穿到最后一帧。
+
+【沈孤鸿·铁扇书生】
+
+成年东亚男性，约二十八岁，身高 5 英尺 11 寸，身形修长匀称，肩背挺直，比例正常的成年男性体型。黑色长发在脑后束成一束，额前两缕湿发贴着脸颊；剑眉星目，神情沉静。淡青色书生长衫，外罩深灰色薄披风，黑色细腰带，被雨淋透后贴在身上。黑色布靴。
+
+兵器是一把铁骨折扇：十二根乌黑精铁扇骨，扇面白底黑字书法，展开时扇沿锋利。合拢时是一根短棍，展开时是一面扇形的盾。
+
+他冷静、优雅、干净利落。
+
+【鬼面·夜行刺客】
+
+成年东亚男性，身高 6 英尺 1 寸，身形精瘦修长，四肢细长，比例正常的成年男性体型。全身黑色紧身夜行衣，束袖，黑腰带。脸上戴一张白色鬼脸面具：惨白底色，两道上挑的黑色眉眼描线，嘴部一道咧开的红色裂口。面具后露出几缕凌乱的黑发。
+
+兵器是一对钢制双钩：每把钩长约三尺，钩头弯曲如月牙，护手处一片月牙形的刃。
+
+他快、诡、阴，专从刁钻角度勾、拉、劈。
+
+【体型比例·必须严格遵守】
+
+沈孤鸿 5 英尺 11 寸，鬼面 6 英尺 1 寸。鬼面略高、更瘦长。全程严格保持。
+
+【人体与兵器完整性·防变形·必须严格遵守】
+
+画面中每个人始终是两条手臂、两条腿、一个头，每只手五根手指，关节只在正常的方向弯曲。
+
+所有人的面孔在任何速度、任何角度下都保持稳定，五官不得拉伸、融化、错位或互换。鬼面的面具始终是一张完整的硬质面具，形状与图案不得变形，直到 27 秒被劈开。
+
+兵器是刚性的：折扇的十二根扇骨始终笔直、数量不变；双钩始终是两把，钩身不得弯曲、拉长、融化或变成别的形状。兵器始终握在手里，不得与手掌融合、不得穿过身体。
+
+两名打斗者的肢体不得缠绕在一起。每一次接触都是清晰的一击——出手、接触、分开，两个身体的轮廓在每一帧都清楚可辨。
+
+每个动作是一道干净的单一弧线，有明确的起点与终点。快，但每一帧都是一个完整、清晰、结构正确的身体。
+
+【场景：雨夜古镇屋顶】
+
+一座古镇的屋顶群，夜晚，大雨。
+
+层层叠叠的深灰色瓦片屋顶，坡度陡峭，雨水顺着瓦槽流下，屋檐边缘挂着水帘。屋脊上有翘起的檐角与陶制脊兽。屋顶之间有窄窄的巷子间隙。几处屋顶上立着砖砌烟囱。两座屋顶之间横拉着一根粗麻绳，挂着一排被雨淋湿的布幡。屋顶下方是狭窄的石板巷子，挂着红色纸灯笼，灯光从下方照上来，在湿瓦上反出一片片橙光。屋顶群的尽头是一座三层木结构钟楼，顶层挂着一口巨大的铜钟。
+
+【可破坏结构】瓦片、脊兽、檐角、烟囱、麻绳与布幡、钟楼木栏——全部可以被踩碎、劈飞、割断、撞穿。被踩碎的瓦片会滑落掉进巷子里。已损坏处永久保持。
+
+【刚性空间锚点】屋顶群的排列、两屋之间的麻绳、钟楼的位置、巷子里的灯笼与面摊，全片绝不漂移、消失或改变数量。
+
+【环境中的人·背景层·必须严格遵守】
+
+屋顶下方的巷子与周围的窗户里有几个过夜生活的镇上百姓，他们只存在于背景与中景，是环境的一部分：
+
+巷子里，一个面摊撑着油布雨棚，矮胖的老板系着白围裙在热气腾腾的锅前用长筷子捞面，两个穿粗布短衫的客人坐在矮凳上端碗吃面；一个瘦小的打更人戴斗笠、披蓑衣，提着灯笼、敲着竹梆子在巷子里走着；对面二楼一扇木格窗里亮着灯，一个白发老妇人坐在窗边纳鞋底。
+
+他们一开始各做各的事。随着瓦片从屋顶滑落砸进巷子、打斗声越来越响，他们陆续抬头往上看，反应写在下方的时间段里。
+
+人数固定：面摊老板一人、吃面客人两人、打更人一人、窗边老妇人一人，共五人，全片绝不增减。
+
+他们全程待在巷子里与窗户后，绝不上屋顶、绝不靠近两名打斗者、绝不加入打斗、绝不被兵器碰到。他们在画面中始终比打斗者小、离镜头更远，只在广角与俯拍镜头中出现，不给单独的特写。
+
+【全片从第一帧到最后一帧都是恶斗·必须严格遵守】
+
+第 0 帧已经在打。没有开场对峙、没有亮相。
+
+第 0 秒到第 30 秒，攻防与追逐一刻不停，任何一秒都不允许出现没有攻防或没有高速移动的画面。背景百姓的反应只在打斗的同一画面中发生，绝不打断打斗。最后一帧依然处在高速运动中。
+
+绝对禁止：对峙、凝视、站着不动、单独的表情镜头、僵持、蓄力、摆架势、慢动作、停顿、结尾的静止画面、定格。
+
+变焦急推只作为 0.3 秒的插入，插完立刻回到打斗。
+
+【屋顶的物理】湿瓦是滑的：急停与落脚时脚下有真实的打滑、瓦片碎裂、碎瓦顺坡滑落、水花溅起。每次跨越屋顶间隙都是一次真实的腾空飞跃，有起跳、滞空与落地冲击。扇子展开时扇开一片雨幕；双钩挥过时甩出一道水线；兵器相撞的火星在雨中溅开即灭。
+
+【密度】全片每秒 4—6 次清晰的攻防或追逐状态变化，下方每段写明了交击次数，必须全部打出来。速度快，但不是快进，不用模糊残影掩盖动作。
+
+【伤害等级 0】无血、无伤口。凶狠体现为：衣衫被钩破、兵器撞出火星、瓦片被踩碎、被震退滑行、险些滑下屋顶。
+
+【胜负】沈孤鸿赢：鬼面的双钩被打落，面具被劈成两半。
+
+【对白规则】本片没有任何台词、对白、旁白或内心独白。所有文字都是画面说明，绝对不得念出、不得配音。
+
+【运镜·七十年代武侠语法】
+
+不使用现代手持晃动与 FPV。使用：沿屋脊方向的横移跟拍；跨越间隙时的低角度仰拍；从高处俯拍屋顶群与巷子，交代位置与间隙；0.3 秒变焦急推插入。
+
+近景与广角交替：每一段贴身快打之后立即切回广角，让观众看清两人在哪个屋顶、离边缘多远、下方巷子里的百姓在做什么。
+
+━━━━━━━━━━━━━━━━━━
+
+【0.0—3.0 秒｜开打·八次交击】
+
+第 0 帧：固定低角度广角，雨夜屋顶，鬼面的双钩正从左右两侧勾向沈孤鸿的脖子——沈孤鸿"啪"地展开铁扇一挡，两只钩头同时撞在扇骨上，火星在雨中溅开即灭。
+
+紧接着：沈孤鸿合扇点向鬼面手腕，鬼面撤钩；鬼面左钩低扫脚踝，沈孤鸿抬脚，钩子刮碎一片瓦；右钩上撩，沈孤鸿仰身，钩尖擦过他的下巴前方；沈孤鸿合扇横砸鬼面的肩头，鬼面侧身卸开；鬼面双钩剪向他的腰，沈孤鸿展扇下压，压住双钩，借力后翻，落在屋脊上。
+
+画面下方的巷子里，面摊老板正在捞面，打更人敲着梆子慢慢走过，谁都没有抬头。
+
+每一次碰撞配一记鼓点。
+
+【3.0—6.0 秒｜屋脊·九次交击】
+
+横移跟拍，沿屋脊方向。
+
+两人在窄窄的屋脊上快打：鬼面左钩劈、右钩勾、左钩拉，沈孤鸿扇子开合连挡三下；鬼面一钩勾住扇沿往外拉，沈孤鸿顺势转身把钩带偏，两人分开；鬼面一脚踹来，沈孤鸿侧身让过，鬼面的脚踩碎一只陶脊兽，碎片滚下屋坡；沈孤鸿合扇连点鬼面胸口两下，鬼面连退两步，脚下打滑往屋坡下滑去——他把一只钩子勾在屋脊上稳住，翻身冲回屋脊。
+
+俯拍可见：脊兽的碎片掉进巷子，砸在面摊的油布雨棚上弹开。面摊老板举着长筷子抬头往上看，两个吃面的客人端着碗跟着抬头。
+
+【6.0—9.0 秒｜飞越巷子·七次交击】
+
+鬼面一钩横扫，沈孤鸿向后一跃——腾空跳过一条巷子的间隙，落在对面的屋顶上，脚下一滑，瓦片碎了一片。
+
+低角度仰拍，背景是雨夜天空：鬼面紧跟着腾空飞越巷子，双钩高举在空中劈下——沈孤鸿展扇上挡，钩刃撞在扇骨上，一串火星；鬼面落地即连攻：左钩、右钩、扫腿——沈孤鸿连格两下，跳起躲过扫腿；在空中一扇拍在鬼面的面具上，"当"的一声，鬼面的头被拍得偏向一侧，面具完好。
+
+两人在空中飞越巷子时，下方的打更人停下脚步，仰起斗笠，手里的梆子停在半空。
+
+【9.0—12.0 秒｜麻绳·七次交击】
+
+两人追打到横在两屋之间的麻绳旁。
+
+沈孤鸿跳上麻绳，在摇晃的绳子上向前奔跑，脚下布幡乱甩；鬼面追到绳边挥钩连砍两下，沈孤鸿在绳上左右跳躲；鬼面一钩割断一条布幡，布幡在雨中飘落，落向对面的木格窗；鬼面第四钩割断了麻绳——
+
+绳子断开的瞬间，沈孤鸿抓住断绳的一头荡了出去，在空中划过一道弧，双脚蹬中鬼面的胸口，鬼面倒飞出去，背部撞上一根砖砌烟囱，烟囱顶端的砖块崩落了几块。
+
+背景中，飘落的布幡擦过对面那扇亮灯的窗户，窗边的老妇人放下鞋底，推开窗探出头来。
+
+【12.0—15.0 秒｜连钩·九次交击】
+
+切回广角交代位置，再进入近景。
+
+鬼面从烟囱前弹起，把双钩的钩尾"咔"地扣在一起，连成一把两头带钩的长兵器，在身前抡成一个圆。
+
+近景快打：长钩左头横扫，沈孤鸿展扇挡；右头回扫，合扇格；长钩当头劈下，沈孤鸿侧身让过，长钩劈碎一大片瓦；鬼面抡钩扫下盘，沈孤鸿跳起；落地时一扇横削，鬼面竖钩挡住；两人分开半步，鬼面长钩直捅，沈孤鸿侧身，扇骨顺着钩杆滑下去，敲在鬼面的手指上，鬼面手一松，长钩脱手又被他另一只手抓回。
+
+【15.0—18.0 秒｜险境·八次交击】
+
+固定广角：鬼面抡着长钩连扫，把沈孤鸿一步步逼向屋檐边缘，正好在面摊的正上方。
+
+沈孤鸿退一步挡一下：挡、挡、挡——第四步，他的脚后跟已经踩在屋檐最边上，碎瓦从他脚边滑落，掉进下面的巷子，砸在面摊旁的灯笼上，灯笼剧烈晃荡。两个吃面的客人吓得同时从矮凳上站起来往后缩，面摊老板护着锅往后退。
+
+鬼面长钩全力横扫——沈孤鸿向后一仰，整个上半身探出屋檐之外，长钩从他胸口上方掠过；他借这一仰的势，单脚勾住屋檐翻转一圈，翻回屋顶上，落在鬼面身侧，一扇拍在鬼面的手肘上，鬼面的长钩扫了个空。
+
+【18.0—21.0 秒｜拆钩·八次交击】
+
+近景：沈孤鸿展开铁扇，扇骨卡进双钩相扣的连接处，用力一拧——"咔"的一声，扣子松开，长钩重新分成两把双钩。
+
+鬼面左右手各抓一把，从两侧同时攻来：左钩劈——沈孤鸿合扇格；右钩勾——他展扇挡；双钩同时剪——他后跃；鬼面追上来又是三钩连环，沈孤鸿连闪三下，最后一闪时他已经跳上了通往钟楼的屋顶。
+
+【21.0—24.0 秒｜钟楼·七次交击】
+
+横移跟拍。两人沿着屋顶一路追打到钟楼。
+
+沈孤鸿踩着屋檐纵身一跃，抓住钟楼二层的木栏翻了上去；鬼面紧随其后翻上来。两人在钟楼顶层的木栏边快打：鬼面右钩劈下，沈孤鸿侧身，钩子劈断一截木栏，木头掉进雨里；鬼面左钩横扫，沈孤鸿弯腰，钩子"当"地一声刮在大铜钟上，铜钟嗡嗡长鸣；沈孤鸿合扇连点鬼面左手腕两下，左钩脱手，旋转着飞出钟楼。
+
+俯拍可见：左钩翻转着坠进下方的巷子，"哆"地钉在打更人脚前一步远的石板缝里。打更人吓得一屁股坐在地上，梆子和灯笼都掉了。
+
+【24.0—27.0 秒｜破面·七次交击】
+
+鬼面只剩一把右钩，嘶吼着全力劈下。
+
+沈孤鸿展扇向上一托，接住钩刃，顺势一转扇面把钩子绞开；鬼面空出右手，转身一脚踹来，沈孤鸿侧身，那一脚踹在铜钟上，铜钟又是一声巨响；沈孤鸿合扇敲在鬼面的右手腕上，右钩也脱手，钉进钟楼的木柱里；鬼面空手扑来，沈孤鸿展扇——
+
+扇沿从鬼面的面具正中竖着划过。
+
+【27.0—30.0 秒｜收尾·仍在运动中】
+
+0.3 秒变焦急推插入：白色鬼脸面具沿着正中一道细线裂开。
+
+面具分成左右两半，从鬼面脸上滑落，翻转着飘向下方的巷子——露出面具后一张惊愕的、被雨水打湿的普通男人的脸。他捂着脸踉跄后退，脚下一滑，从钟楼的栏杆缺口处摔了出去，落在下方一座屋顶上，顺着湿瓦一路滑下去，跌进面摊旁边的一堆竹筐里，竹筐四散滚开。
+
+面摊的两个客人跳起来端着碗闪到一边；面摊老板举着长筷子目瞪口呆；对面窗边的老妇人捂住了嘴；坐在地上的打更人张大嘴仰头看着。
+
+沈孤鸿已经从钟楼上纵身跃下，在雨中飞越屋顶，一边飞跃一边"啪"地合上铁扇。
+
+最后一帧依然在运动中：沈孤鸿在大雨中凌空跃过面摊上方的巷子，披风在身后展开；两半白色面具在雨中翻转下坠；铜钟还在摇晃长鸣；下方巷子里的竹筐还在滚动，面摊的蒸汽还在升腾，几个百姓仰着头看着他飞过。横移跟拍随着他的飞跃持续移动，画面在运动中结束。
+
+━━━━━━━━━━━━━━━━━━
+
+【全局约束】
+
+masterpiece, highest quality，1970 年代香港武侠片质感。
+
+两名打斗者：沈孤鸿始终是淡青长衫深灰披风束发；鬼面始终是黑色夜行衣，白色鬼脸面具在 27 秒前全程戴着。
+
+背景百姓始终是五人：面摊老板、两名吃面客人、打更人、窗边老妇人。他们全程只在巷子与窗户里，绝不上屋顶、绝不靠近打斗者。
+
+兵器只有一把铁扇与一对双钩。双钩在 12—18 秒相扣为长兵器，18 秒被拆开；左钩在 23 秒飞落巷子钉在石板上，右钩在 26 秒钉入木柱。
+
+所有人物的面孔、肢体与兵器全程结构稳定，绝不变形。
+
+破坏只能单向累积，必须由实际接触触发。体型差全程保持。
+
+全片 30 秒无任何静止时刻，最后一帧处于运动中。
+
+【负面提示词】
+
+面部变形，面部融化，五官错位，五官拉伸，换脸，脸部抖动，表情扭曲失真，面具变形，面具图案改变，面具提前破裂，面具消失；
+
+肢体变形，肢体扭曲，多手，多腿，多指，少指，关节反向弯曲，肢体缠绕在一起，两个身体融合，身体穿模，手臂穿过身体，人体比例异常，身体拉长，躯干扭曲；
+
+兵器变形，扇骨弯曲，扇骨数量变化，双钩弯曲，双钩拉长，双钩融化，兵器与手掌融合，兵器穿过身体，兵器凭空出现或消失，兵器复制，出现第三把钩；
+
+背景人物数量变化，背景人物复制，路人上屋顶，路人靠近打斗者，路人加入打斗，路人被打到，路人被钩子击中，路人特写，路人面部变形，路人与环境融合，人群拥挤，出现第六个百姓；
+
+画面闪烁，帧间抖动，形体在帧间漂移，人物在帧间变换形状，模糊残影掩盖动作，快进感，跳帧加速；
+
+开场对峙，亮相，对视，凝视，站着不动，单独的表情镜头，变焦急推超过 0.3 秒，僵持，蓄力，摆架势，停顿，节奏缓慢，打斗中断，一招一停，互相等待，全片慢动作，结尾静止，定格帧，最后一帧静止；
+
+能量光效，气功光，发光武器，数字特效，CGI 质感，粒子特效；
+
+现代数字摄影质感，饱和鲜艳的现代调色，手持晃动，FPV 运动，无人机镜头；
+
+流血，伤口，死亡；
+
+台词，对白，旁白，字幕，人名字幕，Logo，水印；
+
+体型差消失，沈孤鸿比鬼面高；
+
+雨停，白天，晴天，屋顶消失，钟楼消失，面摊消失，现代建筑，室内场景，破坏复原；
+
+硬切成黑屏，镜头瞬移，人物出画，低清晰度，卡顿，卡通渲染，动漫风格，3D 渲染。
+```
+
+</details>
+
+[单页 · Case page](./x-2125950604694667400.md) · [原帖 · Source](https://x.com/abulu8/status/2125950604694667400)
+
+### 3. [草原上的猎豹追逐 · A cheetah chase across the savannah](./x-2125537498659225849.md)
 
 `20s · 21:9 · 文生视频 · 英文提示词` · 社区 · X · @abulu8 · 145 赞 · 95 收藏 · 19,010 浏览（2026-12-07 查看）
 
@@ -78,7 +334,7 @@ Global style lock: photoreal cinematic FPV; the camera stays low, the animals st
 
 [单页 · Case page](./x-2125537498659225849.md) · [原帖 · Source](https://x.com/abulu8/status/2125537498659225849)
 
-### 3. [碎石坡上的山地追逐 · A mountain chase down a scree chute](./x-2125719013473014266.md)
+### 4. [碎石坡上的山地追逐 · A mountain chase down a scree chute](./x-2125719013473014266.md)
 
 `15s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @abulu8 · 121 赞 · 80 收藏 · 11,489 浏览（2026-12-07 查看）
 
@@ -107,7 +363,35 @@ Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing ri
 
 [单页 · Case page](./x-2125719013473014266.md) · [原帖 · Source](https://x.com/abulu8/status/2125719013473014266)
 
-### 4. [毫秒定胜负的赛车决赛 · A racing final decided in milliseconds](./x-2126045556946731324.md)
+### 5. [坍塌桥梁上的公交营救 · Bus rescue on a collapsing bridge](./x-2127865733858394435.md)
+
+`时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 65 赞 · 6 收藏 · 7,242 浏览（2026-12-07 查看）
+
+开头一段交代场景（锈蚀拱桥、暴雨、编号 14 的黄色公交），随后四个时间戳和三句引号台词。
+
+<sub>One setup paragraph (bridge, rain, a yellow bus labelled "14"), four timestamps, and three quoted lines of speech.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,398 字符）</summary>
+
+```text
+Cinematic thriller sequence set on a massive rusty steel arch bridge over dark, churning river water at night during heavy rain. Warm amber streetlights glow through mist and rain. A yellow bus labeled "14" drives across the wet asphalt road while deep cracks spread across the pavement. A male construction worker in a white hard hat and high-visibility orange safety vest runs toward the bus and urgently helps passengers exit one by one while a female officer in a dark blue uniform sits in the driver's seat. As the road fractures violently and snaps cables, a huge slab of the bridge deck collapses into the dark river with a massive splash while the bus stops right at the edge. The officer steps out into the rain toward the worker. Moody color grading with deep teal shadows and warm amber highlights, realistic water spray, dramatic camera movements, high-tension live-action film look.
+2. Scene-by-Scene Prompts
+Opening & Structural Tension (00:00 – 00:03):
+High-angle wide shot of a dark rusty steel arch bridge over turbulent river water at night in pouring rain, a yellow bus with bright headlights crossing the wet deck, cutting to a tight close-up of rain-soaked heavy steel bolts and rivets on the bridge structure with warm bokeh lights in the background, cinematic thriller lighting.
+Evacuation & Cracks (00:04 – 00:12):
+Low-angle tracking shot on a cracked wet bridge road at night in heavy rain as a male worker in a white hard hat and orange reflective vest runs up to a yellow bus, helping passengers climb out onto the asphalt while a female officer in a dark uniform watches from the driver's seat, urgent dialogue, dramatic rain and mist.
+The Collapse & Near Miss (00:13 – 00:25):
+Intense dramatic action sequence on a crumbling steel bridge at night in heavy rain: deep fissures open in the road, a snapped cable whips across, the yellow bus numbered "14" halts near the edge as the officer grips the steering wheel, and a massive section of fractured roadway plunges into the dark river below with a huge splash of water and debris.
+Aftermath & Relief (00:26 – 00:29):
+Medium shot in pouring rain at night as the female uniform officer steps out of the yellow bus and walks forward past the worker near the front of the bus, soaking wet, moody teal and amber cinematic lighting, followed by a clean black title card reading "IRON BRIDGE" in bold white sans-serif letters.
+```
+
+</details>
+
+[单页 · Case page](./x-2127865733858394435.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2127865733858394435)
+
+### 6. [毫秒定胜负的赛车决赛 · A racing final decided in milliseconds](./x-2126045556946731324.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 55 赞 · 7 收藏 · 11,428 浏览（2026-12-07 查看）
 
@@ -149,6 +433,782 @@ AVOID: Slow motion, crashes, fire, blood, real car brand logos, cartoon look, sl
 </details>
 
 [单页 · Case page](./x-2126045556946731324.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2126045556946731324)
+
+### 7. [开放世界游戏直播画面 · Open world gaming livestream using MAGI-2 on AZ8](./x-2126644451611123786.md)
+
+`15s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @abs_crea8or · 46 赞 · 13 收藏 · 2,853 浏览（2026-12-07 查看）
+
+描述一段荒漠边境题材的 PC 游戏直播画面；15 秒，四个时间戳，三句引号台词。
+
+<sub>Describes a PC game livestream of a desert frontier; 15 s, four timestamps and three quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,945 字符）</summary>
+
+```text
+Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world action game set in a dusty desert frontier region with red rock canyons, a long highway, an old railroad and a small roadside town. The entire video must look like a real PC gaming screen recording, with gameplay occupying approximately 85-90% of the screen and a small rectangular facecam overlay fixed on the right side showing one young adult man in a headset, sitting in an RGB-lit gaming setup, reacting naturally. The gameplay must remain the main focus at all times.
+
+Start (0-4s) with a male game protagonist in a worn leather vest, cowboy hat and sunglasses, running alongside a fast-moving freight train at golden hour, with a third-person camera behind him. A clean minimal HUD with a mini-map and a "reach the cargo car" objective marker sits in the corner. He leaps onto a ladder and climbs onto the roof of a boxcar as wind whips his clothes and dust kicks up. In the facecam, the streamer leans forward, eyes wide, gripping his controller.
+
+At 4-9s, he sprints across the train rooftops, jumping between moving cars as the train rounds a curve beside a deep canyon. A rival pickup truck with fictional markings races alongside on the dirt road, and its driver tries to ram the train. In the facecam, he shouts "No way, keep going!" and slaps his desk.
+
+At 9-13s, he reaches the cargo car, kicks open the door and grabs a glowing crate. The train enters a wooden trestle bridge, and he leaps off the roof, glides down with a parachute and lands on the bed of the pickup truck as it speeds alongside. Dust, sparks and realistic physics sell the landing. In the facecam, he throws his hands up, laughing in disbelief.
+
+At 13-15s, the truck swerves, launches off a dirt ramp and sails over the canyon in a brief slow-motion moment before landing hard, kicking up a huge cloud of dust. The screen shows a clean "mission passed" style banner with a subtle cinematic pull-back. In the facecam, the streamer stands up, celebrates with a victory shout and then drops back into his chair, laughing.
+
+Use realistic AAA open-world game graphics, a consistent character, vehicles and environment throughout, a smooth continuous gameplay camera, realistic physics and dust effects, detailed textures, volumetric lighting, warm golden-hour tones and natural motion blur. Keep the action non-graphic with no gore and no visible casualties.
+
+No real-world camera shots outside the gaming screen, no unnecessary transitions or unrelated scenes, no distorted vehicles, faces, hands or objects, no random UI changes, no flickering and no visual glitches. No game logos, watermarks or copyrighted character likenesses.
+
+The final result must look like an authentic PC gaming livestream recording, not a cinematic movie about someone playing a game. The streamer appears only inside the small facecam overlay on the right side.
+```
+
+</details>
+
+[单页 · Case page](./x-2126644451611123786.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2126644451611123786)
+
+### 8. [工业场馆里的机器人拳击 · Robot boxing in an industrial arena](./x-2125775625797632020.md)
+
+`时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @VirgowatiShema · 32 赞 · 3 收藏 · 934 浏览（2026-12-07 查看）
+
+不到 850 字符：一个场馆、两台机器人、一场比赛。很短，但画面清楚。
+
+<sub>Under 850 characters: one arena, two robots, one match. A compact prompt that still reads as a single clear scene.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（830 字符）</summary>
+
+```text
+A premium futuristic robot boxing match inside a huge industrial arena. Two athletic humanoid robots stand opposite each other inside a glowing circular ring. One robot is white and chrome, the other is matte black with orange illuminated details. They exchange extremely fast but believable boxing combinations: jab, block, dodge, body movement, counterpunch and spinning strike. Their feet maintain realistic contact with the floor and every movement has convincing mechanical weight. The camera moves around the ring with dynamic sports cinematography, alternating wide shots, close-ups of mechanical fists, slow-motion impact moments and tracking shots. Spectators appear only as abstract silhouettes. No visible damage or gore. Ultra HD, sharp colors, realistic metal textures, dramatic arena lighting, cinematic 1080p, 16:9.
+```
+
+</details>
+
+[单页 · Case page](./x-2125775625797632020.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125775625797632020)
+
+### 9. [霓虹雨夜里的两台战斗机器 · Two machines face off in neon rain](./x-2125794173051953252.md)
+
+`时长未写 · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @VirgowatiShema · 24 赞 · 4 收藏 · 609 浏览（2026-12-07 查看）
+
+778 字符的短提示词：雨夜城市里银色战斗机器人的一场对战；不用时间戳。
+
+<sub>A 778-character prompt for a single rain-soaked night fight between a silver combat robot and an opponent; no timestamps.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（778 字符）</summary>
+
+```text
+A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A sleek silver humanoid combat robot with glowing blue eyes faces a massive mechanical beast made of dark industrial metal. Heavy rain falls through neon reflections on the wet street. The two machines sprint toward each other, leap simultaneously, collide in mid-air, exchange several fast mechanical strikes, then slide across the wet pavement and rise into a dramatic final face-off. Realistic metal surfaces, detailed mechanical joints, believable weight and physics, dynamic handheld camera, low-angle tracking shots, fast cinematic cuts, dramatic rim lighting, volumetric rain, sharp reflections, intense but non-graphic action, ultra HD, 1080p, extremely sharp colors, cinematic realism, 16:9.
+```
+
+</details>
+
+[单页 · Case page](./x-2125794173051953252.md) · [原帖 · Source](https://x.com/VirgowatiShema/status/2125794173051953252)
+
+### 10. [石兽冲进市中心十字路口 · A stone beast rampages through a downtown intersection](./x-2127750955588571286.md)
+
+`30s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @0kncn · 14 赞 · 12 收藏 · 1,991 浏览（2026-12-07 查看）
+
+先用 [Generation Goal] 段概括整场战斗，再把 0–30 秒分成九个带名字的节拍（BREAKTHROUGH、SMASH、SWIPE、FIRST BREATH、THROW、VOLLEY、BEAM CLASH、FINISH、AFTERMATH）。
+
+<sub>A [Generation Goal] paragraph summarises the whole fight, then nine named beats (BREAKTHROUGH, SMASH, SWIPE, FIRST BREATH, THROW, VOLLEY, BEAM CLASH, FINISH, AFTERMATH) across 0–30 s.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（14,459 字符）</summary>
+
+```text
+[Generation Goal]
+One continuous fight in the late afternoon at a huge downtown intersection. A colossal stone beast smashes through the elevated train viaduct and charges down the avenue while a crowd flees past Nova. It attacks her again and again with its fists, a hurled taxi and two blasts of green plasma breath from its mouth. Nova dodges in the air, hits back with a volley of blasts, then meets its second breath head-on with her full beam. The two beams lock in the middle of the avenue; Nova overpowers the green breath, drives her beam into the beast's mouth and chest, and finishes with a diving strike that brings it crashing down in front of the tower of giant screens.
+
+[Reference Material Roles]
+@[Image 1] defines only Nova: a 25-year-old woman, 1.7 m tall, platinum white pixie cut with darker roots, pale ice-blue eyes, faint freckles, black boiled-leather armour plates on shoulders, chest, forearms and shins over a black quilted suit, a high leather collar, blued-steel gauntlet knuckles, fingerless gloves, a wide black belt with pouches, black boots, an old scar line across the left forearm plate. 100% matches the reference.
+@[Image 2 ]defines only the beast: an alligator-snapping-turtle head with a hooked, chipped dark horn beak and wet dark amber eyes, a silverback-gorilla body that charges on its knuckles, hexagonal charcoal basalt plates set like pangolin scales with thin dull orange molten seams between them, folded grey elephant-like hide at the elbows, wrists and neck, a snapped steel street-lamp pole and twisted rusty rebar embedded in its left shoulder, concrete and asphalt chunks stuck to its forearms. 100% matches the reference. Its body, surfaces and colours come from @[Image 2]; its surroundings come from @[Image 3].
+@[Image 3] defines only the place and its light: the downtown intersection, the skyscrapers, the elevated train viaduct across the far side, the tower wrapped in giant colour screens straight ahead, the abandoned yellow taxis with open doors on the left, the bus stopped across the lanes, the crosswalk stripes, and the low late-afternoon sun shining down the avenue between the towers.
+
+[Scale — the point of the shot]
+The beast is 30 m tall at the shoulder hump: as tall as a ten-storey building, twice the height of the elevated viaduct, half the height of the screen tower. Its head alone is the size of a city bus; each fist is bigger than a bus. Standing, Nova reaches only halfway up one of its planted knuckles. Even when she flies 5 m up she is smaller than its forearm. When it rears up its head is level with the tenth floor of the towers. The camera always looks up at it, and its body fills most of the frame height whenever it is close.
+
+[Fight Style Lock]
+The beast fights like an enraged silverback: every attack is heavy and committed, the whole body thrown behind it, with a short visible wind-up before each blow so every hit reads clearly. Its blows land with full weight: asphalt bursts, cars flip, glass explodes, the ground jumps. Nova never trades fist blows with it: she moves fast and light, staying out of reach by short bursts of flight, and strikes with energy from her palms; her strikes are as powerful as its blows. Every attack gets an immediate answer.
+
+[The Green Breath — drawn exactly this way every time]
+BUILD-UP: a deep green light kindles in the beast's throat and runs along every molten seam of its body from the tail end forward to the neck, turning the seams from dull orange to bright acid green, plate by plate, in one second; its beak opens wide and green light pours out between the teeth of the beak.
+BREATH: a thick, straight, roaring column of green plasma, as wide as a bus, pours from its open beak: a white-green core inside a churning acid-green sheath with ragged edges of heat shimmer. Everything it touches flashes, melts and bursts into green-tinged fire; the air around it ripples with heat.
+AFTER: when the breath stops, the seams fade back to dull orange from the neck backward, and green smoke curls out of its beak.
+
+[Nova's Energy — drawn exactly this way every time]
+CHARGE: pale blue-white light gathers in her palms into dense spheres; thin crackling arcs crawl over her blued-steel knuckles; her irises glow pale ice-blue.
+SHORT BLAST: a single bolt from one palm, a straight white-core, electric-blue line as thin as a wrist, gone in a quarter second.
+FULL BEAM: from both palms pressed together, a straight solid cylinder as thick as her torso, white-hot core, electric-blue sheath with fine spiralling filaments; it stays bright and cold blue against the warm sunlight and throws blue light on everything near it. At full power it swells to the width of a car.
+DIVE STRIKE: her whole body wrapped in a skin of blue-white light, both fists forward, she flies like a missile; on contact a ring of blue light blasts outward.
+IMPACT: a blue-white burst on the target; basalt plates crack and blow outward in heavy dark slabs, orange sparks and embers fountain, grey stone dust and smoke roll out.
+
+[Location Map]
+Foreground: the near crosswalk, damp asphalt with puddles, yellow taxis with open doors on the left.
+Every car, taxi and bus in the intersection is abandoned and parked: engines off, nobody inside, wheels still, each one standing exactly where @[Image 3] shows it.
+Midground: Nova in the open centre lanes; the bus stopped across the lanes on the right.
+Background: the elevated train viaduct crossing the avenue about 60 m ahead, and behind it the tower wrapped in giant colour screens; skyscrapers on every side rising out of the top of the frame. The low sun sits at the far end of the avenue, behind the towers.
+
+[First Frame]
+Low behind Nova's right shoulder at the near crosswalk: Nova in the lower right of frame, feet planted, facing up the avenue. Dozens of people are running toward and past the camera on both sides of her. Far ahead, the beast is already bursting through the elevated viaduct, its shoulders far above the broken deck: a whole span of concrete breaking around its chest, train-track girders bending, chunks falling to the street.
+
+[Format Mode]
+One continuous shot in real time; the camera does not cut on its own. Every change of view is a physical move of the camera.
+
+[Optics]
+84° FOV throughout: a wide worked low and close to Nova so the full height of the beast stays readable above her.
+
+[Camera]
+Handheld and fast, always on the action, at hip height and tilted up to the beast, jolted hard by every blow that lands. It travels with Nova in smooth fast arcs when she flies, keeping the horizon level apart from the jolts, so both Nova and the beast stay readable in every frame.
+
+[Event Script]
+0–3.0s — BREAKTHROUGH: the beast crashes through the viaduct, drops onto the avenue on its knuckles and charges toward Nova, the ground jumping with each stride, flattening a bus under one fist. The fleeing crowd streams past Nova and out of frame past the camera. Nova stands her ground, palms opening at her sides. END STATE: the street around Nova empty of people, the beast 25 m away and still coming, her palms glowing.
+3.0–6.0s — SMASH: the beast rears up, its head level with the tenth floor of the towers, and brings both fists down on the spot where she stands. At the last instant Nova launches upward and back 5 m into the air; the asphalt where she stood explodes into a crater wider than the avenue, cars on either side flip, slabs and puddle water spray outward. END STATE: Nova airborne beside the crater, small against the beast's buried fists.
+6.0–9.0s — SWIPE: the beast rips one fist out of the crater and swings its whole arm sideways at her, sweeping three cars across the lanes; she shoots straight up and the arm passes under her boots, the wind of it whipping her hair. END STATE: Nova hanging 5 m up to the beast's right, the beast turning its head after her.
+9.0–12.0s — FIRST BREATH: BUILD-UP, then the beast swings its head and sprays the GREEN BREATH in a sweeping arc across the avenue toward her. Nova flies sideways just ahead of the sweep; behind her a line of parked cars bursts into green-tinged fire one after another and the lower windows of a tower blow out. END STATE: the breath stops, AFTER; Nova unhurt, hovering beside the burning line of cars.
+12.0–15.0s — THROW: the beast grabs a yellow taxi and hurls it at her end over end. Nova fires a SHORT BLAST that splits the taxi in two mid-air; the burning halves fly past her on either side and smash into the asphalt behind. END STATE: Nova unhurt, already flying at the beast.
+15.0–18.0s — VOLLEY: Nova streaks along the beast's flank and fires SHORT BLASTS from both palms in rapid alternation, a dozen bolts into its face and eyes; plates burst off its cheek and skull, it rears back roaring, one eye clenched shut, and staggers two steps. END STATE: the beast reeling, head turned away; Nova hovering in front of it in the middle of the avenue, 20 m from its head.
+18.0–23.0s — BEAM CLASH: the beast turns back, BUILD-UP, and fires the GREEN BREATH straight at her. Nova presses both palms together and meets it with the FULL BEAM. The green column and the blue column collide halfway between them into a single blazing ball of churning blue and green light; a shockwave ring ripples out from it, peeling up asphalt and blowing out windows on both sides of the avenue. The green pushes the clash point toward her and Nova slides back through the air 3 m, arms shaking. Then her eyes blaze, she roars through clenched teeth, the FULL BEAM swells to the width of a car, and the blue drives the clash point back along the green column all the way into the beast's open beak. END STATE: the blue beam pouring into the beast's mouth and chest, the green breath gone.
+23.0–27.0s — FINISH: IMPACT across its face and chest: plates blast away in slabs, its head snaps back, it is thrown back on its hind legs into the base of the screen tower and the giant screens shatter and go dark in a cascade of sparks and falling panels. It drops onto one knee and both fists. Nova shoots forward in a DIVE STRIKE straight into the centre of its stripped chest; a ring of blue light blasts outward, the beast collapses forward onto its belly across the avenue, its head crashing down onto the asphalt. END STATE: the beast lying flat, chest cracked open, its seams fading from green to dull orange; dust and smoke rolling over the intersection.
+27.0–30.0s — AFTERMATH: Nova drops out of the dust and lands on a slab of broken asphalt right in front of the beast's head, which is as big as a bus beside her. Steam rises from her gloves; she breathes hard and stands upright, right palm still glowing, watching it. The beast's one open amber eye stays fixed on her, a last curl of green smoke rising from its beak. END STATE: Nova small and upright beside the enormous fallen head, the sun behind the towers rim-lighting her hair, both of them still.
+
+[Performance]
+Nova is fierce and controlled: jaw set, eyes locked on the beast, breath driven through her teeth on every move. In the beam clash her face shows real strain, arms shaking, then a fierce roar as she pushes through. The beast is pure rage: beak open on every blow, amber eyes fixed on her. The crowd runs in genuine panic, every person moving away from the beast.
+
+[Physics]
+Parked vehicles stay completely still in their places; a vehicle moves only at the moment the beast, a blast, the breath or a shockwave physically hits it, and then it is thrown, crushed or burns with real weight. Real mass and impact: each fist that lands throws up asphalt, water and dust and makes the camera jump; concrete and girders fall from the viaduct with gravity; cars flip and skid; burning wrecks smoke; dust hangs in the sunbeams. Nova's flight is fast and precise, with clear take-offs and hard landings. Every part of the beast stays solid and moves around the buildings, vehicles and viaduct it touches.
+
+[Lighting]
+Late afternoon, white balance fixed at 5000K so the low sun reads warm gold. The sun shines down the avenue from the far end, behind the towers, backlighting the action: long warm beams cut through the dust and smoke, rim-lighting Nova's hair and the edges of the beast's plates in gold, while the faces of the buildings and the street between the beams lie in cool blue shade. When the green breath fires it floods everything in front of the beast with acid-green light; Nova's beam floods everything near her with cold blue-white; in the clash the avenue is split between green and blue light.
+
+[Color Grade]
+About 35% warm gold and orange: sunbeams, lit dust and haze, rim light, molten seams and embers. About 25% cool blue-grey: shaded street and building faces. About 20% near-black: Nova's armour, the basalt plates, deep shadow. About 10% electric blue-white: Nova's energy and eyes. About 10% acid green: the beast's breath and its glowing seams.
+
+[Audio]
+Diegetic sound only. The crowd's screams and running feet fading away; the crash of the viaduct breaking; pounding knuckle impacts that shake the ground; car alarms; crushing metal; the explosion of the crater; the whoosh of the swiping arm; a deep rising hum from the beast's throat before each breath and the roaring hiss of the green breath; cars bursting into flame; the screech of the thrown taxi; the sharp cracks of the blasts; the whine and roar of the full beam; the grinding, crackling roar of the beam clash and its shockwave; the shatter of the giant screens; the boom of the dive strike; the ground-shaking thud of the beast falling; Nova's strained breaths and her roar in the clash. No music.
+
+[Style]
+Photoreal daylight action footage with fine organic film grain and soft halation around the sun, the beams and the blasts; real dust and haze in the light, real skin on Nova, real pitted stone and folded hide on the beast.
+
+[Maintain Consistency]
+Nova and the beast are the only two who fight; the fleeing crowd is gone from the frame by 3.0s.
+Every parked vehicle stays in its place, wheels still, until something physically hits it; the only vehicles that move are the ones being thrown, crushed or blasted.
+The beast stays 30 m tall in every frame, twice the height of the viaduct, with the lamp pole in its left shoulder.
+Nova's face, hair and armour match @[Image1] in every frame; her energy is always blue and comes from her palms; the beast's breath is always green and comes from its mouth.
+No subtitles, no on-screen text, no watermarks.
+```
+
+</details>
+
+[单页 · Case page](./x-2127750955588571286.md) · [原帖 · Source](https://x.com/0kncn/status/2127750955588571286)
+
+### 11. [夜路摩托追逐一镜到底 · A night motorcycle chase in one unbroken take](./x-2128074198404997574.md)
+
+`30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @anditiarizki · 9 赞 · 2 收藏 · 1,388 浏览（2026-12-07 查看）
+
+开头就是 ONE SINGLE CONTINUOUS TAKE - ZERO CUTS，再列 8 条编号硬性要求（例如所有车辆同向行驶、摩托从轿车身后出发）。
+
+<sub>Opens with ONE SINGLE CONTINUOUS TAKE - ZERO CUTS, then a numbered list of 8 HARD REQUIREMENTS (for example all vehicles travel the same direction and the bikes start behind the car).</sub>
+
+<details>
+<summary>提示词原文 · Prompt（14,795 字符）</summary>
+
+```text
+16:9 HORIZONTAL. 30 SECONDS. ONE SINGLE CONTINUOUS TAKE - ZERO CUTS. No dialogue. NO MUSIC - real recorded sound only.
+
+READ THIS FIRST - ONE UNBROKEN SHOT FROM THE FIRST FRAME TO THE LAST: one camera, one continuous move, no cuts, no dissolves, no jumps in time.
+
+=== 8 HARD REQUIREMENTS ===
+1. ONE TAKE, ZERO CUTS: the camera never jumps to a new position.
+2. EVERY VEHICLE TRAVELS THE SAME WAY: the coupe and all five motorcycles drive in THE SAME DIRECTION, in the same carriageway, on the same side of the double yellow centre line. The motorcycles START BEHIND THE CAR, CHASING IT. They never ride towards the car, never come from the opposite direction, never cross the yellow line.
+3. THE BLOCK HAPPENS BY OVERTAKING: the motorcycles catch up from behind, pass the car on both sides, and only once they are AHEAD of its front bumper do they swerve in and stop across the road in front of it.
+4. EXACTLY FIVE BIKERS - THE FIVE MEN OF @Image2 AND NO ONE ELSE, each keeping his own face, build and outfit for the whole film, each on his own motorcycle.
+5. SHE WINS, AND EVERY MAN WHO GOES DOWN STAYS DOWN: one down at 13.3s, two at 16.1s, three at 18.4s, four at 20.5s, five at 23.0s. From 23s to the end all five lie on the asphalt.
+6. THE FIGHT IS VERY FAST - DOUBLE TIME ON A 130 BPM GRID: from 11.0s to 23.0s there is ONE ACTION EVERY 0.23 SECONDS, on every beat and every half-beat - 52 actions in 12 seconds. Strikes are short and snapping, about 0.2 seconds from start to impact, no wind-up, hands back in guard instantly. Real full speed, like an elite stunt fight - never slowed, never a pause.
+7. THE DRIVER'S DOOR IS ON THE RIGHT OF THE FRAME: the coupe is left-hand drive, so while it faces the camera its steering wheel and driver's door are on the RIGHT of the frame. She gets out through that door and back in through THAT SAME DOOR, ending behind the steering wheel. The door on the LEFT of the frame is the passenger door: never opened.
+8. AVAILABLE LIGHT ONLY: bridge streetlamps, the vehicles' own headlights and tail-lights, the city glow and the last blue of the sky. She is NEVER lit by anything else.
+
+INPUTS.
+@Image1 - THE WOMAN, THE ONLY SOURCE OF HER FACE, HAIR, BUILD AND OUTFIT: her exact face, her long hair with blunt bangs, her build, and her outfit - a chunky knit cardigan in a big lilac and sage-green checkerboard with lilac collar, cuffs and hem, buttoned; a white turtleneck; a mid-calf faded blue denim skirt; white socks; purple canvas high-top sneakers; and A SMALL PINK BANDAGE WITH TINY HEARTS ACROSS THE BRIDGE OF HER NOSE, on her nose for the whole film. TAKE NOTHING ELSE FROM @Image1 - not the three-panel layout, not the grey backdrop, not the pose, not its daylight.
+@Image2 - THE FIVE BIKERS, THE ONLY SOURCE OF THEIR FACES, BODIES AND CLOTHES: column 1 is MAN 1 (the giant: bald, black beard, sleeveless black leather vest); column 2 is MAN 2 (short powerlifter: hair knot, oxblood-red bomber); column 3 is MAN 3 (tall boxer: twists, olive-green hoodie, fingerless gloves); column 4 is MAN 4 (wide brawler: long ginger beard, brown leather jacket); column 5 is MAN 5 (slicked-back hair, moustache, open plaid flannel, navy bandana). Heights and builds exactly as in @Image2. TAKE NOTHING ELSE FROM @Image2 - not the grid, not the backdrop, not the poses, not its daylight.
+@Image3 - THE PLACE AND THE CAR, THE ONLY SOURCE OF THE LOCATION, THE CAR AND THE LIGHT: this exact long city bridge - double yellow centre line, white dashed lanes, steel railings, two lines of warm streetlamps, the river, the city skyline, the deep blue dusk sky - and this exact soft-lilac coupe with gloss black wheels and cream interior, LEFT-HAND DRIVE. THE REFERENCE DEFINES THE WORLD, NOT THE MOMENT AND NOT THE FRAMING: here the coupe arrives at speed and stops mid-bridge, and the camera positions are our own.
+
+THE MOTORCYCLES: five naked street motorcycles, one per man, each a different colour - MAN 1 matte black, MAN 2 dark red, MAN 3 olive green, MAN 4 gunmetal grey, MAN 5 white. White headlights at the front, red tail-lights at the back. The men ride bare-headed.
+
+THE CAMERA - ONE REAL CAMERA, ONE CONTINUOUS PATH: it begins as an aerial camera flown by a skilled pilot, with a gentle real float and small wind bumps; it comes down to the road and from then on moves like an operator on foot at chest height, with a small constant handheld shake. THE LENS NEVER ZOOMS: closer means the camera physically travels closer. No perfectly smooth computer move.
+
+=== 0.0 to 3.5s - HIGH ABOVE AND BEHIND: THE CHASE ===
+The camera is about forty metres up and thirty metres BEHIND the car, looking down and forward along the bridge: the road runs from the bottom of the frame to its vanishing point near the top. ALL SIX VEHICLES MOVE AWAY FROM THE CAMERA, UP THE FRAME, to the right of the double yellow line, and the camera flies after them at their speed. THE LILAC COUPE is in front, mid-frame: we see its roof, its back and its two red tail-lights. THE FIVE MOTORCYCLES ARE BEHIND THE CAR, lower in the frame and closer to us, in a loose arrowhead: we see the riders' backs and five red tail-lights facing the camera, their headlights shining forward onto the back of the car. They are gaining on it.
+
+=== 3.5 to 6.0s - THE CAMERA OVERTAKES THE CAR AND COMES DOWN IN FRONT OF IT ===
+The camera speeds up, flies forward over the motorcycles and over the car's roof, keeps descending, and swings round in front of the car to face back at it, until it skims about half a metre above the asphalt, flying backward ahead of the car at its speed: a LOW ANGLE up at the lilac bonnet and the two headlights racing towards the lens, lamp lines flying past overhead. THE MOTORCYCLES ARE STILL BEHIND THE CAR: we see only their headlights flickering out from behind its two rear corners and the riders' heads above its roof line.
+
+=== 6.0 to 7.5s - THE OVERTAKE, ON BOTH SIDES ===
+The five motorcycles accelerate up both sides of the car, in the same direction as the car, towards the camera: two on the right of the frame, three on the left. They come level with its rear wheels, then its doors, then its front wheels, and then PASS ITS FRONT BUMPER - now AHEAD of the car, between the car and the lens, still heading the same way, engines screaming, headlights blazing into the lens.
+
+=== 7.5 to 9.0s - CUT IN, BLOCK, HARD STOP ===
+Ahead of the car, the five riders swerve INWARD together across its path, turn their bikes sideways across the lanes and brake hard, rear tyres sliding, stopping side by side in ONE LINE ACROSS THE ROAD in front of the bonnet - a wall of bikes between the car and the camera. The camera stops with them, low, just beyond their line. THE CAR BRAKES SUDDENLY: nose dives, tyres shriek with thin wisps of tyre smoke, it stops about four metres short of the bikes, facing the camera, headlights into the lens. Through the windscreen the steering wheel is on the RIGHT of the frame, with her behind it.
+
+=== 9.0 to 11.0s - SHE GETS OUT OF THE DRIVER'S DOOR ===
+The five men swing off their bikes, kickstands down, engines idling. THE DRIVER'S DOOR - on the RIGHT of the frame, beside the steering wheel - opens; SHE STEPS OUT from behind the wheel, pushes the door shut without looking and walks straight at them, fast. The passenger door stays shut. The camera rises to her chest height and moves in close to her.
+
+=== 11.0 to 23.0s - THE FIGHT, DOUBLE TIME ON A 130 BPM GRID ===
+ONE ACTION EVERY 0.23 SECONDS. Each line is one beat: the first action lands ON the beat, the second on the half-beat after it. Fists and feet blur with real motion blur, heads snap, bodies jolt, hair whips, clothes flick with every hit. THE CAMERA FIGHTS WITH HER: two to three metres from her, circling her quickly and continuously, whipping a short fast pan to each new attacker, jolting with every heavy impact. Men not on a beat keep pressing in - nobody stands frozen.
+
+MAN 1 - ONE DOWN:
+11.00 / 11.23 - MAN 1, the giant, throws a huge right hook / she ducks under it.
+11.46 / 11.69 - her right fist into his ribs / and again.
+11.92 / 12.15 - her left hook to his jaw / her right uppercut under his chin.
+12.38 / 12.62 - he swings back wildly with his left / she blocks it on her forearm.
+12.85 / 13.08 - her knee drives into his stomach / he folds in half.
+13.31 / 13.54 - he hits the asphalt face-down, ONE DOWN / she is already turning.
+
+MAN 2 AND MAN 3 - TWO DOWN:
+13.77 / 14.00 - MAN 3 grabs her cardigan collar from behind / her elbow slams back into his chest.
+14.23 / 14.46 - her second elbow hits his face / he lets go and stumbles away.
+14.69 / 14.92 - MAN 2 throws a fast jab / she slips it.
+15.15 / 15.38 - MAN 2 throws a right cross / she parries and cracks a left hook into his jaw.
+15.62 / 15.85 - her front kick slams into his chest / he flies back into his dark-red motorcycle.
+16.08 / 16.31 - he and the bike crash over with a scrape of metal, TWO DOWN / MAN 3 rushes back in.
+
+MAN 3 - THREE DOWN:
+16.54 / 16.77 - his punch lands hard on her shoulder / she staggers one step back.
+17.00 / 17.23 - she blocks his next punch on her forearm / her left jab snaps his head back.
+17.46 / 17.69 - her right cross into his jaw / her left hook to his temple.
+17.92 / 18.15 - her low kick chops the back of his knee / his leg buckles.
+18.38 / 18.62 - he drops sideways onto the asphalt, THREE DOWN / MAN 4's arms clamp around her from behind.
+
+MAN 4 - FOUR DOWN:
+18.85 / 19.08 - MAN 4 lifts her feet off the road in a bear hug / her heel kicks back into his shin.
+19.31 / 19.54 - her head snaps back into his face / and again.
+19.77 / 20.00 - his grip loosens and her sneakers land / she grips his arm and drops her hips.
+20.23 / 20.46 - she throws him over her hip / he lands flat on his back with a heavy thud, FOUR DOWN.
+20.69 / 20.92 - she straightens up / MAN 5 is already charging.
+
+MAN 5 - FIVE DOWN:
+21.15 / 21.38 - MAN 5 throws a wide swinging punch / she ducks under it.
+21.62 / 21.85 - her left fist into his body / her right fist into his body.
+22.08 / 22.31 - he grabs at her and she knocks his hands down / she whips round into a spin.
+22.54 / 22.77 - her spinning back kick buries into his stomach / he doubles over.
+23.00 - he collapses and rolls onto his side. FIVE DOWN.
+
+=== 23.0 to 24.5s - IT'S OVER ===
+All five men lie on the asphalt around her between the motorcycles - groaning, one hand lifting weakly and falling back; nobody stands. She stands in the middle breathing hard, hair settling, cardigan pulled a little out of place. The camera swings round and stops RIGHT IN FRONT OF HER at chest height, the lilac coupe behind her facing the camera, headlights on.
+
+=== 24.5 to 26.5s - HER FACE ===
+The camera glides straight in until her face fills the frame from forehead to chin; the heart bandage sits on her nose. Her face is flat, no expression; one breath. Then one corner of her mouth lifts into a THIN, QUIET SMILE OF VICTORY, eyes steady.
+
+=== 26.5 to 30.0s - THE EXIT, BACK THROUGH THE DRIVER'S DOOR ===
+26.5-28.0s - The camera glides back out to a full shot of her. She sweeps her hair back over her shoulder with one hand in a single flick.
+28.0-30.0s - She turns her back to the camera and walks to THE RIGHT SIDE OF THE CAR as we see it - the driver's side - to THE SAME DOOR she got out of, opens it, slides in behind the steering wheel and pulls it shut at about 29.5s. The passenger door on the left stays shut. Last frame: the coupe facing the camera, headlights on; through the windscreen she sits BEHIND THE STEERING WHEEL on the right of the frame, one hand on the wheel; the passenger seat is empty; the five men still lie on the road in front of the lens.
+
+NATURAL PERFORMANCE - NO ACTING: she fights with calm, ruthless focus - no shouting, no posing between hits, no hero stance. The men are angry and aggressive, with real grunts and effort. Bodies react with real weight; men who are down groan and move a little but never rise again. Her final smile is only the corner of her mouth.
+
+LIGHT - AVAILABLE LIGHT ONLY, NO LIGHTING CREW: no lamps added, no softboxes, no reflectors, no fill, no flash. Only the warm white of the bridge streetlamps from above, the vehicles' headlights and tail-lights, the far city glow and the deep blue dusk sky. She moves in and out of the lamp pools exactly like the men and the asphalt beside her; her face is NOT brighter than her surroundings. In the close-up her face is lit only by the nearest streetlamp above and the car headlights behind her spilling around her hair. Matte skin with real texture, no sheen.
+
+THE LOOK: maximum realism - real footage from a real camera on a real night. Soft natural picture, deep but open shadows, natural colour, real motion blur on fast movement, fine grain.
+
+AUDIO - NO MUSIC AT ALL: wind past the aerial camera, the coupe's engine roaring, five motorcycle engines rising as they chase and overtake, tyres screeching and sliding, brakes shrieking, engines idling, kickstands clicking, the driver's door, her sneakers on the asphalt. FROM 11.0s TO 23.0s THE FIGHT SOUNDS LAND ON THE DOUBLE-TIME 130 BPM GRID: a hard thud, crack, slap, grunt or slam every 0.23 seconds - punches, kicks, blocks, a motorcycle crashing over with scraping metal, heavy bodies hitting the road. Then groans, her breathing, idling and the final thud of the driver's door. No music, no score, no drone, no sound cue.
+
+NEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth computer camera, no tripod frame; NO MOTORCYCLE RIDING TOWARDS THE CAR, no oncoming motorcycles, no head-on approach, no motorcycles in the opposite lanes, no vehicle crossing the double yellow line, no motorcycles in front of the car before 6.0s, no block without overtaking first; no slow motion, no speed ramp, no freeze frame, no slow fighting, no slow wind-ups, no floaty movement, no pauses between hits, no circling and staring instead of fighting; no sixth man, no bystanders, no traffic, no police; no man getting up after he is down, no fewer than five men down at the end; no weapons, no blood, no gore; no punches that miss by a mile, no dance-like fight, no men frozen waiting their turn; no helmets; no passenger door opening, no getting in on the left of the frame, no sitting in the passenger seat, no right-hand-drive car, no steering wheel on the left of the frame; no change to her outfit, no missing nose bandage, no face changes, no face swap between the five men, no two men alike; NO LIGHTING ON HER - no key light, no rim light, no beauty light, no glowing skin, no face brighter than its surroundings; no rain, no fog, no neon, no pink or purple cast, no lens flare stars; no badges, no logos, no readable text, no subtitles; no extra limbs or fingers, no morphing bodies, no plastic skin; no cartoon, no CGI look.
+```
+
+</details>
+
+[单页 · Case page](./x-2128074198404997574.md) · [原帖 · Source](https://x.com/anditiarizki/status/2128074198404997574)
+
+### 12. [宽银幕沙漠动作段落 · A desert action sequence in widescreen](./x-2125654127535665301.md)
+
+`30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @aanggaamc · 7 赞 · 3 收藏 · 522 浏览（2026-12-07 查看）
+
+开头先写 DURATION 和 REFERENCE 清单（@image1 锁定主角），再给八个时间戳和音频段；全文约 1.5 万字符。
+
+<sub>Opens with DURATION and a REFERENCE list (@image1 locks the protagonist), then eight timestamps and an audio section; about 15,000 characters.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（14,991 字符）</summary>
+
+```text
+DURATION: 30 SECONDS
+
+REFERENCE:
+@ image1 — Absolute protagonist identity, facial features, hairstyle, physique, and wardrobe. Maintain full character consistency.
+
+VISUAL CORE:
+Premium Japanese live-action supernatural combat, grounded cinematic photorealism, authentic stunt performance, hyperkinetic martial arts, escalating momentum, extreme speed ramping, precision editorial cutting, dynamic bullet time, macro–micro impact freezes, physically integrated supernatural VFX, and cinematic DOF.
+
+ENVIRONMENT:
+An enormous ancient desert with towering sandstone formations, buried temple ruins, fractured monoliths, abandoned structures, and endless golden dunes.
+
+Violent winds carry fine sand across the battlefield. Harsh sunlight creates volumetric golden shafts, directional shadows, natural heat distortion, and immense atmospheric depth.
+
+ENEMIES:
+Six supernatural desert serpents with armored scales, muscular elongated bodies, and enormous fangs.
+
+Three gigantic demonic scorpions with obsidian exoskeletons, articulated claws, and segmented venomous tails.
+
+One colossal 35-meter demonic desert serpent with black-gold armored scales, curved horns, crimson eyes, and supernatural energy beneath its armor.
+
+TONE / MOOD:
+Relentless, savage, mythological, oppressive, explosive, increasingly chaotic, and overwhelmingly powerful.
+
+30-SECOND ACTION SEQUENCE
+
+[00:00–00:04] — DESERT AMBUSH
+
+The protagonist sprints diagonally down a steep desert dune.
+
+The sand behind him erupts.
+
+A gigantic serpent bursts from beneath the surface, opening its jaws toward his upper body.
+
+He plants his leading foot, lowers his center of gravity, and slides beneath the incoming jaws.
+
+Using his sliding momentum, he rotates his hips, plants one palm against the sand, and drives an explosive rising heel kick into the serpent's lower jaw.
+
+IMPACT — DUARR!
+
+MICRO FREEZE — TWO FRAMES.
+
+Extreme macro detail of heel-to-scale contact, localized compression, vibrating scales, and suspended sand particles.
+
+Immediate velocity restoration.
+
+The serpent's head violently redirects upward, its body following through muscular inertia.
+
+The protagonist lands, stumbles half a step through loose sand, recovers his balance, and accelerates.
+
+CAMERA:
+24mm ground-skimming frontal tracking, aggressive lateral interception, 85mm contact insert, explosive environmental pullback.
+
+[00:04–00:08] — PREDATOR INTERCEPTION
+
+Two serpents emerge independently from opposite dunes.
+
+One strikes toward his torso while another sweeps its tail across his legs.
+
+He redirects the first serpent's head with both forearms, absorbing the collision through his shoulders before rotating away.
+
+He jumps over the sweeping tail, retracts both knees, rotates his torso, and delivers a descending axe kick into the second serpent's skull.
+
+IMPACT — BOOOOM!
+
+The creature's head crashes into the dune, erupting sand vertically.
+
+A third serpent attacks through the rising sand cloud.
+
+The protagonist pivots, slips outside its bite trajectory, and delivers a compact elbow into its exposed jaw hinge.
+
+IMPACT — CRACK!
+
+The serpent recoils sideways as he continues running through the collapsing sand cloud.
+
+CAMERA:
+35mm frontal overtaking pursuit, low-angle lateral tracking, descending diagonal crane, 70mm impact compression, rapid overhead reveal.
+
+EDITING:
+Aggressive 4–8-frame contact inserts within readable full-body choreography.
+
+[00:08–00:12] — SCORPION COLLISION
+
+Three enormous demonic scorpions emerge from beneath the ruins.
+
+The first swings its massive claw horizontally.
+
+The protagonist ducks, plants both feet, and redirects the claw upward through forearm contact and shoulder rotation.
+
+He steps inside its reach and drives a devastating punch into the exposed joint beneath its claw.
+
+IMPACT — THOOM!
+
+The damaged claw collapses into the sand.
+
+A second scorpion thrusts its segmented tail downward.
+
+He sidesteps the stinger as it penetrates the ground.
+
+Using the embedded tail as a foothold, he compresses his supporting leg and launches upward.
+
+His airborne rotation transitions into a spinning heel kick against the scorpion's armored head.
+
+IMPACT — DUARR!
+
+BULLET TIME ACTIVATION.
+
+A rapid 120-degree camera arc reveals exact heel-to-armor contact.
+
+Sand grains, armor fragments, and vibrating exoskeleton plates become suspended.
+
+Two-frame maximum-compression freeze.
+
+Sudden kinetic release.
+
+The scorpion rotates violently, crashing into and collapsing a sandstone column.
+
+CAMERA:
+Ground-level stinger interception, vertical ascending pursuit, 120-degree bullet-time arc, aggressive 24mm destruction reveal.
+
+[00:12–00:16] — HYPERKINETIC DESERT CHAOS
+
+The remaining serpents and scorpions converge with independent attack timing.
+The protagonist accelerates through physically connected defensive and offensive movements.
+
+A serpent lunges.
+
+He slips outside its jaws and drives a rising knee into its exposed lower head.
+
+THUD!
+
+A scorpion claw approaches from the opposite direction.
+He parries and redirects its momentum into an attacking serpent.
+
+CRAAASH!
+
+Another serpent sweeps its tail toward his waist.
+He performs an evasive aerial rotation, lands against a sloping sandstone surface, and rebounds toward the creature.
+His flying side kick connects against its armored neck.
+DUARR!
+MICRO FREEZE.
+MACRO RELEASE.
+
+A directional sand shockwave erupts from the collapsing serpent.
+
+He lands with bent knees, rolls beneath another descending stinger, and rises into a powerful upward elbow against the scorpion's exposed underside.
+
+BOOOOM!
+
+CAMERA:
+Aggressive pendulum repositioning, frontal interception, ground-skimming FPV pursuit, elevated diagonal tracking, 160-degree collision orbit, rapid macro inserts.
+EDITORIAL MOMENTUM:
+Accelerating choreography interrupted by precise contact freezes, each releasing into increasingly violent acceleration.
+
+[00:16–00:20] — THE DESERT GOD AWAKENS
+
+The entire desert trembles.
+Ancient sandstone monuments collapse sequentially.
+
+An enormous moving ridge approaches beneath the dunes.
+
+A colossal demonic serpent erupts vertically, rising above the ruins as millions of sand particles cascade from its scales.
+The creature roars and drives its enormous head toward the protagonist.
+
+He sprints directly toward it.
+
+The serpent crashes into the ground.
+
+BOOOOOOM!
+
+A massive sand eruption expands across the battlefield.
+
+He escapes the descending jaws by running diagonally along a collapsing sandstone slab.
+
+Launching from its edge, he rotates his hips and delivers an airborne kick against the serpent's cheek armor.
+
+IMPACT — DUARR!
+
+The serpent's head shifts slightly, its immense mass resisting the attack.
+
+The protagonist rebounds backward, slides several meters across the sand, and recovers into a low defensive stance.
+
+CAMERA:
+18mm environmental scale reveal, aggressive frontal retreat, diagonal ascending tracking, 70mm impact compression, violent wide-angle pullback.
+
+[00:20–00:24] — BREAKING THE COLOSSUS
+
+The colossal serpent coils around the protagonist, crushing surrounding sandstone structures.
+
+It swings its armored tail horizontally.
+
+He accelerates toward a fractured monolith, plants one foot against its surface, and performs an explosive wall-assisted aerial evasion.
+
+The tail destroys the monolith beneath him.
+
+CRAAAAASH!
+
+He lands against the serpent's moving body and sprints upward along its rising neck, dynamically balancing across shifting scales.
+
+The serpent violently twists its head.
+
+He jumps away, retracts his knees, and rotates into a descending double-foot strike against an exposed armor seam.
+
+FIRST MAJOR IMPACT — DUARR!
+
+EXTREME MICRO FREEZE.
+
+100mm macro captures scale deformation, vibrating armor, compressed sand, and supernatural energy beneath the damaged surface.
+
+Two-frame impact hold.
+
+MACRO EXPANSION.
+
+The camera explosively pulls backward into a 24mm environmental wide shot.
+
+A directional shockwave travels through the serpent's neck, fracturing armor plates sequentially.
+
+The serpent crashes sideways through an ancient stone archway.
+
+The protagonist rebounds toward the collapsing ruins.
+
+CAMERA:
+Vertical scale tracking, body-mounted pursuit, 135-degree descending impact arc, extreme macro insert, explosive environmental expansion.
+
+[00:24–00:27] — KINETIC OVERDRIVE
+
+The wounded serpent rises again.
+
+Crimson supernatural energy pulses through its fractured armor.
+
+It launches one final full-body strike.
+
+The protagonist accelerates across collapsing ruins, each footstep producing concentrated sand displacement.
+
+His breathing intensifies, shoulders loosen, and hips lower.
+
+He slips beneath the enormous jaws, plants his leading foot against solid sandstone, and transfers momentum through his ankle, knee, hips, torso, shoulder, and fist.
+
+He drives a devastating rising punch beneath the serpent's exposed jaw.
+
+SECOND MAJOR IMPACT — BOOOOOOM!
+
+MICRO CONTACT FREEZE.
+
+Extreme close-up of fist-to-armor compression, progressive scale fractures, and suspended dust.
+
+MACRO ENVIRONMENTAL FREEZE.
+
+Time nearly stops across the battlefield.
+
+The camera travels through a rapid 150-degree ascending bullet-time arc.
+
+The protagonist remains naturally extended through the strike.
+
+The serpent's head rotates upward, its neck follows, and its colossal body lifts from the dunes.
+
+Sudden restoration of real-time velocity.
+
+DUAAAAARRR!
+
+Accumulated kinetic force detonates upward.
+
+A massive directional sand column erupts beneath the serpent.
+
+The protagonist compresses his legs and launches himself after the airborne creature.
+
+[00:27–00:30] — FINAL EXECUTION: HEAVEN-SHATTERING KICK
+
+The protagonist ascends alongside the airborne serpent.
+
+The creature attempts one final desperate bite.
+
+He twists outside its jaws, retracts his leading knee, counterbalances with both arms, and explosively rotates through his hips.
+
+His extended heel connects against the previously fractured skull armor.
+
+FINAL IMPACT — COMPLETE BULLET TIME.
+
+EXTREME 100mm MACRO:
+
+Heel-to-scale contact.
+Armor compression.
+Progressive fractures.
+Suspended sand particles.
+Vibrating fabric fibers.
+Supernatural pressure concentrated around the impact point.
+
+TWO-FRAME ABSOLUTE CONTACT FREEZE.
+
+The camera violently expands from extreme macro into an enormous environmental wide shot.
+
+A dynamic 170-degree descending bullet-time arc reveals the protagonist suspended beside the colossal serpent.
+
+The entire desert becomes momentarily still.
+
+Sudden full-speed kinetic release.
+
+DUAAAAAAAAARRRRRR!
+
+The serpent's fractured armor catastrophically collapses.
+
+Its enormous body is driven downward into the desert.
+
+A colossal directional shockwave expands across the dunes.
+
+Sandstone formations fracture, buried ruins collapse, and a towering wall of sand erupts skyward.
+
+The protagonist completes his airborne rotation, descends naturally, and lands in a controlled low stance.
+
+FINAL HERO SHOT:
+
+Low-angle 35mm lateral dolly toward a three-quarter close-up.
+
+He slowly rises, breathing heavily as violent winds move his wardrobe and hair.
+
+Behind him, the colossal serpent disappears beneath collapsing dunes.
+
+The enormous sand cloud expands across the horizon.
+
+HARD CUT TO BLACK.
+
+MASTER EXECUTION
+
+HUMAN PERFORMANCE:
+Authentic live-action stunt choreography, flexible joints, natural spinal rotation, shoulder articulation, hip engagement, asymmetrical posture, reactive balance correction, muscular tension, and organic breathing.
+
+Every movement flows naturally through physical momentum and realistic recovery.
+
+KINETIC CHAIN:
+Every strike originates from believable foot placement, ground reaction force, weight transfer, hip rotation, torso engagement, limb acceleration, visible contact, force transfer, follow-through, and recovery.
+
+Adapt naturally to unstable sand, shifting terrain, moving creatures, and collapsing structures.
+
+ENEMY BEHAVIOR:
+Serpents attack through muscular extension, coiling, lunging, constriction, tail sweeps, and aggressive head strikes.
+
+Scorpions use articulated claws, defensive armor, lateral movement, and descending stingers.
+
+The colossal serpent's mass creates delayed rotational reactions, powerful inertia, sequential body movement, and environmental displacement.
+
+IMPACT SYSTEM:
+Every attack produces a distinct physical reaction corresponding to contact point, direction, intensity, and target mass.
+
+Compact strikes create localized recoil.
+Rotational kicks produce sequential body displacement.
+Supernatural finishers generate directional shockwaves.
+Environmental destruction originates from physical collisions.
+
+BULLET-TIME SYSTEM:
+Progressively escalate from localized two-frame micro freezes into complex spatial bullet time.
+
+Mid-sequence impacts introduce moving orbital bullet time.
+
+The final three impacts combine extreme macro photography, environmental time suspension, dynamic camera movement, and explosive velocity restoration.
+
+Freeze at maximum compression, then immediately release accumulated momentum.
+
+CAMERA SYSTEM:
+Aggressive frontal overtaking, ground-skimming pursuit, lateral interception, vertical ascending tracking, diagonal aerial descent, pendulum repositioning, partial orbital arcs, dynamic bullet-time traversal, extreme macro photography, and explosive environmental pullbacks.
+
+Camera movement continuously responds to attack trajectories, defensive reactions, collisions, and environmental destruction.
+
+LENS SYSTEM:
+18mm — Monumental desert scale.
+24mm — Environmental destruction and shockwaves.
+28mm — Hyperkinetic full-body combat.
+35mm — Dynamic close-range tracking.
+50mm — Character performance and spatial compression.
+70–85mm — Physical impact compression.
+100mm macro — Contact deformation, scale fractures, and micro-impact details.
+
+SHUTTER SYSTEM:
+180-degree shutter during continuous movement.
+90-degree shutter during rapid combat.
+45-degree shutter bursts during major impacts.
+Two-frame freezes at maximum compression.
+
+CINEMATIC DOF:
+Dynamic f/2.0–f/5.6 aperture according to subject distance, environmental scale, and combat readability.
+
+Precise focal transitions between approaching threats, protagonist reactions, contact points, and environmental consequences.
+
+SOUND DESIGN:
+Continuous desert wind, shifting sand, creature breathing, armored scale friction, scorpion articulation, heavy footfalls, fabric movement, physical collisions, structural fractures, and environmental resonance.
+
+Every impact has distinct acoustic weight.
+
+Bullet time introduces localized acoustic compression, suspended low-frequency resonance, and explosive sound restoration.
+
+Physical impacts form the rhythmic foundation. Continuous environmental ambience bridges every editorial cut.
+
+QUALITY:
+Premium grounded live-action cinematic photorealism, authentic Japanese supernatural stunt choreography, believable creature anatomy, physically integrated supernatural VFX, realistic destruction, organic motion blur, cinematic DOF, volumetric desert atmosphere, and overwhelming kinetic momentum.
+```
+
+</details>
+
+[单页 · Case page](./x-2125654127535665301.md) · [原帖 · Source](https://x.com/aanggaamc/status/2125654127535665301)
+
+### 13. [超级英雄女主对抗巨型怪兽（24 个镜头） · A superheroine against a giant creature in 24 shots](./x-2127711810220601643.md)
+
+`30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @anditiarizki · 7 赞 · 3 收藏 · 1,005 浏览（2026-12-07 查看）
+
+开头一行格式头把所有切点列全（2.0 秒到 28.0 秒），随后用 READ THIS FIRST 段锁死镜头数；一开始就声明“无台词、无音乐”。
+
+<sub>A one-line format header lists every cut point (2.0 s to 28.0 s), then a READ THIS FIRST block fixes the shot count; 'No speech, no music' is stated up front.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（16,596 字符）</summary>
+
+```text
+16:9 HORIZONTAL, 30 SECONDS, A SEQUENCE OF TWENTY-FOUR SHOTS WITH HARD CUTS AT 2.0s, 2.7s, 3.7s, 4.7s, 5.4s, 6.1s, 8.6s, 10.0s, 10.8s, 12.4s, 13.0s, 14.6s, 15.4s, 16.4s, 18.5s, 20.0s, 21.0s, 21.6s, 22.8s, 24.6s, 25.4s, 27.0s AND 28.0s. A live-action superhero feature film in the style of a big-budget action blockbuster: an adult superheroine fights a giant creature in an evacuated big-city avenue, from its arrival to the final blow. Fast, energetic editing, every shot clearly following from the one before it, ending on a long final hold. No speech, no music.
+
+READ THIS FIRST — TWENTY-FOUR SHOTS, NOT ONE TAKE AND NOT MORE. Straight hard cuts only, exactly at the times above. THE LAST SHOT IS THE LONG ONE: two full seconds.
+
+=== 9 HARD REQUIREMENTS ===
+1. CONTINUITY — ONE PLACE, ONE CHAIN OF EVENTS: everything happens in and above the SAME avenue of KOTA_JALAN, and the ending on the intersection of KOTA_ATAS further down that same avenue. Each shot picks up exactly where the previous one ended. No rooftops as a fighting ground, no city panorama, no other location.
+2. DARK, HIGH-CONTRAST CINEMATIC LIGHT IN EVERY SHOT: a low late-afternoon sun HIDDEN behind the towers at the far end of the avenue is the main light. The disc of the sun is NEVER visible and the sky is never burnt out to white. The street sits in deep shade; dust in the air glows in the sun; every figure has a bright rim on its edges and a dark front. At least a third of every frame is in deep shadow.
+3. SHE BELONGS IN THE SHOT: outside the beam shots her face and suit are NOT brighter than the street beside her; same colour grade, same dust haze, same motion blur as everything around her. Nothing on her glows except her eyes in shots 19 to 22.
+4. SCALE: the creature is about three metres tall, TWICE HER HEIGHT; standing, its head reaches the top of the ground-floor shopfronts. It weighs as much as a small truck.
+5. ALL CONTACT HAPPENS AT CHEST AND HEAD HEIGHT OF THE CREATURE: whenever she touches it she is in the air, level with its chest or head. She never touches its waist, hips or legs.
+6. EVERY ACTION IS FULL-SIZED AND PHYSICAL: the leap leaves the ground, the landings shatter the road, the spin is a full circle, the wall really breaks.
+7. THE EYE BEAMS: from both her eyes, TWO THIN, PERFECTLY STRAIGHT, SOLID BEAMS OF RED-HOT LIGHT, as straight as rods, from 22.8s to 26.0s ONLY. Her eyes start to glow red at 21.6s.
+8. THE FINAL IMPACT IS HUGE AND REAL: seen from far above, a ring of grey dust and asphalt blasts out across the whole intersection.
+9. NOTHING IN FRONT OF THE LENS: no window frame, no glass, no wall edge between the camera and the action in any shot.
+
+REFERENCES:
+HEROINE_INTI — the only source of the heroine, AN ADULT WOMAN IN HER LATE TWENTIES: her exact face, her long straight ginger hair with blunt bangs, the small matte pink bandage with tiny hearts across the bridge of her nose, small black flower earrings, and her superhero costume: a hot-pink armoured suit with a high collar and dark maroon side panels, a gold-edged maroon shield-shaped chest emblem holding a pink heart and a star, two gold buttons at the shoulders, a maroon belt with a small gold buckle, maroon gauntlets, tall maroon boots with a pink V at the top, and a long dark maroon cape lined with pink. Take nothing else from it: not the panel layout, not the grey backdrop, not its flat light.
+BRUTE_INTI — the only source of the creature: a giant humanoid creature with a rough pale grey-beige stone-like hide, a small head set low between huge shoulders, long heavy arms, fists like car tyres, a heavy brow over small dark eyes, torn charcoal canvas work trousers ripped off at mid-shin. No spikes, no horns.
+KOTA_JALAN — the only source of the street-level place: this exact avenue of brick and limestone office buildings and glass towers, the cracked asphalt and crosswalk, the yellow taxis, the black sedan, the tipped black dumpster, the rubble and grey dust. Take the place, NOT its flat light.
+KOTA_ATAS — the intersection further down the same avenue, seen straight down from fifteen storeys up, for shot 24 only: its four zebra crosswalks, its yellow taxis at odd angles, the black sedan, the rooftops at the corners.
+The camera positions are our own.
+
+LIGHTING — CINEMATIC SUPERHERO FILM LOOK: shot on large-format cinema cameras with anamorphic lenses. THE MAIN LIGHT IS A LOW LATE-AFTERNOON SUN, hidden behind the towers at the far end of the avenue, shining back down the street through heavy dust. Its beams break between the buildings as long visible shafts of warm silver light through the haze. The road, the facades and the near side of every figure sit in cool, deep shade; the sun only catches the edges: a hot bright rim along her hair, her shoulders and the edge of her cape, and along the outline of the creature's head, shoulders and arms. Faces are modelled by soft light bounced off the street and the facades: one side brighter, the other falling into shadow, eyes keeping a small catchlight. Deep, rich, dense blacks with detail; highlights rolling off softly like film; the sky stays a pale hazy gold-grey with detail, never pure white. Colour grade: desaturated steel-teal shadows, cool blue-grey midtones, warm amber in the sunlit dust and rims. Her suit is a deep, rich magenta-pink and her cape a dark wine-maroon, never neon. Fine 35mm film grain, slight halation around the brightest sunlit edges, a natural vignette. Faces look photographic, with real texture and a little city dust.
+THE BEAMS AS LIGHT, 22.8s TO 26.0s ONLY: the beams have a blinding white core and a red outer glow. They throw hard red light onto her brow, cheekbones, lashes and hair, onto the asphalt under their path and onto the creature where they strike; the dust around them glows red; a thin horizontal anamorphic streak flares off the beam cores. When the beams cut off at 26.0s the light returns at once to the cool shade and the low sun.
+
+CAMERA: real camera operators, handheld or on a tracking vehicle, with a small constant shake, late imperfect reframes and strong motion blur on fast action. No zoom ever.
+
+——— PART ONE: THE ARRIVAL ———
+
+SHOT 1 — 0.0 to 2.0s — LOW TRACKING SHOT: the camera races along just above the asphalt in the shade. The heroine flies horizontally, body straight and flat like a diver, arms stretched forward, a metre above the road, very fast, hair and cape streaming flat behind her, their edges lit by the sun; her face is in shade. She passes the camera, then flashes past a parked yellow taxi while the facades smear past in motion blur.
+SHOT 2 — 2.0 to 2.7s — MEDIUM-WIDE, EYE LEVEL: the creature stands hunched in the dusty avenue beside a wrecked car and rubble, a dark mass against the glowing haze, and turns its head towards her.
+SHOT 3 — 2.7 to 3.7s — THE LEAP: it drops into a deep crouch, then JUMPS: both feet leave the road and it flies through the air straight at the camera, arms swinging forward, dust trailing off it, smeared with motion blur. It is airborne for most of the shot.
+SHOT 4 — 3.7 to 4.7s — THE LANDING, wide, straight down the avenue: it slams into the middle of the road, crouched on fists and feet. The asphalt SHATTERS: slabs tip up, long black cracks race outward, a dome of dust blasts out and glows in the sun shafts.
+SHOT 5 — 4.7 to 5.4s — BEHIND THE CREATURE, its huge back filling the right half of the frame: far behind it she sweeps in from the left and touches down on the road, cape settling.
+SHOT 6 — 5.4 to 6.1s — THE STANDOFF, wide, level, side-on: she on the left, the creature standing upright on the right, several metres apart in drifting dust, both rimmed by the sun. Her head barely reaches its waist height. Her cape stirs in the wind.
+SHOT 7 — 6.1 to 8.6s — THE CLASH, close and fast, handheld, AT THE HEIGHT OF ITS HEAD: she lifts off and hovers with her face level with its face. It swings a huge fist; she blocks it with both forearms crossed, and the impact sends a ring of dust off its shoulders. Its other fist comes over the top; she drops back half a metre in the air, lets it pass, then darts in and drives one fist into its jaw. Its head snaps sideways and it stumbles two heavy steps back, the road cracking under its feet.
+SHOT 8 — 8.6 to 10.0s — THE SPIN, high wide angle, the camera in the open air about six metres above the street: she flies at its head again; its hand closes around her boot and it swings her round itself in one wide horizontal circle like a hammer throw, its arm stretched straight out, her body horizontal at the end of it, cape whipping, its feet planted in the cracked asphalt.
+
+——— PART TWO: THE BUILDING ———
+
+SHOT 9 — 10.0 to 10.8s — THE RELEASE, same high angle: at the end of the circle it opens its hand and lets go of her boot. She is flung away down the avenue, out of frame to the left; its arm stays extended and it staggers half a step from its own momentum.
+SHOT 10 — 10.8 to 12.4s — ONE SHOT, SHE HITS THE WALL: low on the road, the camera pans with her as she flies backwards down the avenue, tumbling once, a dark silhouette against the sunlit haze, and slams back-first into the brick facade of a building on the left, four floors up. AT THE MOMENT SHE HITS, the wall bursts: bricks, a window frame and dust explode outward around her and rain down, every chunk with a bright sunlit edge. She disappears into the wall.
+SHOT 11 — 12.4 to 13.0s — IT ROARS, low angle, the dented black dumpster dark in the foreground: the creature stands upright in the avenue, throws its long arms wide and roars up at the hole, a hot rim of sun along its head, shoulders and raised arms, its front in deep shade.
+SHOT 12 — 13.0 to 14.6s — ONE SHOT, SHE BURSTS BACK OUT: across the street, looking up at the same facade, a jagged black hole the size of a car four floors up, dust pouring out into a sun shaft. A beat later she bursts out of that hole in a fresh spray of bricks and dives down at the creature, fast and low; the camera tilts down and swings to follow her across the avenue.
+SHOT 13 — 14.6 to 15.4s — FACE TO FACE, close, side-on: she stops dead in the air right in front of its face, her eyes level with its eyes a metre away, fists ready, cape swinging forward with the sudden stop. Its huge head fills the right of the frame; it breathes hard through its nose.
+SHOT 14 — 15.4 to 16.4s — STRAIGHT UP, worm's-eye view from the middle of the avenue into the hazy gold sky: she grabs the creature by both shoulders from the front and flies it straight upward between the towers; both shrink fast into dark silhouettes, its legs kicking below.
+SHOT 15 — 16.4 to 18.5s — BACK DOWN IN THE SAME AVENUE, medium-wide, handheld at street level, the brick facades and yellow taxis behind them: the creature drops back out of the sky and lands heavily on its feet, cracking the asphalt. She swoops past its head; it snatches the end of her cape and swings her round above its head by it in a wide arc, the maroon cloth taut and lit by the sun. She spins in the air, rips the cape free, turns and grabs both its wrists head-on, hovering in front of its face, both straining.
+SHOT 16 — 18.5 to 20.0s — STRAIGHT DOWN ONTO THE AVENUE, from very high, a straight stretch of the four lanes with no crossing in frame, long dark building shadows across the road with narrow bright strips between them: the two figures plunge into the asphalt in a bright strip; it caves in and cracks outward in a ring. She lies sprawled at the centre of the crater, cape spread out; the creature lies a few metres away and begins to stir.
+
+——— PART THREE: THE BEAMS AND THE FALL ———
+
+SHOT 17 — 20.0 to 21.0s — IT CLIMBS OUT, low at street level, broken slabs dark in the foreground: in that crater the creature heaves itself up, shoving slabs aside, and rises to its feet; dust pours off its shoulders and lights up gold in a sun shaft.
+SHOT 18 — 21.0 to 21.6s — SHE STANDS ALONE, wide, straight down the avenue towards the haze: she stands on her feet in the middle of the empty road about thirty metres from the creature, small, rimmed by the sun, cape hanging still.
+SHOT 19 — 21.6 to 22.8s — HER EYES IGNITE, extreme close-up of her face from forehead to chin: half in deep shade, a rim of sun along one cheek, dust on her face, the matte pink heart bandage on her nose. She lowers her chin and glares; her irises fill with a deep red glow that brightens steadily, red light spilling onto her lashes and cheekbones. No beams yet.
+SHOT 20 — 22.8 to 24.6s — THE BEAMS HIT, over her shoulder, her hair and cape dark in the left foreground: two red beams shoot from her eyes straight down the avenue and hit the creature full in the chest. It staggers back through the rubble, forearms raised against them, its chest glowing red-hot where they strike, sparks and glowing grit spraying off it, red light washing over the asphalt.
+SHOT 21 — 24.6 to 25.4s — FULL POWER, close-up of her face and chest emblem: the beams blaze out of her eyes at full strength, a blinding red-white core, hard red light flooding her face, hair and the gold edges of her emblem, the frame washed red.
+SHOT 22 — 25.4 to 27.0s — ONE SHOT, BEAM THEN TACKLE, wide, side-on from the pavement: the twin beams are a straight red line across the whole street, the creature braced and sliding back on its heels. At 26.0s the beams cut off and the cool shade returns; in the same instant she launches off the ground, rises to the height of its chest and slams into it shoulder-first. Both skid away down the avenue, its heels ploughing two furrows in the asphalt, a backlit spray of grit behind them.
+SHOT 23 — 27.0 to 28.0s — STRAIGHT UP, worm's-eye view between two towers into the hazy gold sky: she holds the creature by both shoulders from the front and carries it straight up; both shrink fast into dark silhouettes, a chunk of debris tumbling beside them.
+SHOT 24 — 28.0 to 30.0s — ONE SHOT, THE PLUNGE AND THE IMPACT, LONG HOLD: straight-down overhead view of the KOTA_ATAS intersection, long dark building shadows across it with bright strips between them. At 28.0s she plunges down from above into the centre of the crossing, the creature held below her by its shoulders, a pink-and-maroon blur. At 28.4s they smash into the asphalt: a huge ring of grey dust and shattered asphalt blasts outward across all four crosswalks, lighting up gold in the sunlit strips and staying dark grey in the shadows. Yellow taxis are shoved sideways and one flips onto its roof; the black sedan slides away. The dust slowly thins, and in its centre a deep crater appears with two small figures at its bottom. Dust still drifting on the last frame.
+
+PERFORMANCE: she is focused and determined: steady eyes, a set jaw, a sharp exhale on impact; in the close-ups, stillness, a lowered chin, narrowed eyes. No screaming, no snarling, no posing. The creature moves like a heavy animal: its weight shifts first, then the swing comes.
+
+AUDIO: cinematic sound design, no music: wind rushing past in flight, the creature's low growl, a deep sub-bass boom and crack of asphalt on each landing, debris pattering, the thud of blocked blows and the crack of her punch, the whoosh of the spin and the release, a thunderous crash of brick and glass, its roar echoing between the buildings, a second burst of bricks, fabric snapping taut, a rising electric hum as her eyes glow, the searing crackle of the beams and hissing sparks, a heavy body slam and a long skid, wind rushing upward, a colossal ground-shaking boom, car alarms, metal crumpling, debris settling.
+
+AVOID: a window frame, glass or wall in front of the lens; a visible sun disc, a pure-white burnt-out sky, a bright flat evenly lit day, low contrast, a CGI-render look; rooftops or a city panorama as the fighting ground, any location other than the avenue and its intersection; a building that bursts before she hits it, a hole she does not come out of; a long static shot of objects; a crossing in shot 16; beams from her hands, wavy or wide beams, beams before 22.8s or after 26.0s; flames or an orange fireball; a face or suit brighter than the street outside the beam shots, a glowing nose bandage, a pasted-in look; her body near the creature's waist, hips or legs; a creature the same size as her; a creature walking instead of jumping, a soft landing; a torn-off cape; text, watermarks, logos, subtitles; a different costume or chest emblem; horns or spikes on the creature; zooms, tripod-locked frames, extra cuts, dissolves, a short final shot; neon pink, oversaturation; a cartoon, animated or video-game look; extra limbs, a morphing face; bystanders.
+```
+
+</details>
+
+[单页 · Case page](./x-2127711810220601643.md) · [原帖 · Source](https://x.com/anditiarizki/status/2127711810220601643)
 
 ---
 

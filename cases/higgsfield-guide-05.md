@@ -57,7 +57,7 @@ POSITIVE LOCKS: the same face, hair, makeup and outfit as in the references for 
 | 时长 · Duration | 10 s |
 | 画幅 · Aspect ratio | 9:16 |
 | 音频 · Audio | on |
-| 提示词语言 · Prompt language | en |
+| 提示词语言 · Prompt language | 英文提示词 / English prompt |
 | 核对方式 · Verification | copied from the Higgsfield blog page (fetched 2026-12-07); prompt text between the Settings line and the Copy/Recreate buttons |
 | 案例 ID | `higgsfield-guide-05` |
 

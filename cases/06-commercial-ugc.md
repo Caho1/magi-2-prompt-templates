@@ -6,7 +6,7 @@
 
 Product films, UGC-style ads and vlogs, from 12 to 30 seconds.
 
-> **9** 条案例（9 条有预览）· **9** 套起始模板 · 9 cases (9 with preview), 9 starter templates.  
+> **14** 条案例（14 条有预览）· **9** 套起始模板 · 14 cases (14 with preview), 9 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
@@ -20,10 +20,19 @@ Product films, UGC-style ads and vlogs, from 12 to 30 seconds.
 <tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125557298135245012.md"><img src="../previews/x-2125557298135245012.webp" width="260" alt="One Hit 时装 lookbook"></a><br><a href="../cases/x-2125557298135245012.md"><b>One Hit 时装 lookbook</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125853960187888050.md"><img src="../previews/x-2125853960187888050.webp" width="260" alt="大厨的美食广告"></a><br><a href="../cases/x-2125853960187888050.md"><b>大厨的美食广告</b></a><br><sub>15s · 16:9 · 文生视频 · 英文提示词</sub></td>
-<td align="center" valign="top" width="33%"><a href="../cases/x-2128372104793919518.md"><img src="../previews/x-2128372104793919518.webp" width="82" height="146" alt="男子开箱复合维生素的 UGC 广告"></a><br><a href="../cases/x-2128372104793919518.md"><b>男子开箱复合维生素的 UGC 广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125869111775461507.md"><img src="../previews/x-2125869111775461507.webp" width="260" alt="十二个家庭录像镜头里的忙碌早晨"></a><br><a href="../cases/x-2125869111775461507.md"><b>十二个家庭录像镜头里的忙碌早晨</b></a><br><sub>30s · 16:9 · 参考驱动 · 英文提示词</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125803088523231600.md"><img src="../previews/x-2125803088523231600.webp" width="260" alt="家用摄像机里的济州夏天"></a><br><a href="../cases/x-2125803088523231600.md"><b>家用摄像机里的济州夏天</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2127493958016090272.md"><img src="../previews/x-2127493958016090272.webp" width="110" height="146" alt="福冈工作室里的创作日常"></a><br><a href="../cases/x-2127493958016090272.md"><b>福冈工作室里的创作日常</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128933879998451879.md"><img src="../previews/x-2128933879998451879.webp" width="82" height="146" alt="五位模特的十二镜头复古时装大片"></a><br><a href="../cases/x-2128933879998451879.md"><b>五位模特的十二镜头复古时装大片</b></a><br><sub>30s · 9:16 · 参考驱动 · 英文提示词</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128080448504865092.md"><img src="../previews/x-2128080448504865092.webp" width="110" height="146" alt="首尔录音室里的独立音乐人"></a><br><a href="../cases/x-2128080448504865092.md"><b>首尔录音室里的独立音乐人</b></a><br><sub>30s · 画幅未写 · 参考驱动 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2128372104793919518.md"><img src="../previews/x-2128372104793919518.webp" width="82" height="146" alt="男子开箱复合维生素的 UGC 广告"></a><br><a href="../cases/x-2128372104793919518.md"><b>男子开箱复合维生素的 UGC 广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126727124916584781.md"><img src="../previews/x-2126727124916584781.webp" width="260" alt="沙漠中的实拍汽车广告"></a><br><a href="../cases/x-2126727124916584781.md"><b>沙漠中的实拍汽车广告</b></a><br><sub>15s · 画幅未写 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="../cases/runware-long-14.md"><img src="../previews/runware-long-14.webp" width="260" alt="一次请求生成 30 秒五镜头广告"></a><br><a href="../cases/runware-long-14.md"><b>一次请求生成 30 秒五镜头广告</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/runware-prompting-18.md"><img src="../previews/runware-prompting-18.webp" width="260" alt="目的、镜头、动作、主体、光线、音频各一句"></a><br><a href="../cases/runware-prompting-18.md"><b>目的、镜头、动作、主体、光线、音频各一句</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 </tr>
@@ -314,7 +323,409 @@ BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzl
 
 [单页 · Case page](./x-2125853960187888050.md) · [原帖 · Source](https://x.com/ChillaiKalan__/status/2125853960187888050)
 
-### 6. [男子开箱复合维生素的 UGC 广告 · UGC ad of a man unboxing multivitamins](./x-2128372104793919518.md)
+### 6. [十二个家庭录像镜头里的忙碌早晨 · A busy morning in twelve home-video shots](./x-2125869111775461507.md)
+
+`30s · 16:9 · 参考驱动 · 英文提示词` · 社区 · X · @john_my07 · 164 赞 · 63 收藏 · 33,875 浏览（2026-12-07 查看）
+
+十二个镜头的蒙太奇，要求每个镜头角度都不同；12 个时间戳，带参考图。
+
+<sub>A 12-shot montage in which every shot must use a different angle; 12 timestamps and reference images.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,549 字符）</summary>
+
+```text
+Create a 30-second, 12-shot montage of candid, realistic home-video footage. Every shot must use a different angle or framing, with natural handheld movement, imperfect composition, subtle camera shake, delayed autofocus and gentle exposure changes. Authentic documentary feel, soft morning sunlight, realistic skin textures, warm muted colours and subtle film grain. Never look staged or overly cinematic.
+
+Character: The same woman from <<<image_1>>>, wearing an oversized pastel-blue cotton T-shirt and cream lounge shorts, barefoot, with loosely tied messy hair. Maintain exact facial identity and outfit throughout.
+
+Setting: A small, lived-in apartment with a connected kitchen and living room, half-open curtains, scattered cushions, unfinished tea, laundry and everyday clutter. A small playful dog wanders around.
+
+12-SHOT SEQUENCE:
+
+1. 0–2s: From the kitchen doorway, she stares blankly inside the open refrigerator, seemingly forgetting why she came. She slowly closes it and mutters something in Korean.
+
+2. 2–4s: Side angle. She pours cereal into a bowl, grabs the milk carton and discovers it's empty. She shakes it and gives it an annoyed look.
+
+3. 4–6s: Low floor-level shot. Her dog approaches carrying a sock. She tries to take it, but the dog backs away and starts a playful chase around the kitchen island.
+
+4. 6–8s: Over-the-shoulder shot. She retrieves the sock, only to notice the dog has stolen a dish towel. She looks at it in disbelief.
+
+5. 8–11s: Wide living-room shot. She sits folding laundry while calling the dog. It ignores her and lies on the clothes. She gives up and pets it.
+
+6. 11–13s: Close-up of her vibrating phone on the sofa. She picks it up and answers a friend's call.
+
+7. 13–16s: Side-profile handheld shot. Listening to her friend, she raises her eyebrows, responds in casual Korean and suddenly bursts into genuine laughter.
+
+8. 16–19s: Elevated handheld angle. Still on the call, she takes a sip of forgotten cold tea and immediately makes a disgusted expression.
+
+9. 19–21s: Behind-the-sofa angle. She places the cup on a crowded table, accidentally knocks a cushion over and catches it. She gives the camera an embarrassed smile.
+
+10. 21–24s: Medium-wide shot. She starts tidying the sofa, but the dog immediately jumps onto the freshly arranged cushions and settles down. She stares at it and laughs.
+
+11. 24–27s: Loud knocking at the apartment door. She freezes, looks at her messy clothes and untidy room, then turns toward the camera with a panicked expression. The dog barks excitedly.
+
+12. 27–30s: She hurriedly ends the phone call and rushes toward the entrance. Before leaving, she grabs the empty milk carton and accidentally puts it back inside the refrigerator instead of throwing it away. She notices her mistake, pauses awkwardly, then rushes out. The camera stays behind as the dog looks toward the doorway.
+
+Audio: No music. Only authentic apartment ambience, refrigerator hum, cereal pouring, milk carton rattling, dog footsteps and barking, phone vibration, faint friend conversation, natural Korean speech, genuine laughter, cup clinking, cushions rustling and loud door knocking. Accurate natural lip sync.
+
+Consistency and quality: Preserve the woman's identity, clothing, dog appearance and apartment layout across all shots. Natural body movement, believable interactions, spontaneous expressions and realistic timing. No exaggerated acting, artificial posing, slow motion, subtitles, on-screen text, logos, watermarks or duplicate characters. Never generate a reference sheet.
+```
+
+</details>
+
+[单页 · Case page](./x-2125869111775461507.md) · [原帖 · Source](https://x.com/john_my07/status/2125869111775461507)
+
+### 7. [家用摄像机里的济州夏天 · A Jeju summer on a family camcorder](./x-2125803088523231600.md)
+
+`30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @SimplyAnnisa · 85 赞 · 17 收藏 · 4,681 浏览（2026-12-07 查看）
+
+2000 年代初家用 DV 画质，30 秒、1080p、16:9；六个时间戳、两句引号台词。
+
+<sub>Early-2000s DV home-video look at 30 s, 1080p, 16:9; six timestamps and two quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,025 字符）</summary>
+
+```text
+Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video capturing a spontaneous summer afternoon in a quiet coastal village on Jeju Island, South Korea. Make it feel like a nostalgic vacation recording filmed by a close friend, not a professional production.
+
+CHARACTER CONSISTENCY
+
+One young Korean woman in her early 20s throughout the entire video. Natural beauty, realistic skin texture, expressive dark-brown eyes and long wavy dark-brown hair in a loose half-up hairstyle.
+
+She wears an ivory linen shirt over a sage-green camisole, light-wash denim shorts, white canvas sneakers, a tan woven crossbody bag, silver jewelry and black sunglasses resting on her head. Maintain identical facial features, hairstyle, proportions and outfit in every scene.
+
+LOCATION & ATMOSPHERE
+
+A peaceful Jeju fishing village with volcanic stone walls, colorful fishing boats, narrow coastal roads, flower stalls, traditional houses, green fields and sparkling ocean views. Warm summer sunlight, gentle sea breeze and distant volcanic hills.
+
+30-SECOND STORY
+
+- 00:00–00:05: She walks out of a blue wooden gate carrying breakfast, smiles at the camera and walks along a charming stone-walled road.
+- 00:05–00:10: At a tiny flower stall, she picks up delicate white flowers, playfully poses beside her face and laughs when the camera zooms too close.
+- 00:10–00:15: At a fishing harbor, she excitedly waves at a fisherman on a colorful boat. The camera quickly pans and briefly loses focus.
+- 00:15–00:20: A strong sea breeze blows her hair across her face. She catches her slipping sunglasses, laughs and says, "Not today!"
+- 00:20–00:25: Sitting on a volcanic stone wall overlooking the ocean, she enjoys a pastry, places a little flower behind her ear and smiles peacefully.
+- 00:25–00:30: She walks toward a wooden pier, turns back, waves and says, "See you tomorrow!" The camera accidentally tilts toward the sparkling ocean before abruptly cutting to black.
+
+CAMERA & VISUAL STYLE
+
+Authentic early-2000s consumer DV camcorder footage. Handheld movement, imperfect framing, accidental zooms, autofocus hunting, exposure shifts, faded colors, subtle digital noise, interlacing artifacts and natural motion blur. No cinematic stabilization, drone shots or professional camera movements.
+
+AUDIO & REALISM
+
+Natural synchronized dialogue, ocean waves, seagulls, coastal wind, footsteps, distant boats and genuine laughter. No music, narration, subtitles or watermarks.
+
+IMPORTANT CONTINUITY
+
+Keep the same woman, face, outfit and accessories across all six scenes. Natural expressions, believable movements, realistic wind and ocean physics. All scenes remain in the same Jeju village and afternoon.
+
+Avoid face distortion, duplicated characters, extra fingers, outfit changes, artificial beauty filters, exaggerated expressions, CGI appearance and overly polished cinematography.
+
+Overall feeling: A beautiful forgotten summer memory captured on an old family camcorder — warm, imperfect, intimate and genuinely magical.
+```
+
+</details>
+
+[单页 · Case page](./x-2125803088523231600.md) · [原帖 · Source](https://x.com/SimplyAnnisa/status/2125803088523231600)
+
+### 8. [福冈工作室里的创作日常 · A Creative Life in Fukuoka Studio](./x-2127493958016090272.md)
+
+`30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @PrometheanAIX · 33 赞 · 1 收藏 · 1,373 浏览（2026-12-07 查看）
+
+结构化 brief（Model、Duration、Location、Character），再写八个时间戳和十句引号台词。
+
+<sub>A structured brief (Model, Duration, Location, Character), then eight timestamps and ten quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,771 字符）</summary>
+
+```text
+A Creative Life in Fukuoka
+
+Model: MAGI-2 | Higgsfield platform
+
+Duration: 30 seconds
+
+Location: Fukuoka, Japan — Imaizumi
+
+Character: A commercial photographer and visual art director working at an independent advertising agency with an in-house photography studio.
+
+Scene 1 | 0–4s — Imaizumi Streets
+Starting from the reference image, she walks through a narrow commercial street lined with contemporary Japanese buildings, geometric concrete facades, modern glass-fronted offices, utility lines and independent creative businesses. Natural late-morning sunlight.
+
+Scene 2 | 4–7s — Advertising Agency
+
+She enters a contemporary advertising agency featuring exposed concrete, natural wood, expansive windows and minimalist Japanese interior design. She greets two colleagues.
+Woman 1: “Morning, everyone.”
+
+Man 1: “Hey, good morning.”
+
+Scene 3 | 7–11s — Creative Direction
+She stands beside a large computer monitor reviewing advertising campaign concepts, mood boards and product imagery with a male colleague. They discuss the visual direction for an upcoming campaign.
+
+Woman 1: “I like this direction.”
+
+Man 1: “Let's go with that.”
+
+Scene 4 | 11–15s — Photography Studio
+
+Inside the agency's professional photography studio, she adjusts her camera while two colleagues arrange products, backdrops and studio lighting for a commercial photo shoot.
+Woman 1: “Bring that light a little closer.”
+
+Scene 5 | 15–19s — Commercial Photo Shoot
+
+She photographs a contemporary Japanese consumer product against a minimalist studio backdrop. Cinematic cuts between her operating the camera, adjusting her composition and interacting with the production team.
+
+Woman 1: “Perfect. Hold it right there.”
+
+Scene 6 | 19–23s — Reviewing the Campaign
+She and a female colleague review the finished photographs on a large computer monitor. They compare images and select their favorites for the advertising campaign.
+
+Woman 2: “That's the one.”
+
+Woman 1: “Yeah, I agree.”
+
+Scene 7 | 23–27s — Around Imaizumi
+She leaves the agency with her female colleague. They walk past distinctive contemporary Japanese buildings, sculptural concrete facades, asymmetrical windows, recessed entrances, exterior staircases and landscaped building entrances.
+
+Warm late-afternoon sunlight creates geometric shadows across the architecture. They continue discussing their work.
+
+Woman 2: “Think the client will like it?”
+
+Woman 1: “I think they will.”
+Scene 8 | 27–30s — Late Afternoon
+
+Fixed street-level camera. She walks toward the camera alongside her colleague, continuing their conversation with relaxed smiles. Contemporary Japanese architecture frames the street behind them.
+
+They pass the camera naturally. Woman 1 looks at the camera and smiles at the camera as they pass.
+
+Hard cut to black.
+
+Cinematography & Realism
+Hyper-realistic footage captured with a professional-grade camera. Natural skin texture, consistent character identity, realistic human movement and believable physics.
+
+Emphasize the distinctive contemporary Japanese architecture of Fukuoka throughout exterior and interior scenes. Architecture is an environmental feature, not the subject of her photography.
+
+Varied camera angles, cinematic close-ups, natural handheld movement and hard cuts. No rear-facing shots. Protagonist visible in every scene.
+
+Supporting characters must have distinctly different facial features, hairstyles and clothing. No character duplication or twinning.
+
+All characters speak natural, conversational English with accurate lip synchronization, subtle gestures and authentic emotional expressions.
+
+Authentic Japanese signage without gibberish. Natural environmental audio, conversations, camera shutters, footsteps and passing traffic. No background music.
+No subtitles or on-screen text.
+```
+
+</details>
+
+[单页 · Case page](./x-2127493958016090272.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2127493958016090272)
+
+### 9. [五位模特的十二镜头复古时装大片 · A twelve-shot retro fashion campaign with five models](./x-2128933879998451879.md)
+
+`30s · 9:16 · 参考驱动 · 英文提示词` · 社区 · X · @minuitIA · 31 赞 · 1 收藏 · 637 浏览（2026-12-07 查看）
+
+开头一句定格式与风格，再把 @Image1 到 @Image5 分给五位模特，随后写 12 个刻意各不相同的镜头。
+
+<sub>One opening sentence sets format and look, then @Image1 to @Image5 are assigned to five distinct fashion models, followed by 12 deliberately different shots.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（6,137 字符）</summary>
+
+```text
+30-second vertical 9:16 ultra-photorealistic high-fashion cinematic film, 12 radically different shots, spectacular luxury fashion campaign with playful viral visual storytelling, retro 1970s geometric fashion aesthetic, bold editorial cinematography.
+
+Use @Image1, @Image2, @Image3, @Image4 and @Image5 as five distinct fashion models and exact wardrobe references. Preserve their individual facial features, hairstyles, body proportions, original garments, geometric patterns, colors, accessories and footwear throughout the film.
+
+A lively city during late-afternoon golden hour, dry weather, intermittent strong natural wind, warm directional sunlight, realistic architectural shadows, moving traffic, pedestrians, vintage cars, authentic reflections on glass and polished chrome. Rich cinematic contrast, realistic skin texture, subtle film grain, natural motion blur, exceptional fabric detail.
+
+[00:00–00:02.5 — SHOT 1]
+Immersive 18mm ultra-wide-angle shot. The colorful flowing dress of @Image5 sweeps dramatically across the foreground, momentarily covering the lens. A rapid forward camera movement through the opening created by the moving fabric reveals the model walking confidently in round sunglasses. Her hair catches the golden backlight.
+[00:02.5–00:05 — SHOT 2]
+Extreme ground-level reverse tracking shot, 24mm lens, only centimeters above the cobblestones. The black heeled boots of @Image1 approach the camera with energetic, natural steps. The colorful dress hem swings dynamically with every stride. Realistic heel impacts, shifting shadows and fabric inertia.
+
+[00:05–00:07.5 — SHOT 3]
+Intimate 85mm reflection close-up. Begin focused on the polished chrome of the vintage yellow car's side mirror, then rack focus onto the reflected face of @Image2. She gently adjusts the brim of her black hat and gives a subtle amused smile. Moving street reflections remain optically accurate.
+[00:07.5–00:10 — SHOT 4]
+Spectacular low-angle 28mm crane-up shot rising from the yellow car's hood to reveal @Image2 in her full-length geometric coat against monumental architecture. She takes a confident step and pivots elegantly. The heavy textured coat opens naturally with her momentum, catching the sunlight.
+
+[00:10–00:12.5 — SHOT 5]
+Perfectly vertical 90-degree overhead tracking shot of @Image3 walking briskly across a pedestrian crossing. Her oversized geometric coat creates a striking moving composition against the white parallel road markings. Her sleeves sway with her steps, pedestrian shadows slide across the pavement.
+[00:12.5–00:15 — SHOT 6]
+Intimate 100mm extreme facial close-up with delicate organic handheld camera movement. @Image3 briefly looks directly into the lens, raises one eyebrow and gives a spontaneous playful half-smile. Her orange earrings swing naturally, curly hair moves in the wind, warm sunlight travels across her face as she turns.
+
+[00:15–00:17.5 — SHOT 7]
+Dynamic 35mm medium-wide counter-orbit shot. @Image4 performs a confident half-turn on the cobblestones while the camera arcs 120 degrees in the opposite direction. Her sculptural geometric dress fans outward through rotational momentum before beginning to settle under gravity. Dramatic background parallax and golden rim lighting.
+[00:17.5–00:20 — SHOT 8]
+Extreme 100mm macro shot with a fast diagonal camera slide along the moving fabric of @Image4. Reveal the fine textile weave, seams, folds and shifting highlights. The large orange circular motif expands across the composition until it fills the frame, creating a precise graphic match cut.
+
+[00:20–00:22.5 — SHOT 9]
+Match cut from the orange textile circle to a circular amber traffic signal. A compressed 135mm telephoto street shot pans to reveal @Image5 walking along the sidewalk, surrounded by moving pedestrians and yellow taxis. Strong golden backlight illuminates her flowing lightweight dress. Her confident expression remains relaxed and authentic.
+[00:22.5–00:25 — SHOT 10]
+Fluid 50mm rear over-the-shoulder pursuit shot following @Image1 through the sunlit street. She turns her head toward the camera while continuing forward, makes brief eye contact and smiles naturally. Her earrings oscillate, her short hair lifts in the breeze, and her dress flows behind her.
+
+[00:25–00:27.5 — SHOT 11]
+Creative 40mm Dutch-angle medium shot of @Image2 beside the vintage yellow car. She steps toward the lens and playfully tilts her hat. The camera performs a controlled optical-axis roll from a 25-degree tilted horizon to a perfectly level composition. Her coat sways naturally while moving reflections travel across the car.
+[00:27.5–00:30 — SHOT 12]
+Spectacular 21mm wide ensemble shot. All five distinct models cross paths on a beautiful sunlit urban plaza with effortless fashion choreography, confident strides, subtle smiles and spontaneous exchanged glances. The camera rapidly dollies backward, revealing their five moving silhouettes, monumental architecture and lively surroundings. @Image5 passes close to the foreground, her colorful dress sweeping across the lens to recreate the opening composition for a seamless visual loop.
+
+Every shot must have a distinctly different composition, camera perspective, framing, movement and visual intention. Fast, precise cinematic editing, graphic match cuts, natural foreground occlusions, dynamic visual rhythm.
+Continuous organic motion throughout every frame. Natural blinking, breathing, changing expressions, authentic body mechanics, realistic foot contact, physically accurate wind direction, garment weight, fabric tension, gravity and momentum. Each textile reacts according to its material and construction. Moving background pedestrians, traffic, foliage, shadows and reflections. No frozen poses, no artificial mannequin movement, no exaggerated acting, no facial morphing, no changing garment patterns, no unnatural transformations.
+
+Invisible filming equipment, no visible cameras, no drones, no camera crew, no equipment reflections. Diegetic environmental audio only: natural wind, heels striking pavement, flowing fabric, distant urban traffic and subtle street ambience.
+no music, no subtitle
+```
+
+</details>
+
+[单页 · Case page](./x-2128933879998451879.md) · [原帖 · Source](https://x.com/minuitIA/status/2128933879998451879)
+
+### 10. [首尔录音室里的独立音乐人 · An independent musician working in a recording studio](./x-2128080448504865092.md)
+
+`30s · 画幅未写 · 参考驱动 · 英文提示词` · 社区 · X · @PrometheanAIX · 30 赞 · 0 收藏 · 2,381 浏览（2026-12-07 查看）
+
+格式与福冈案例相同（Model、Duration、Location、Time、Character），再写八个时间戳和八句引号台词。
+
+<sub>The same brief format as the Fukuoka case (Model, Duration, Location, Time, Character), then eight timestamps and eight quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（7,183 字符）</summary>
+
+```text
+Seoul — Finding Her Sound
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Seoul, South Korea — Seongsu-dong
+
+Time: Early afternoon into late afternoon
+
+Character: An independent musician and songwriter developing a new Trap & Future Bass track with her producer, recording engineers and fellow musicians inside a converted industrial warehouse recording studio.
+
+Scene 1 | 0–4s — Seongsu-dong
+
+Starting from the reference image, Woman 1 walks along a vibrant neighborhood street toward her recording studio. Converted brick factories, industrial windows, contemporary Korean architecture, independent creative businesses and natural pedestrian activity.
+Signature camera move 1: A fluid cinematic tracking shot moving alongside her before sweeping into a frontal three-quarter angle. Strong foreground parallax, sunlight filtering through trees and natural movement in her hair.
+
+Scene 2 | 4–7s — Recording Studio
+
+She enters a repurposed industrial warehouse featuring exposed brick, steel beams, polished concrete, high ceilings and professional recording equipment.
+Her music producer greets her from behind a large professional mixing console. Two additional recording engineers are preparing the equipment.
+
+Woman 3 is an exceptionally beautiful, stylish 20-year-old Korean female recording engineer wearing professional over-ear studio headphones.
+
+Man 3 is a handsome, stylish 28-year-old Korean mixing engineer carefully adjusting the console's controls, checking audio levels and preparing the recording session.
+
+Man 1: “You ready to finish this track?”
+Woman 1: “Let's do it.”
+
+She smiles with enthusiastic anticipation.
+
+Scene 3 | 7–11s — Developing the Track
+
+She sits beside her producer, listening to the unfinished track while examining the multitrack audio timeline on a large computer monitor.
+
+Woman 3 monitors the audio through her headphones while Man 3 makes precise adjustments to the mixing console.
+
+Woman 1: “I think the chorus needs more energy.”
+
+Man 1: “Yeah, I hear it.”
+
+She gestures rhythmically, explaining her creative idea.
+
+Scene 4 | 11–15s — Recording Session
+
+Inside a professional vocal recording booth, she wears studio headphones and performs an original melodic vocal passage into a condenser microphone with a pop filter.
+
+Intercut with Woman 3 attentively monitoring her vocal performance and Man 3 carefully adjusting gain levels and faders behind the mixing console. Woman 1 remains visible through the recording booth window during control-room shots.
+
+Close-up of Woman 1's face as she becomes emotionally immersed in the performance. Natural breathing, expressive eyes and accurate lip synchronization.
+
+Scene 5 | 15–19s — Musical Collaboration
+
+She collaborates with an exceptionally beautiful female keyboardist and a handsome male guitarist. The musicians experiment with melodies and arrangements inside the spacious warehouse studio.
+
+Woman 1: “That's it. Play that again.”
+
+Her expression brightens as the musical arrangement comes together.
+
+Scene 6 | 19–23s — Bringing It Together
+
+She stands beside the producer and both recording engineers at the mixing console as they listen to the completed section. Woman 3 listens attentively through her headphones while Man 3 fine-tunes the final mix.
+
+Signature camera move 2: An elegant cinematic camera sweep across the illuminated mixing console, capturing the engineers' precise hand movements before passing through foreground recording equipment and rising into an intimate three-quarter close-up of Woman 1's face. Smooth rack focus captures her expression changing from intense concentration to genuine excitement.
+
+Woman 1: “That's exactly what I wanted.”
+
+Scene 7 | 23–27s — The Finished Track
+
+The musicians, producer and recording engineers listen to the finished chorus through the studio monitors. Woman 1 moves subtly to the rhythm, exchanging delighted smiles with her collaborators.
+
+Woman 2: “We should release this.”
+
+Woman 1: “I think we're ready.”
+
+A genuine moment of collective creative accomplishment.
+
+Scene 8 | 27–30s — Back on the Streets
+
+Fixed street-level camera. Woman 1 and Woman 2 walk toward the camera through Seongsu-dong, continuing their conversation. Repurposed industrial buildings, contemporary Korean architecture and warm afternoon sunlight frame the street.
+
+As Woman 1 passes the camera, she briefly makes eye contact and gives a genuine, joyful smile before returning her attention to her friend.
+
+Hard cut to black.
+
+Photography & Cinematography
+
+Ultra-photorealistic footage captured with a professional-grade cinema camera and premium cinematic lenses. Exceptional composition, natural depth of field, controlled focus transitions, realistic motion blur and sophisticated camera movement.
+Match the reference image's photographic exposure, warm sunlight, rich natural colors, subtle analog film texture and contemporary editorial photography aesthetic.
+
+Emphasize Seongsu-dong's converted industrial architecture, exposed brick factories, oversized industrial windows, contemporary Korean buildings and repurposed creative spaces.
+
+Character Appearance & Realism
+
+All principal cast members are exceptionally attractive with beautiful, model-like facial features, contemporary Korean creative styling and naturally proportioned physiques.
+
+Preserve Woman 1's exact facial identity, hairstyle, makeup, jewelry and outfit from the reference image.
+
+Authentic human skin with visible pores, fine facial hair, subtle imperfections and natural tonal variation. No fake skin, plastic faces, waxy textures, oily surfaces, artificial smoothing or CGI appearance.
+Distinct facial identities, hairstyles and wardrobes for every supporting character. No character duplication or twinning.
+
+Realistic musical instrument handling, accurate finger movements, authentic mixing console operation, believable physics and natural body mechanics.
+
+Acting & Emotional Direction
+
+Natural micro-expressions, thoughtful pauses, spontaneous smiles, subtle eyebrow movements, meaningful eye contact and expressive but restrained gestures.
+
+Show her emotional progression from creative anticipation to concentration, inspiration, excitement and genuine artistic satisfaction.
+
+The recording engineers display focused expressions, technical precision and subtle approving reactions as the recording develops.
+
+All characters speak natural conversational English. Accurate lip synchronization. No yelling or exaggerated theatrical performances.
+
+Music & Sound Design
+
+The original track is Trap & Future Bass, pairing heavy sub-bass and crisp percussion with bright synth chords, vocal chops and expressive female vocals.
+
+Music is strictly diegetic, originating from the musicians, recording booth or studio monitors. Maintain musical continuity across recording, collaboration and playback scenes. No unrelated background soundtrack.
+
+Natural street ambience, footsteps, studio equipment sounds and authentic conversations.
+
+Production Rules
+
+Hard cuts between scenes. Protagonist visible in every scene. No rear-facing tracking shots. Authentic Korean signage without invented characters or gibberish.
+
+No subtitles, captions or on-screen titles.
+```
+
+</details>
+
+[单页 · Case page](./x-2128080448504865092.md) · [原帖 · Source](https://x.com/PrometheanAIX/status/2128080448504865092)
+
+### 11. [男子开箱复合维生素的 UGC 广告 · UGC ad of a man unboxing multivitamins](./x-2128372104793919518.md)
 
 `15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @abs_crea8or · 18 赞 · 9 收藏 · 1,289 浏览（2026-12-07 查看）
 
@@ -410,7 +821,7 @@ The final result should look like a genuine viral product-review video filmed by
 
 [单页 · Case page](./x-2128372104793919518.md) · [原帖 · Source](https://x.com/abs_crea8or/status/2128372104793919518)
 
-### 7. [沙漠中的实拍汽车广告 · A live-action car commercial in the desert](./x-2126727124916584781.md)
+### 12. [沙漠中的实拍汽车广告 · A live-action car commercial in the desert](./x-2126727124916584781.md)
 
 `15s · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @shikoba_86 · 13 赞 · 4 收藏 · 582 浏览（2026-12-07 查看）
 
@@ -431,7 +842,7 @@ tested on @YouArtStudio
 
 [单页 · Case page](./x-2126727124916584781.md) · [原帖 · Source](https://x.com/shikoba_86/status/2126727124916584781)
 
-### 8. [一次请求生成 30 秒五镜头广告 · A 30-second, five-shot ad from one request](./runware-long-14.md)
+### 13. [一次请求生成 30 秒五镜头广告 · A 30-second, five-shot ad from one request](./runware-long-14.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 
@@ -450,7 +861,7 @@ A 30-second commercial for a folding electric scooter, five shots joined by hard
 
 [单页 · Case page](./runware-long-14.md) · [原帖 · Source](https://runware.ai/docs/models/sandai-magi-2/guides/long-takes-and-multi-shot)
 
-### 9. [目的、镜头、动作、主体、光线、音频各一句 · Purpose, camera, action, subject, light and audio, a clause each](./runware-prompting-18.md)
+### 14. [目的、镜头、动作、主体、光线、音频各一句 · Purpose, camera, action, subject, light and audio, a clause each](./runware-prompting-18.md)
 
 `时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 官方合作方 · Runware · Runware (docs)
 

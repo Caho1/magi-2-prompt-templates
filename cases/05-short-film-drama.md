@@ -6,7 +6,7 @@
 
 Emotional drama, suspense and multi-shot narrative shorts with dialogue and diegetic sound.
 
-> **6** 条案例（6 条有预览）· **4** 套起始模板 · 6 cases (6 with preview), 4 starter templates.  
+> **9** 条案例（9 条有预览）· **4** 套起始模板 · 9 cases (9 with preview), 4 starter templates.  
 > 提示词原文照录，版权归原作者 · Prompts are quoted verbatim; copyright stays with the authors. [署名与下架 · Rights and takedown](./README.md#rights-and-takedown)
 
 ## 预览墙 · Preview wall
@@ -19,8 +19,13 @@ Emotional drama, suspense and multi-shot narrative shorts with dialogue and dieg
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125640284830835088.md"><img src="../previews/x-2125640284830835088.webp" width="260" alt="大宅大厅里的重逢"></a><br><a href="../cases/x-2125640284830835088.md"><b>大宅大厅里的重逢</b></a><br><sub>20s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125805598239269190.md"><img src="../previews/x-2125805598239269190.webp" width="260" alt="烛光下的三次约会"></a><br><a href="../cases/x-2125805598239269190.md"><b>烛光下的三次约会</b></a><br><sub>时长未写 · 画幅未写 · 文生视频 · 英文提示词</sub></td>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2125920173903184107.md"><img src="../previews/x-2125920173903184107.webp" width="260" alt="十三楼选中了你"></a><br><a href="../cases/x-2125920173903184107.md"><b>十三楼选中了你</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="../cases/x-2126002009656766654.md"><img src="../previews/x-2126002009656766654.webp" width="260" alt="女儿最后的告别"></a><br><a href="../cases/x-2126002009656766654.md"><b>女儿最后的告别</b></a><br><sub>30s · 16:9 · 文生视频 · 英文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125760471340839051.md"><img src="../previews/x-2125760471340839051.webp" width="109" height="146" alt="井底等她的一只鞋"></a><br><a href="../cases/x-2125760471340839051.md"><b>井底等她的一只鞋</b></a><br><sub>30s · 3:4 · 参考驱动 · 中文提示词</sub></td>
+<td align="center" valign="top" width="33%"><a href="../cases/x-2125431625991524398.md"><img src="../previews/x-2125431625991524398.webp" width="260" alt="从夜晚操场到黄昏婚礼"></a><br><a href="../cases/x-2125431625991524398.md"><b>从夜晚操场到黄昏婚礼</b></a><br><sub>10s · 16:9 · 参考驱动 · 中文提示词</sub></td>
 </tr>
 </table>
 
@@ -340,7 +345,71 @@ ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and s
 
 [单页 · Case page](./x-2125640284830835088.md) · [原帖 · Source](https://x.com/AIwithkhan/status/2125640284830835088)
 
-### 5. [十三楼选中了你 · The thirteenth floor chooses you](./x-2125920173903184107.md)
+### 5. [烛光下的三次约会 · Three dates by candlelight](./x-2125805598239269190.md)
+
+`时长未写 · 画幅未写 · 文生视频 · 英文提示词` · 社区 · X · @ivanka_humeniuk · 116 赞 · 66 收藏 · 6,671 浏览（2026-12-07 查看）
+
+开头先写 STRICT RULE（不要音乐，只留现场声），再用 15 个时间戳和四句引号台词写写实约会段落。
+
+<sub>Starts with a STRICT RULE (no music, only diegetic sound), then 15 timestamps and four quoted lines for a realistic dinner-date episode.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（8,184 字符）</summary>
+
+```text
+📌 PROMPT ( Video Episode 1):
+
+STRICT RULE: Absolutely no music, only diegetic sounds.
+Realism cinematic, real skin with pores and small marks, natural eyes, people and set lit only by this place's named sources: the tall candle burning on every table, lighting each face softly from below and in front, the far corners of the room and the gaps between the tables left dark; 1990 Kodak 35mm colour-negative film grade with softly faded shadows, soft halation around every flame and clearly visible organic film grain; still air with a faint haze.
+Framed on the rule of thirds, with a light anamorphic lens character: softly oval out-of-focus highlights in the background, and a fine 35mm film grain.
+Image reference 1 (location Restaurant Dining Room): the Restaurant Dining Room 100% as in the reference.
+Image reference 2 (character Stella): Stella, face, hair, body and clothes 100% as in the reference.
+Image reference 3 (character Brad): Brad, face, hair, body and clothes 100% as in the reference.
+Image reference 4 (character Tony): Tony, face, hair, body and clothes 100% as in the reference.
+Image reference 5 (prop Brick Phone): the Brick Phone 100% as in the reference.
+Image reference 6 (prop Newspaper): the Newspaper 100% as in the reference.
+Continuity: Stella is clean and unchanged from the reference, with no stain, mark or damage; Brad is clean and unchanged from the reference, with no stain, mark or damage; Tony is clean and unchanged from the reference, with no stain, mark or damage.
+In frame only: Stella, Brad, Tony and the background diners. Every other table is taken by elegant diners in 1990 evening wear who eat, talk and raise glasses, the whole room filled with their soft, wordless murmur and the clink of glasses and cutlery, and two waiters in white jackets pass far behind, always soft and out of focus, never near the leads; the grand piano closed. Stella and Brad sit face to face at the small candlelit table for two in the middle of the room, Stella screen left, Brad screen right, an arm's length apart across the table. Tony works the room behind them and comes to the table in S4 and S6. The brick phone stays at Brad's right ear the whole clip. The newspaper, folded and clean with no marks on it, and its gold lipstick stay in the pocket of Stella's long black wool coat, hung on a brass coat stand by the curtained arch, until S10. Eyelines never at the camera.
+Opening: diners moving between the tables; Brad seated, the brick phone at his ear; Stella seated across from him, her chin on her hand, an arm's length away.
+Brad speaks aloud 1 time between 1.3s and 3.5s and never again; silent before 1.3s and from 3.5s to the end.
+Tony speaks aloud 1 time between 7.8s and 10.0s and never again; silent before 7.8s and from 10.0s to the end.
+Stella speaks aloud 2 times between 10.4s and 17.9s and never again; silent before 10.4s and from 17.9s to the end.
+The background diners never speak a clear word in this clip.
+Performance: naturalistic screen acting, as in a serious drama shot on film; small, real reactions in the eyes, brows, mouth and jaw, nothing exaggerated.
+Stella is out to leave this date without one awkward word; once Tony brings the fake call she walks out toward her next date, with willpower.
+Brad is out to close his deal on the phone, rocking and turning in his chair, and never once looks at Stella, with persistence.
+Tony is out to rescue the lady as he has done before; he brings the fake call with a straight face, with perseverance.
+Pace: loud and comic at the start, then sly and quick; every shot opens in motion, a beat only where a line lands.
+S1 0.0-1.2s · wide, high, from the far end of the room, slow push-in · diners at every table lift glasses and lean in to talk, a waiter in a white jacket crosses the aisle; in the middle of the room, small at their candlelit table, Brad leaning back with the phone at his ear, Stella across from him.
+S2 1.2-3.6s · medium, two-shot across the table, eye level, slow push-in · Brad, leaning back in his chair, shouts into the brick phone, his free hand chopping the air, his eyes on the far tables; Stella, screen left, rests her chin on her hand, her eyes on him; soft diners behind; his voice begins at 1.3s and ends at 3.5s.
+S3 3.6-5.0s · close, cut at the collarbones, three-quarter from Brad's side, eye level, slow push-in · Stella's eyes stay on Brad, then slide right, past him, toward the room; her chin on her hand, her gold cuff in the candlelight; her look passing right of the lens, level; Brad's soft shoulder near right.
+S4 5.0-6.4s · insert, at tablecloth height, static · Stella's hand slides a folded banknote under the small silver saucer by the candle; a waiter's hand in a white sleeve comes in from the right and lifts the saucer away with the note under it.
+S5 6.4-7.6s · close, cut at the collarbones, front three-quarter, eye level, slow push-in · Tony, the saucer in his hand, meets Stella's look and gives one very small nod, his face still under the moustache; his look passing left of the lens, level; soft diners behind him.
+S6 7.6-10.2s · medium, three-shot at the table, eye level, handheld · Tony steps up beside the table, screen right behind Brad, and bends toward Stella, one hand behind his back; Brad sits half turned away in his chair, the phone at his ear, grinning; Stella screen left looks up at Tony; his voice begins at 7.8s and ends at 10.0s.
+S7 10.2-12.4s · close, cut at the collarbones, three-quarter from the right, eye level, tilting up with her · Stella presses her hand flat to her chest, her brows lifting, and rises from her chair; her voice begins at 10.4s and ends at 12.2s; her look passing right of the lens toward Brad, then rising; soft diners behind her.
+S8 12.4-13.6s · medium_close on Brad, over Stella's soft standing shoulder, eye level, static · Brad, the phone at his ear, glances at his gold watch and waves her off with the back of his free hand without turning his head; Tony soft behind him, screen right.
+S9 13.6-15.6s · medium, down the centre aisle, camera travelling backward ahead of her, eye level · Stella walks between the full candlelit tables toward the curtained arch and lifts her long black wool coat off the brass coat stand by the arch onto her arm without stopping; soft diners on both sides.
+S10 15.6-17.2s · insert, the newspaper in her hands at the arch, from above, static · the gold lipstick in Stella's hand draws one red line through a personal ad, then a small red cross beside the ad just below it; the coat over her forearm.
+S11 17.2-20.0s · close, cut at the collarbones, three-quarter, slightly low, slow push-in · Stella folds the newspaper against her coat, the corners of her mouth lifting; her voice begins at 17.4s and ends at 17.9s; her look passing left of the lens, low, on the newspaper; the red velvet curtain behind her.
+All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
+S2 (1.3-3.5s) Brad into the phone, to his broker, a man's voice of about 32, a loud, fast tenor with a light American accent, shouting: "Sell it, Jerry! Sell all of it!"
+S6 (7.8-10.0s) Tony to Stella, a man's voice of about 50, a dry, gravelly baritone with a light New York accent, low and formal: "Miss, a call for you. It's urgent."
+S7 (10.4-12.2s) Stella to her date across the table, a woman's voice of about 26, a bright, smooth mezzo with a light American accent, light and polite: "Oh no. Excuse me, Brad."
+S11 (17.4-17.9s) Stella to herself, quiet and dry: "Next."
+No speech in S1, S3, S4, S5, S8, S9, S10.
+Restrictions:
+- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
+- No added sound effects: no whoosh, no boom, no impact hit, no riser.
+- Only diegetic sound: the characters' voices and the natural sounds of this place.
+- No words but the quoted lines, each only inside its own Audio window; outside them no one on screen speaks, whispers or mouths a word.
+- Background people never copy the face or hair of any image reference; each referenced character appears once, as themselves.
+```
+
+</details>
+
+[单页 · Case page](./x-2125805598239269190.md) · [原帖 · Source](https://x.com/ivanka_humeniuk/status/2125805598239269190)
+
+### 6. [十三楼选中了你 · The thirteenth floor chooses you](./x-2125920173903184107.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @Hope_Ai01 · 112 赞 · 3 收藏 · 51,865 浏览（2026-12-07 查看）
 
@@ -381,7 +450,7 @@ AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow eff
 
 [单页 · Case page](./x-2125920173903184107.md) · [原帖 · Source](https://x.com/Hope_Ai01/status/2125920173903184107)
 
-### 6. [女儿最后的告别 · A daughter's last goodbye](./x-2126002009656766654.md)
+### 7. [女儿最后的告别 · A daughter's last goodbye](./x-2126002009656766654.md)
 
 `30s · 16:9 · 文生视频 · 英文提示词` · 社区 · X · @AIwithSynthia · 96 赞 · 33 收藏 · 27,664 浏览（2026-12-07 查看）
 
@@ -513,6 +582,164 @@ No unnatural animation.
 </details>
 
 [单页 · Case page](./x-2126002009656766654.md) · [原帖 · Source](https://x.com/AIwithSynthia/status/2126002009656766654)
+
+### 8. [井底等她的一只鞋 · A missing shoe at the bottom of the well](./x-2125760471340839051.md)
+
+`30s · 3:4 · 参考驱动 · 中文提示词` · 社区 · X · @john87445528 · 80 赞 · 39 收藏 · 28,479 浏览（2026-12-07 查看）
+
+中文；先写片名和一句话梗概，30 秒、9:16，第一人称一镜到底；五个时间戳，带参考图。
+
+<sub>Chinese; starts with a title and logline, 30 s, 9:16, first person through a character's eyes in one take; five timestamps and reference images.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（2,222 字符）</summary>
+
+```text
+【成片】《她的一只鞋，在底下等她》｜陷空山无底洞。30秒，9:16竖屏，唐三藏双眼位置的第一人称，一镜到底。师徒四人进洞避风。一位女子坐在井边，请我扶她起身。我以为她站不稳，是因为掉了一只鞋。直到那只鞋穿在一只脚上，从井里走回来。
+
+【参考图】
+
+@图1@3c698b39-7c86-468b-8c6a-7d02f34cac25锁定女子的面容、眉眼和栗黑色高盘发。她约28岁，鬓边有两缕碎发，戴短铜坠耳环。
+
+本次上传的服装图@3b12acd3-8eab-4e6e-9212-9ea460dd7c73锁定黑金豹纹挂颈短裙。古铜金底、黑色斑纹、细碎亮片、挂颈深V、前襟窄横带、收腰，裙摆落在大腿上段。油灯移动时，转到光里的几片亮片依次亮起来。
+
+@图3@@7a831d83-2028-49b7-9804-ac0d89e6f27c锁定淡藕粉色薄丝袜，细密袜面有柔和珠光，大腿处可见浅粉花纹袜口。@图6锁定女子在正片中的完整造型和比例，鞋为黑漆皮尖头细高跟，鞋底朱红。右鞋前掌外缘磨掉一弯红漆，露出浅色月牙，左鞋底完整。
+
+@图4@c5333246-e095-45e6-a8d9-e7f467768b4d仅供唐三藏、孙悟空、猪八戒、沙僧的面容、体格、衣物与道具参考。@图5锁定洞内地形。女子开场时左脚穿鞋，空的右鞋斜搁在井沿。定装照里的双脚着鞋状态只在右脚归位后出现。
+
+【摄影、布景与站位】
+
+1974年意大利电影的35毫米Techniscope胶片质感，按竖幅构图。褪色Eastmancolor、粗颗粒、柔和老镜头、零星尘点与细划痕。唐代志怪电影的实体洞窟布景，湿石暗灰偏青。左后方洞口漏进一线阴天散光。沙僧右手提油灯，暖光只照到近处人脸、井沿和井口以下约一米。沙僧一收手，照在井壁上的光就跟着退回来。
+
+我站在石台中央，左侧是悟空、八戒，沙僧紧跟在我左后肩。女子侧坐在我右前方的矮石上，左脚着地，右膝在坐石背面，右小腿被石头和井沿挡住。她右手撑在石沿上，空鞋就在她手边。开场同一眼能看清她的脸、落地的左鞋、井沿上空着的右鞋。实拍视野约28毫米。风吹动我的袈裟，只有我挪脚、低头、失去平衡时，视线才跟着晃。
+
+【00—06秒｜她手边有一只空鞋】
+
+我进洞停步。女子坐在矮石上，左脚往回收了一点，细鞋跟在石上轻轻一响。沙僧的灯从我肩后送过来。我顺着声音看过去，先看见黑鞋口里淡粉色的袜踝，再看见旁边那只斜躺的右鞋。鞋口朝我，里面空着。鞋底翘起的一边露出朱红色，前掌那弯磨白的月牙正好迎光。
+
+女子向我伸出左手。等我从鞋上移开目光，她才轻声说：“长老，扶我一下。”
+
+【06—11秒｜她刚站起来，鞋就掉了】
+
+我递出右手。她握住我的手腕，左脚踩实，右手撑石起身。石面潮湿，她撑着的手掌往外滑了一寸，手背碰上空鞋的细跟。鞋在井沿上晃了半圈。
+
+我怕她跟着跌下去，赶紧托住她腰侧。她的重量落进我掌心，左手顺势覆在我的手背上。她抬脸看我，右耳的铜坠轻碰我胸前的袈裟搭扣。就在这声轻响后面，空鞋终于翻下去。红底朝上闪了一下，消失。 她仍靠着我，目光却已经落在井口，像在等人上来。
+
+【11—18秒｜等来的是一个人的脚步】
+
+八戒弯腰想捞。悟空横过金箍棒，轻轻拦住他胸口。几个人一起听。先留半拍风声和滴水。
+
+井下响起一声清脆的“嗒”。我以为是鞋跟撞了石头。紧接着，黑暗里传来前掌把水压开的湿响。隔一拍，又是鞋跟落下、前掌踩实，这一步离我们近多了。
+
+沙僧把灯往井口探。我低头，一只黑色尖头鞋正沿竖壁向上迈步。它抬脚时，朱红鞋底翻进灯光，外缘是刚才那道浅色月牙。脚再落下，这次我看清了鞋口：刚才看得见鞋垫的地方，现在紧紧裹着一只淡粉袜脚。 石壁上的水还在往下淌。它踩住水痕，一步一步往上走。
+
+【18—24秒｜她终于把重量从我手上移开】
+
+我沿着井沿俯低一点。左边，女子的左鞋还在原处，那只细跟牢牢抵着石面；右边，井里的右鞋已经翻过井唇。两只鞋第一次同时出现在我眼前。
+
+右鞋落在她身边，本该穿鞋的人却还没站到它上面。灯光擦过它后方：连着脚踝的淡粉袜腿仍有长长一截垂在井壁外，越过石唇，在坐石背后连回她屈着的右膝。她把右膝慢慢伸直。那一截过长的小腿贴着湿石往回收，水珠被袜面一路带上井沿。最后，膝盖、脚踝、鞋跟落到同一条承重线上。右鞋跟轻响一下。
+
+我掌心里忽然轻了。 她已经能用双脚站稳，我便想把手抽回来。她却在这一刻收拢手指，扣住了我的右腕。
+
+【24—30秒｜原来她要我扶她下去】
+
+“长老，扶稳。”她靠近我耳边，语气和刚才一样，“底下的路长着呢。”
+
+话说到一半，她已经侧过身。右脚踩上竖直的内壁，细跟先点石，前掌随后压实。左脚离开石台，跟着走下去。她与我错身时，铜坠第二次碰响袈裟搭扣，这次声音由胸前往下掠过。我的布鞋尖擦到井沿，视线被她牵得向黑处一沉。
+
+背后袈裟猛地绷紧。沙僧用空着的左手攥住我，提灯的右手也随身体后撤。暖光滑回石台。女子的手指这才从我腕上松开。
+
+最后一眼，我的僧袖悬在井沿外。人已经走出灯光，下面却听得清清楚楚：右跟一声，左跟一声，她穿齐了那双鞋，正从容地往下走。 第二声的回音刚起，画面截断。
+
+【声音】 全片只用洞风、滴水、衣料、两次铜坠碰扣、细鞋跟点石与湿鞋底受力的声音。女子只说两句。第一次井下鞋跟响起时，把它拍成空鞋撞石也能发出的寻常动静；直到紧随其后的前掌踩实声，观众才意识到底下有一只脚。无旁白、无字幕、无配乐。
+```
+
+</details>
+
+[单页 · Case page](./x-2125760471340839051.md) · [原帖 · Source](https://x.com/john87445528/status/2125760471340839051)
+
+### 9. [从夜晚操场到黄昏婚礼 · From a night schoolyard to a sunset wedding](./x-2125431625991524398.md)
+
+`10s · 16:9 · 参考驱动 · 中文提示词` · 社区 · X · @TanLuAI · 24 赞 · 6 收藏 · 3,560 浏览（2026-12-07 查看）
+
+中文；开头就是“影像风格——全片最高优先级”，随后规定只用场景中真实存在的光源，并要求结尾低角度；三句引号台词。
+
+<sub>Chinese; "image style, highest priority" comes first, then a rule to light only with real sources in the scene, and a low-angle ending; three quoted lines.</sub>
+
+<details>
+<summary>提示词原文 · Prompt（3,044 字符）</summary>
+
+```text
+【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！
+
+只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。
+
+人物是真实的人：皮肤有毛孔、细小的绒毛和自然的血色变化，奔跑后脸颊泛红，额角有细汗，碎发被汗粘在脸边，不磨皮、不美颜。运动服是真实的涤纶面料，有褶皱和起球；婚纱的蕾丝和纱裙有真实的重量和质感。动作有真实的重量和惯性。
+
+全片没有魔法光效、粒子特效或卡通感。换装在同一个连续的跟拍镜头中瞬间完成，没有渐变过程，没有闪光、火花或光点。
+
+【时长】 10秒，16:9横屏，共5个镜头，镜头之间硬切。镜头5是一个连续不切的侧面低角度中景跟拍镜头，在其中完成瞬间换装。
+
+【方位与光线】 学校的足球场是一片平坦的草地，教学楼在球场远处，窗户亮着暖黄色的灯。手电筒的光从画面右侧照来。两人被照到之后，向画面左侧逃跑。镜头5中，两人始终在平坦的草地上从画面右侧向左侧奔跑，男主在前，牵着女主的手，女主在他身后半步。婚礼段的夕阳从画面右侧照来，也就是从两人的身后照来。
+
+【人物】 女主严格参考图@女主运动服参考图 {{Mixed 3}} 和@女主婚纱参考图 {{Mixed 4}} ，男主严格参考图@男主运动服参考图 {{Mixed 1}} 和@男主西装参考图 {{Mixed 2}} ，都由二十岁出头的成年演员饰演，两套造型中面容一致。
+
+女主：黑色长发，中分，脑后束低马尾，两侧有几缕碎发。校园段穿白色衣身、宝蓝色插肩袖和立领的运动服外套，白色T恤，宝蓝色带两道白条纹的运动长裤，白色运动鞋。婚礼段穿白色高领蕾丝婚纱：贴颈高领缀着珠片，上身是缀珠饰的蕾丝胸衣，半透明薄纱长袖点缀着蕾丝花片，下身是蓬大的多层纱裙和长长的拖尾，发型仍是低马尾。
+
+男主：黑色短发，自然纹理，刘海略垂在额前。校园段穿与女主同款的运动服。婚礼段穿黑色礼服西装，缎面戗驳领，白衬衫，黑色领结，左胸别一朵白色玫瑰胸花，黑色西裤和皮鞋。
+
+老师只出现声音和手电筒的光，全片不出现老师的身影。
+
+【场景】 学校足球场：夜晚，一片平坦的天然草地球场，草地有些磨损，露出几块泥土，白色的场地线有些斑驳。远处教学楼的窗户亮着，那是正在上晚自习的教室。
+
+婚礼草坪：黄昏，一片平坦开阔的草坪，草地修剪整齐。夕阳从画面右侧低低地照来，在两人的头发、肩膀和婚纱边缘镶上一道金边。草坪上只有他们两个人，远处立着一座缀满白花和绿叶的婚礼拱门。
+
+【镜头1｜00:00—00:02｜男主第一视角，追女主】
+男主的第一视角，摄影机在他的视线高度，随着他的奔跑上下颠簸，带着真实的呼吸感和晃动。
+画面前方几步远，女主在夜晚的球场草地上向前奔跑，低马尾左右甩动，运动服在远处的窗光下泛着淡淡的白。她回头看了一眼，笑出了声，又加快脚步。男主的右手从画面下方伸出来，向她够去，越来越近。
+音效：男主急促的喘气声、两人踩在草地上的脚步声、女主的笑声、远处的虫鸣。
+
+【镜头2｜00:02—00:03｜牵手特写】
+紧接镜头1，两人仍在奔跑。摄影机在两人的侧面，与他们同速跟拍，构图为两只手的特写。
+男主的手一把握住女主的手，女主的手指先是一僵，随即和他的手指扣在一起。两人的脚步慢了下来。
+音效：手掌握住的轻响、放慢的脚步声、两人的喘气声。
+
+【镜头3｜00:03—00:04.30｜侧面双人面部近景，对视】
+紧接镜头2，两人停下脚步，面对面站在草地上，手仍然牵着。摄影机在两人的侧面，与他们视线平齐，构图为两人的面部近景：男主在画面左侧，面朝右；女主在画面右侧，面朝左，两人都是侧脸。
+远处的窗光在两人的脸侧勾出一道淡淡的轮廓光，脸的另一半在暗处。两人还在轻轻喘气，脸颊泛红。女主抿着嘴笑，有点害羞地看着他，男主安静地看着她。
+音效：两人轻轻的呼吸声、远处的虫鸣。
+
+【镜头4｜00:04.30—00:05.80｜手电筒，老师的画外音】
+紧接镜头3，构图不变，两人仍在对视。
+一道雪白的手电筒光从画面右侧直直地照在两人的脸上。两人同时眯起眼睛，转头看向光源，表情一愣。
+画外传来一位中年男老师的声音，用标准的普通话，语气严厉又带点无奈：“你们不上晚自习在干嘛？”
+音效：手电筒开关“咔嗒”一声，随后是老师的画外音。
+
+【镜头5｜00:05.80—00:10｜一镜到底的侧面低角度中景跟拍，瞬间换装】
+紧接镜头4。这是一个连续不切的镜头。摄影机在两人的右侧，放在腰部以下的低位，略微向上仰拍，与他们同速平行跟拍。构图为两人的中景：两人从膝盖往上入画，并排占据画面约八成的宽度和高度，画面边缘只留出少量背景。整个镜头中，摄影机的位置、高度、仰角和跟拍速度保持不变，两人在画面中的大小、位置和奔跑方向也保持不变。
+
+00:05.80—00:07.30，夜晚的球场：两人对视一眼，忍不住笑出来。男主牵着女主的手，转身沿着平坦的草地向画面左侧全速跑去，女主被拉着跟在身后半步，笑着回头看了一眼光源。低角度的背景里，是夜空和远处教学楼亮着的窗户，手电筒的光从画面右侧晃动着追来。
+
+00:07.30，瞬间换装：在两人同时落脚的那一瞬间，画面在一刹那间完成切换，没有任何过渡。男主的运动服变成了黑色礼服西装，女主的运动服变成了白色蕾丝婚纱，夜晚的球场变成了黄昏的婚礼草坪，冷暗的夜色变成了金色的夕阳。两人的奔跑动作在切换前后完全连贯，下一步自然地迈出，牵着的手没有松开，面容和发型不变。
+
+00:07.30—00:10，黄昏的草坪：两人穿着西装和婚纱，在平坦的草坪上继续向画面左侧奔跑。保持中景构图，依旧是占据85%以上的画面。低角度的背景里，是粉金色的黄昏天空，夕阳从两人身后照来，在他们的头发、肩膀和婚纱的蕾丝边缘镶上一道金边。男主牵着女主的手跑在前面，西装的下摆随着步伐摆动；女主一只手提着裙摆，蕾丝长袖和纱裙随着奔跑飘动，低马尾在逆光中甩动。两人一边跑一边笑，男主回头看她，两人相视而笑，和刚才在球场上一样。画面在两人奔跑的笑容中结束。
+
+音效：两人的笑声和踩在草地上的脚步声贯穿整个镜头；换装的瞬间，远处的虫鸣一下子变成了风声，之后是婚纱裙摆扫过草地的沙沙声。
+
+【视觉约束】 女主在两套造型中面容、发型完全一致，男主在两套造型中面容、发型完全一致。镜头1中只看到男主的手，不看到他的脸。
+
+镜头5全程是侧面低角度中景跟拍，两人从膝盖往上入画，占据画面约八成，不使用全景或远景。换装在00:07.30一瞬间完成，是瞬间切换，不是渐变，没有切镜、遮挡、闪白或叠化。换装前后，摄影机的位置、高度和仰角，两人的大小、位置、奔跑方向和牵手的姿势完全一致。换装之后，两人穿着西装和婚纱至少奔跑2.5秒。两段奔跑都在平坦的草地上。
+
+婚礼段的草坪上只有男女主两个人，没有宾客。
+
+老师只出现画外音和手电筒的光，不出现身影。全片只有老师的一句话：“你们不上晚自习在干嘛？”，用标准普通话说出，没有其他对白。
+
+无字幕、无水印、无背景音乐，只有环境声、动作音效、笑声和老师的那一句画外音
+```
+
+</details>
+
+[单页 · Case page](./x-2125431625991524398.md) · [原帖 · Source](https://x.com/TanLuAI/status/2125431625991524398)
 
 ## 起始模板 · Starter templates
 
